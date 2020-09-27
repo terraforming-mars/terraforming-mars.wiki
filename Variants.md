@@ -40,10 +40,6 @@ Shuffles all available tiles to generate a dynamic board. Noctis City and volcan
 ### Community Corps
 Adds some fan-made corporations to the game.
 
-![](https://i.imgur.com/87efLYg.png)
-![](https://i.imgur.com/1MVOCDo.png)
-
-
 ## Custom Game Options
 ### Custom Corporation List
 Include or exclude specific corporations from a game.
