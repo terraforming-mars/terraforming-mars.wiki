@@ -1,3 +1,9 @@
+## 28 September 2020
+
+* Improve UX: Clicking on a card in opened panel now removes it from the display
+* Fix bug where game got stuck if Helion can't pay for Reds after using heat to raise temp
+* Add log for successful Search For Life action
+
 ## 25 September 2020
 
 * Improve mobile UX: Width can now fit 4 cards
