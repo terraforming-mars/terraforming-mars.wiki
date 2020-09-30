@@ -1,3 +1,14 @@
+## 30 September 2020
+
+* Show and animate generations limit for solo mode
+* Fix bug where Flooding could remove 4 MC from Land Claim player
+* Fix bug where Mining Guild did not gain steel production from placing tiles on ocean spots
+* Remove Venus Infrastructure global event if Venus expansion was not selected
+
+## 29 September 2020
+
+* Introduce new UI for icons and card elements
+
 ## 28 September 2020
 
 * Improve UX: Clicking on a card in opened panel now removes it from the display
