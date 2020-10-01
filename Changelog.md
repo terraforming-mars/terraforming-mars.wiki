@@ -1,3 +1,7 @@
+## 1 October 2020
+
+* Add MAX buttons for payment resource selection
+
 ## 30 September 2020
 
 * Show and animate generations limit for solo mode
