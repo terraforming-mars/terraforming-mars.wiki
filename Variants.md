@@ -37,8 +37,8 @@ If prelude option is activated, choose 1 prelude card among 4 and pass the rest 
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
 ### Randomize board tiles
 Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
-### Community Corps
-Adds some fan-made corporations to the game.
+### Community
+Adds some fan-made stuff to the game: https://docs.google.com/document/u/1/d/e/2PACX-1vQCccn7kj-MEliV0bBGzkb-kxJvCBk0T9CuIMs6eWjhUIBSinemTaKjKK1ISI4tq2wzJX7wQvoBZcQe/pub
 
 ![](https://i.imgur.com/TthXwGE.png)
 
