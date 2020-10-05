@@ -40,8 +40,6 @@ Shuffles all available tiles to generate a dynamic board. Noctis City and volcan
 ### Community
 Adds some fan-made stuff to the game: https://docs.google.com/document/u/1/d/e/2PACX-1vQCccn7kj-MEliV0bBGzkb-kxJvCBk0T9CuIMs6eWjhUIBSinemTaKjKK1ISI4tq2wzJX7wQvoBZcQe/pub
 
-![](https://i.imgur.com/TthXwGE.png)
-
 ## Custom Game Options
 ### Custom Corporation List
 Include or exclude specific corporations from a game.
