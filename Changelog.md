@@ -1,3 +1,20 @@
+## 5 October 2020
+
+* Add global params box to sidebar
+* Fix bug where Hygiea could target players with protected plants
+
+## 4 October 2020
+
+* UI improvements
+* Add version info to home screen
+
+## 3 October 2020
+
+* Improve MAX button behaviour to not overpay
+* Improve UX: Oceans count up instead of down
+* Gray out Pharmacy Union if it has been flipped
+* Remove exposure of player ID in server response data
+
 ## 1 October 2020
 
 * Add MAX buttons for payment resource selection
