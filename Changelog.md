@@ -1,3 +1,7 @@
+## 6 October 2020
+
+* Fix bug where Virus was not playable if no player had plants or valid targets
+
 ## 5 October 2020
 
 * Add global params box to sidebar
