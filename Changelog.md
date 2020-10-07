@@ -1,9 +1,11 @@
 ## 7 October 2020
 
+* Add Midas corporation
 * Display full game log to users instead of just the last 50 lines
 * Update UI for global params sidebar
 * Update French translations
 * Update global requirement text references to include Venus
+* Update Preludes with new icons
 
 ## 6 October 2020
 
