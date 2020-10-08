@@ -1,3 +1,8 @@
+## 8 October 2020
+
+* Fix an issue where page was blinking after every action
+* Fix close button for game log and other players' info popups
+
 ## 7 October 2020
 
 * Add Midas corporation
