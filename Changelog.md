@@ -1,3 +1,7 @@
+## 9 October 2020
+
+* Add iconology help page
+
 ## 8 October 2020
 
 * Fix an issue where page was blinking after every action
