@@ -1,3 +1,7 @@
+## 10 October 2020
+
+* Add 7 new Community preludes for expansions
+
 ## 9 October 2020
 
 * Add iconology help page
