@@ -1,5 +1,7 @@
 ## 12 October 2020
 
+* Add log for land claim location
+* Allow stall actions for Directed Impactors, Symbiotic Fungus and Aquifer Pumping
 * Fix bug where Pharmacy Union paid an extra 3MC for its free card
 
 ## 10 October 2020
