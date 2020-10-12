@@ -1,3 +1,7 @@
+## 12 October 2020
+
+* Fix bug where Pharmacy Union paid an extra 3MC for its free card
+
 ## 10 October 2020
 
 * Add 7 new Community preludes for expansions
