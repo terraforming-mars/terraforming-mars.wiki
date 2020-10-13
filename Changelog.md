@@ -1,3 +1,12 @@
+## 13 October 2020
+
+* Add help icon to sidebar
+* Add missing 6 MC cost graphic for Hellas South Pole
+* Add environment variable to configure game auto-deletion frequency on server
+* Fix colony icon for Ecology Research
+* Improve wording for Atmoscoop options
+* Improve UI for player color selection
+
 ## 12 October 2020
 
 * Introduce new UI for Create Game page
