@@ -1,3 +1,7 @@
+## 14 October 2020
+
+* Fix Energy Tapping and Power Supply Consortium to be playable with 0 energy production
+
 ## 13 October 2020
 
 * Add help icon to sidebar
