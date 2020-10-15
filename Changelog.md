@@ -1,3 +1,8 @@
+## 15 October 2020
+
+* Improve visibility of player names on game end screen
+* Prevent spending of all Dirigibles floaters to pay for Stratospheric Birds if there are no other floaters
+
 ## 14 October 2020
 
 * Fix Energy Tapping and Power Supply Consortium to be playable with 0 energy production
