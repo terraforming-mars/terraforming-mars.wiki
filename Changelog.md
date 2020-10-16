@@ -1,3 +1,8 @@
+## 16 October 2020
+
+* Fix typo on Satellites
+* Add clearer highlight for ocean spots
+
 ## 15 October 2020
 
 * Improve visibility of player names on game end screen
