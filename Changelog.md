@@ -1,5 +1,6 @@
 ## 17 October 2020
 
+* Fix issue with expansion corporations not being selectable without the expansions being chosen
 * Fix issue with player's own VP not showing when realtime VP is disabled
 
 ## 16 October 2020
