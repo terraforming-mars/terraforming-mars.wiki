@@ -34,7 +34,16 @@ Win by achieving a Terraform Rating of 63 by game end, instead of the default go
 Adds a draft mechanic for starting cards. Choose 1 project cards among 5 and pass the rest to the player on your left. Then 1 project cards among 4 and pass the rest to the player on your left. Same process with another 5 project cards but pass to the player on your right.
 If prelude option is activated, choose 1 prelude card among 4 and pass the rest to the player on your left. Then 1 prelude card among 3 and pass the rest to the player on your left. Repeat.
 ### Random Milestones and Awards
+##### Full Random
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
+
+##### Limited Synergy
+Only allows combinations of milestones and awards that follow the conditions listed below. Synergy scores are based on a matrix.
+
+- Total synergy score is 20 or lower. (Tharsis board has total synergy score around 20. The other two boards have much lower scores.)
+- No pair with synergy score 7 or above. (Prohibit landlord & desert settler or terraformer & benefactor.)
+- At most two pairs that are 4+ in synergy score. (Allow two mayor & landlord or gardener & polar explorer.)
+
 ### Randomize board tiles
 Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
 ### Community
