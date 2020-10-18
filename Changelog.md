@@ -1,3 +1,7 @@
+## 18 October 2020
+
+* Fix bug with Atmo Collectors and Jovian Lanterns appearing twice when selecting card to add floaters
+
 ## 17 October 2020
 
 * Fix issue with expansion corporations not being selectable without the expansions being chosen
