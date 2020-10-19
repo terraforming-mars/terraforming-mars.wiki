@@ -38,7 +38,7 @@ If prelude option is activated, choose 1 prelude card among 4 and pass the rest 
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
 
 ##### Limited Synergy
-Only allows combinations of milestones and awards that follow the conditions listed below. Synergy scores are based on the matrix at https://docs.google.com/spreadsheets/d/1PIUzO9XLF-MHSrTDP9QU2VW3ce7hJNciAR-G7N-RBUA/edit#gid=330638583
+Only allows combinations of milestones and awards that follow the conditions listed below. Synergy scores are based on [this matrix](https://docs.google.com/spreadsheets/d/1PIUzO9XLF-MHSrTDP9QU2VW3ce7hJNciAR-G7N-RBUA/edit#gid=330638583).
 
 - Total synergy score is 20 or lower. (Tharsis board has total synergy score around 20. The other two boards have much lower scores.)
 - No pair with synergy score 7 or above. (Prohibit landlord & desert settler or terraformer & benefactor.)
@@ -47,7 +47,7 @@ Only allows combinations of milestones and awards that follow the conditions lis
 ### Randomize board tiles
 Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
 ### Community
-Adds some fan-made stuff to the game: https://docs.google.com/document/u/1/d/e/2PACX-1vQCccn7kj-MEliV0bBGzkb-kxJvCBk0T9CuIMs6eWjhUIBSinemTaKjKK1ISI4tq2wzJX7wQvoBZcQe/pub
+Adds some [fan-made stuff](https://docs.google.com/document/u/1/d/e/2PACX-1vQCccn7kj-MEliV0bBGzkb-kxJvCBk0T9CuIMs6eWjhUIBSinemTaKjKK1ISI4tq2wzJX7wQvoBZcQe/pub) to the game
 
 ## Custom Game Options
 ### Custom Corporation List
