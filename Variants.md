@@ -44,6 +44,8 @@ Only allows combinations of milestones and awards that follow the conditions lis
 - No pair with synergy score 7 or above. (Prohibit landlord & desert settler or terraformer & benefactor.)
 - At most two pairs that are 4+ in synergy score. (Allow two mayor & landlord or gardener & polar explorer.)
 
+![Distribution of MA frequencies](https://user-images.githubusercontent.com/14239220/96321571-e7730600-0fe3-11eb-8620-13abb96bbc6a.png)
+
 ### Randomize board tiles
 Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
 ### Community
