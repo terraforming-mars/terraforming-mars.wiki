@@ -1,3 +1,13 @@
+## 19 October 2020
+
+* Implement settings upload/download feature
+* Improve visuals for player color boxes on create game form
+* Visual fixes for Utopia Invest and Quantum Communications
+* Fix bug with Venus colony activation and trade
+* Fix bug with multiple influence for Event Analysts with Incite
+* Allow player with Trade Envoys to select whether to raise colony marker when trading with Hygiea
+
+
 ## 18 October 2020
 
 * Fix bug with Atmo Collectors and Jovian Lanterns appearing twice when selecting card to add floaters
