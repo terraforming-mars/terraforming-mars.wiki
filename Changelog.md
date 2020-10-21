@@ -1,3 +1,7 @@
+## 21 October 2020
+
+* Add options for limited synergy and fully random milestones/awards
+
 ## 19 October 2020
 
 * Implement settings upload/download feature
@@ -6,7 +10,6 @@
 * Fix bug with Venus colony activation and trade
 * Fix bug with multiple influence for Event Analysts with Incite
 * Allow player with Trade Envoys to select whether to raise colony marker when trading with Hygiea
-
 
 ## 18 October 2020
 
