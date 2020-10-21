@@ -1,6 +1,8 @@
 ## 21 October 2020
 
 * Add options for limited synergy and fully random milestones/awards
+* Draw cards before placing Greenery for Experimental Forest
+* Add logs for Dry Deserts, Corrosive Rain and Project Workshop
 
 ## 19 October 2020
 
