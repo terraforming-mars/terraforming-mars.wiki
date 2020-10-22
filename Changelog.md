@@ -1,3 +1,7 @@
+## 22 October 2020
+
+* Add Asteroid Rights promo card
+
 ## 21 October 2020
 
 * Add options for limited synergy and fully random milestones/awards
