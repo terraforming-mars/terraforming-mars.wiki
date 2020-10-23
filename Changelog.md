@@ -1,3 +1,7 @@
+## 23 October 2020
+
+* Fix bug where Leavitt did not trigger Aridor's effect
+
 ## 22 October 2020
 
 * Add Asteroid Rights promo card
