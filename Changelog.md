@@ -1,3 +1,8 @@
+## 24 October 2020
+
+* Allow Olympus Conference to draw a card before triggering Mars University discard
+* Fix bug where Giant Ice Asteroid did not remove plants gained from Arctic Algae
+
 ## 23 October 2020
 
 * Fix bug where Leavitt did not trigger Aridor's effect
