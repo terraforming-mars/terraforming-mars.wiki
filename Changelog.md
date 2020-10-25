@@ -1,3 +1,7 @@
+## 25 October 2020
+
+* Fix bug with in-game alerts not showing
+
 ## 24 October 2020
 
 * Improve game end screen UI and layout
