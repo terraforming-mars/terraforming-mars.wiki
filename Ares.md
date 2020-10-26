@@ -35,6 +35,7 @@ So for now, this stands - Geological Survey includes bonuses from a Mars First p
 
 > When placing a tile grants you any plants, animals or microbes, you gain one additional of each of those resources that you gain.
 
-If you place an ocean on a space without plants and Arctic Algae grants you 2 plants. Do you gain a third? If someone else places an ocean, do you gain 2 plants or 3 plants?
+1. If you place an ocean on a space without plants and Arctic Algae grants you 2 plants. Do you gain a third?
+2. If someone else places an ocean, do you gain 2 plants or 3 plants?
 
-[Also asked on bgg](https://boardgamegeek.com/thread/2218211/article/35853075#35853075). No response yet.
+For the moment the answer to 1) is yes, and 2) is no. This is the way it's coded up. [I also asked about this on bgg](https://boardgamegeek.com/thread/2218211/article/35853075#35853075). No response yet, and if there is we can open a tracking issue and change it.
