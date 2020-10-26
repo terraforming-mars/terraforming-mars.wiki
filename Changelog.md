@@ -3,6 +3,8 @@
 * Release Ares fan expansion
 * Fix bug where base game corporations were not selected by default in custom corporations list
 * Fix bug where expansion icons appeared twice on corporation cards
+* Update Turmoil board UI: Move ruling policies into overlay
+* Update Titan Floating Launchpad to new colony UI
 
 ## 25 October 2020
 
