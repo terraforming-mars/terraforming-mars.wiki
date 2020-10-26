@@ -6,7 +6,9 @@ Ares is a fan-made expansion to Terraforming Mars that refocuses the game on the
 
 ### Where can I play it?
 
-It’s part of the main repo and available on [http://terraforming-mars.herokuapp.com](http://terraforming-mars.herokuapp.com).
+It’s part of the main repo and available on [http://terraforming-mars.herokuapp.com](http://terraforming-mars.herokuapp.com). Create a new game and select it under `Fan-made`
+
+![](https://user-images.githubusercontent.com/413481/97135104-c1590e80-1725-11eb-9df9-c99131346ff4.png)
 
 ### Known game discrepancies
 
