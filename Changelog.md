@@ -1,3 +1,9 @@
+## 26 October 2020
+
+* Release Ares fan expansion
+* Fix bug where base game corporations were not selected by default in custom corporations list
+* Fix bug where expansion icons appeared twice on corporation cards
+
 ## 25 October 2020
 
 * Fix bug with in-game alerts not showing
