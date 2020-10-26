@@ -51,7 +51,7 @@ Shuffles all available tiles to generate a dynamic board. Noctis City and volcan
 ### Community
 Adds some [fan-made stuff](https://docs.google.com/document/u/1/d/e/2PACX-1vQCccn7kj-MEliV0bBGzkb-kxJvCBk0T9CuIMs6eWjhUIBSinemTaKjKK1ISI4tq2wzJX7wQvoBZcQe/pub) to the game
 ### Ares
-Introduces a fan-made expansion that focuses the game more on the planet's surface.
+Introduces a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/bafolts/terraforming-mars/wiki/Ares).
 
 ## Custom Game Options
 ### Custom Corporation List
