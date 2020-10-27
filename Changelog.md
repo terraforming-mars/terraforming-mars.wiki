@@ -1,3 +1,10 @@
+## 27 October 2020
+
+* Allow Helion to pay for preludes with heat
+* Add initial log for playing corporation card
+* Improve iconography for fan expansions
+* Update visuals for Rotator Impacts and Herbivores
+
 ## 26 October 2020
 
 * Release Ares fan expansion
