@@ -1,3 +1,8 @@
+## 28 October 2020
+
+* Add Ares icon to project cards
+* Fix bug where players only discarded one card for Paradigm Breakdown
+
 ## 27 October 2020
 
 * Allow Helion to pay for preludes with heat
