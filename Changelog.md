@@ -1,3 +1,7 @@
+## 29 October 2020
+
+* Fix bug where GMO Contract incorrectly triggered before Pharmacy Union for microbe tags
+
 ## 28 October 2020
 
 * Add Ares icon to project cards
