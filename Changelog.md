@@ -1,3 +1,8 @@
+## 1 November 2020
+
+* Fix bug where Estate Dealer did not count Ares upgraded ocean tiles
+* Fix bug with gaining/spending energy when using Energy Market or Power Infrastructure
+
 ## 29 October 2020
 
 * Fix bug where GMO Contract incorrectly triggered before Pharmacy Union for microbe tags
