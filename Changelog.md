@@ -1,3 +1,8 @@
+## 3 November 2020
+
+* Make trade bonuses resolve simultaneously for all players
+* Fix bug where placing oceans next to hazard tiles in Ares incurred a production loss
+
 ## 1 November 2020
 
 * Fix bug where Estate Dealer did not count Ares upgraded ocean tiles
