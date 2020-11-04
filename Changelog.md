@@ -1,3 +1,8 @@
+## 4 November 2020
+
+* Prompt player to take corporation first action
+* Export "Random first player" configuration option when downloading settings JSON
+
 ## 3 November 2020
 
 * Make trade bonuses resolve simultaneously for all players
