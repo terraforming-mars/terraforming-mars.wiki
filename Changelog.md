@@ -1,3 +1,8 @@
+## 5 November 2020
+
+* Fix bug where Valley Trust could get negative MC by playing an unaffordable prelude as its first action
+* Fix bug where Aquifer Released by Public Council global event awarded TR and placement bonuses
+
 ## 4 November 2020
 
 * Prompt player to take corporation first action
