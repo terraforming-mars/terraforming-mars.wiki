@@ -1,3 +1,9 @@
+## 6 November 2020
+
+* Show TitanFloatingLaunchPad in trade payment options
+* Allow self removal on Ants and Predators
+* Fix bug where Atmoscoop caused game to be stuck if no actions were available
+
 ## 5 November 2020
 
 * Fix bug where Valley Trust could get negative MC by playing an unaffordable prelude as its first action
