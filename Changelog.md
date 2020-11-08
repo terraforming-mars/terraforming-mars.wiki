@@ -1,3 +1,10 @@
+## 8 November 2020
+
+* Add log for Utopia Invest action
+* Fix bug where Point Luna started with 3 extra MC
+* Fix bug where Virus removed only 1 animal resource instead of 2
+* Fix bug where cards that placed colonies could be played with no colonies available for placement
+
 ## 6 November 2020
 
 * Show TitanFloatingLaunchPad in trade payment options
