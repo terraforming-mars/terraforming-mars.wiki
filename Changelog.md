@@ -1,3 +1,7 @@
+## 10 November 2020
+
+* Set max values for Stormcraft spending floaters as heat
+
 ## 8 November 2020
 
 * Add log for Utopia Invest action
