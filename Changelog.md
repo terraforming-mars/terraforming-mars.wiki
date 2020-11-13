@@ -1,3 +1,8 @@
+## 12 November 2020
+
+* Implement drag-and-drop sorting functionality for cards in hand
+* Add logs for Extractor Balloons, Forced Precipitation and Jet Stream Microscrappers
+
 ## 10 November 2020
 
 * Set max values for Stormcraft spending floaters as heat
