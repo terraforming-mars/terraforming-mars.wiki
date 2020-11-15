@@ -16,3 +16,7 @@ It’s part of the main repo and available on [http://terraforming-mars.herokuap
 * `Arctic Algae` says "When anyone places an ocean tile, gain 2 Plants." This applies to `Ecological Survey`.
 
 Both of these were confirmed by the expansion designer. But if someone else places an ocean, you only gain two points.
+
+### For UI designers
+
+For the person who wants to update the iconography, an .xcf of the source material can be found at https://github.com/kberg/terraforming-mars-extras/blob/main/board_icons_ares.xcf
