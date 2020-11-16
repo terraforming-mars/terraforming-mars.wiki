@@ -1,5 +1,6 @@
 ## 12 November 2020
 
+* Add log for Market Manipulation
 * Fix issue with missing player colors in game log
 * Fix bug where Land Claim could not reserve Hellas South Pole spot
 * Fix bug where blue card effects were not removed upon Project Workshop discard action
