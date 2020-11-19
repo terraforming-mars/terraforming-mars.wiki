@@ -1,3 +1,8 @@
+## 19 November 2020
+
+* Fix bug where Mons could not properly pay itself when attacked by other players
+* Fix bugs for Mercury and Titania colonies
+
 ## 12 November 2020
 
 * Add log for Market Manipulation
