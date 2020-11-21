@@ -1,3 +1,7 @@
+## 21 November 2020
+
+* Fix bug where Sponsored Academies could not discard card drawn from Olympus Conference
+
 ## 19 November 2020
 
 * Fix bug where Mons could not properly pay itself when attacked by other players
