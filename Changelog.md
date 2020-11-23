@@ -1,3 +1,8 @@
+## 23 November 2020
+
+* Add logs for Stormcraft, Titan Shuttles and Hi-tech Lab
+* Fix bug where some colony placement cards incorrectly counted as cards with requirements
+
 ## 21 November 2020
 
 * Fix bug where Sponsored Academies could not discard card drawn from Olympus Conference
