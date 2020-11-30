@@ -1,3 +1,9 @@
+## 29 November 2020
+
+* Fix Robotic Workforce to work with Ares cards
+* Fix bug where Tactician could not be claimed with more than 5 cards with requirements
+* Fix bug where Diaspora Movement did not count player's own wild tags
+
 ## 23 November 2020
 
 * Add logs for Stormcraft, Titan Shuttles and Hi-tech Lab
