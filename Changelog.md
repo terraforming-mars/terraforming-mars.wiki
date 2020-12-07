@@ -1,3 +1,12 @@
+## 7 December 2020
+
+* Add sticky top bar for player info
+* Add logs for Sulphur-Eating Bacteria, Energy Market and Rotator Impacts
+* Fix bug where MSI corporation's effect did not apply to Rotator Impacts
+* Fix bug where Playwrights did not remove Law Suit card upon replay
+* Fix bug where Robotic Workforce could not copy Sponsored Mohole and Asteroid Deflection System
+* Fix bug where some cards could incorrectly spend 0 resources / decrease 0 production
+
 ## 29 November 2020
 
 * Fix Robotic Workforce to work with Ares cards
