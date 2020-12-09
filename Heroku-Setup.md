@@ -1,3 +1,11 @@
+***
+If you cloned the repo before Dec 2020, please switch branches from master to main. Otherwise, your server will not be up to date with the most current code.
+1) In your Terminal, git checkout main
+2) git pull origin main
+3) git push heroku main / git push heroku master
+***
+
+
 # To install and run
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on Terminal
 2. [Sign up](https://signup.heroku.com) for a free Heroku account
@@ -12,7 +20,7 @@
 
 # To update
 1. `cd` to the inside of terraforming-mars folder
-2. `git pull`
+2. `git pull origin main`
 3. `git push heroku master`
 
 # To set up a database for game seeds
