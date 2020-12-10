@@ -1,10 +1,6 @@
 ***
-If you cloned the repo before Dec 2020, please switch branches from master to main. Otherwise, your server will not be up to date with the most current code.
-1) In your Terminal, git checkout main
-2) git pull origin main
-3) git push heroku main / git push heroku master
+If you cloned the repo before Dec 2020, please switch branches from master to main by running git checkout main in your Terminal before updating normally. Otherwise, your server will not be up to date with the most current code.
 ***
-
 
 # To install and run
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on Terminal
@@ -16,12 +12,12 @@ If you cloned the repo before Dec 2020, please switch branches from master to ma
 7. `heroku login`
 8. Enter your Heroku credentials
 9. `heroku create [app name]` ([app name] is whatever you want to call your server. The server will eventually be [app name].herokuapp.com.)
-10. `git push heroku master`
+10. `git push heroku main`
 
 # To update
 1. `cd` to the inside of terraforming-mars folder
 2. `git pull origin main`
-3. `git push heroku master`
+3. `git push heroku main`
 
 # To set up a database for game seeds
 The free Heroku server falls asleep after 20-30 minutes of inactivity. You can set up a database to contain seeds from previously played games. Without setting this up, the seeds will be wiped after Heroku server goes to sleep. This instruction is from 13and3.
