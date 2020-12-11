@@ -44,7 +44,7 @@ Changes the victory condition: now reach 63 TR any way you can. A new Standard P
      variants. I think it won't look like this is looking down on them,
      I mean, why would we even have them all if we thought there was
      something bad about it? But, I just think it's something people
-     should be aware of, that's all. →
+     should be aware of, that's all. -->
 
 ## Unofficial Variants
 
