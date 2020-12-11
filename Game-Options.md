@@ -1,6 +1,6 @@
 TODO: **This page will replace [Variants] once reviewed and once I make sure the links from game creation don't break.** I also plan to organize the game creation interface and this page more consistently.
 
-# Game Configuration
+# Game Options
 
 The [Terraforming Mars web app](https://terraforming-mars.herokuapp.com) is programmed by enthusiasts who have played the game thousands of times. You can create a game using almost any mix of the expansions, variants, and other options detailed below.
 
@@ -33,8 +33,6 @@ Also see the "Randomize board tiles" option below.
 For each "regular" Research phase, upon drawing 4 cards the players then select one at a time, passing the rest (alternating direction per generation), finally choosing which of their four selected cards to buy in the usual way.
 ### World Government Terraforming
 Standard when Venus Next is included, but can be enabled or disabled separately. Each generation, the World Government raises one non-maxed global parameter (the outgoing start player chooses which one). Include to shorten the game.
-### Beginner Corporation (per-player)
-Gets new players into the game without having to make big decisions up front. Such a player will get 42 MC and 10 free cards instead of participating in the initial research phase. Not available if expansions other than Corporate Era are included.
 ### Solo mode (1-player only)
 A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! See the long list of rule changes (bottom of page) before playing. (No button: you get this mode if there's only one player.)
 ### TR63 Solo mode (1-player only)
@@ -57,7 +55,7 @@ Use drafting in the initial research phase. When drawing starting cards, draw on
 ### Fast Mode
 The player on turn must perform two actions, or be forced to pass. For a group who tend to be clear on their top two priorities most of the time, the game will play faster this way.
 ### Venus Milestone/Award (Venus Next only)
-Add Hoverlord/Venuphile to the game; or, if Random Milestones/Awards is in use, add them to the pools and choose 1 extra. Standard if using Venus Next (being able to turn it _off_ is the variant).
+Add Hoverlord/Venuphile to the game – or to the random pool (below). On by default (disabling it is the variant).
 ### Mandatory Venus Terraforming (Venus Next only)
 Endgame will not trigger until Venus is completed as well.
 ### TR Boost (per-player; under Beginner Options)
@@ -82,24 +80,26 @@ Rearranges the hex spaces of your selected map randomly, to provide a unique lay
 ## Filtering
 
 ### Custom Corporation List
-Choose what's in the corporation deck. Exclude the ones you hate, add some from expansions you aren't using, or try community corporations.
+Take the corps you hate out of the deck, add some from expansions you aren't using, or try a few community corporations.
 ### Custom Colonies List (Colonies only)
 Similarly for Colonies.
 ### Exclude certain cards
-List project and prelude cards by name to leave out of this game.
+List project and prelude cards by name (with autocompletion) to leave out of this game.
 ### Remove Negative Global Events (Turmoil only)
 Exclude all global events that decrease player resources, production or global parameters.
 
 ## Interface Options
 
 ### Set Predefined Game
-Replay a previous game by selecting the game seed. Everything will be the same, even the exact order all the decks are shuffled in.
+Enter a "seed" (the "game id" seen at the end of a Game Log) to replay that exact game, down to the shuffle order of every deck. Unselect "Random first player" to control which seat players are sent to.
 ### Allow Undo
-Players can undo only their first action of each turn (requires browser refresh afterward). Note that this can be abused to peek at the deck (but other players would see this happening, at least).
+Lets a player undo only the first action of any turn (requires browser refresh afterward). (This does enable peeking at the deck, but a player can't abuse this quirk invisibly, at least.)
 ### Random first player
-Seats all players at the table randomly.
+Seats all players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
 ### Show real-time VP
-Display real-time total score for all players, not only your own. All point sources are included, except that VPs for the chairperson and party leaders appear only once the endgame is triggered. Award points are assigned as shown on the award tracker (i.e., final production is not taken into account).
+Everyone will see a real-time VP total for their opponents instead of only themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
+### Beginner Corporation (per-player, under Beginner Options)
+Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
 
 ## Solo rules summary
 
@@ -108,20 +108,21 @@ Try to get as many victory points as you can, but don't fail to meet the victory
 There are quite a few rule changes:
 
 - Your starting Terraform Rating is 14 instead of 20.
-- Maxing global parameters does not trigger the endgame.
-- Instead, your win or loss is judged immediately after the production phase of generation 14 (with Prelude: 12).
+- Victory or defeat is judged immediately after the production phase of generation 14 (with Prelude: 12).
 - The victory condition depends on the mode:
-   - **Standard Solo:** you win if every global parameter is maximized at this time. (with Venus Next: this _does_ include the Venus track!)
-   - **TR 63 Solo:** you win if your Terraform Rating is 63 or higher at this time.
+   - **Standard Solo:** you win if every global parameter is maximized at this time. (Venus Next: this _does_ include the Venus track!)
+   - **TR 63 Solo:** you win if your Terraform Rating is at least 63 at this time.
 - Then the endgame proceeds normally, including final plant conversion. You can still get TR and improve your score, _but you can't reverse a loss._
 
-You have an imaginary opponent who doesn't do much:
+You have an imaginary opponent (who doesn't do much):
 - Has limitless production and inventory for you to attack and even "steal".
 - Has 2 cities, and a greenery tile next to each, placed randomly on the board. They're visible from the beginning, but once you play your corporation they will trigger its effects as though placed just then.
 
 Further details:
-- (with Colonies) During initial research, draw 4 colonies, choose 3 to be in the game, and decrease MC production 2 steps.
-- (with Turmoil) You get the Reds Party ruling bonus when your TR is 20 or less.
+- Game length is fixed: maxing global parameters won't trigger an early endgame.
+- There are no Milestones or Awards.
+- (with Colonies) At game start, lose 2 MC production. Draw 4 Colony Tiles and throw one out.
+- (with Turmoil) You get the Reds Party ruling bonus if your TR is 20 or less.
 - Officially, you are required to include the Corporate Era expansion (not currently enforced by the app).
 
 Some divergence between the current app and the behavior described here is tracked [here](https://github.com/bafolts/terraforming-mars/issues/2055).
