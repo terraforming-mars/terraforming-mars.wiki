@@ -91,4 +91,4 @@ Seats all players at the table randomly (otherwise, exactly as entered, beginnin
 ### Show real-time VP
 Everyone will see a real-time VP total for their opponents instead of only themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
 ### Beginner Corporation (per-player, under Beginner Options)
-Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
+Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does want it, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
