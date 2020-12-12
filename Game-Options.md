@@ -34,15 +34,9 @@ For each "regular" Research phase, upon drawing 4 cards the players then select 
 ### World Government Terraforming
 Standard when Venus Next is included, but can be enabled or disabled separately. Each generation, the World Government raises one non-maxed global parameter (the outgoing start player chooses which one). Include to shorten the game.
 ### Solo mode (1-player only)
-A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! See the long list of rule changes (bottom of page) before playing. (No button: you get this mode if there's only one player.)
+A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! (No button: you get this mode automatically if there's only one player.) (TODO: link to rules summary)
 ### TR63 Solo mode (1-player only)
-Changes the victory condition: now reach 63 TR any way you can. A new Standard Project "Buffer Gas" (16 MC -> 1 TR) available only in this game mode can help. All other Solo rules are unchanged.
-
-<!-- note: I don't intend this to appear to be *disparaging* unofficial
-     variants. I think it won't look like this is looking down on them,
-     I mean, why would we even have them all if we thought there was
-     something bad about it? But, I just think it's something people
-     should be aware of, that's all. -->
+Changes the victory condition: now reach 63 TR any way you can. A new Standard Project "Buffer Gas" (16 MC -> 1 TR) available only in this game mode can help.
 
 ## Unofficial Variants
 
@@ -72,8 +66,6 @@ Chooses milestones and awards meeting the conditions listed below. Synergy score
 - No pair with synergy score 7 or above. (Prohibit landlord & desert settler or terraformer & benefactor.)
 - At most two pairs that are 4+ in synergy score. (Allow two mayor & landlord or gardener & polar explorer.)
 
-![Distribution of MA frequencies](https://user-images.githubusercontent.com/14239220/96321571-e7730600-0fe3-11eb-8620-13abb96bbc6a.png)
-
 ### Randomize board tiles
 Rearranges the hex spaces of your selected map randomly, to provide a unique layout with every game.
 
@@ -81,19 +73,19 @@ Rearranges the hex spaces of your selected map randomly, to provide a unique lay
 
 ### Custom Corporation List
 Take the corps you hate out of the deck, add some from expansions you aren't using, or try a few community corporations.
-### Custom Colonies List (Colonies only)
-Similarly for Colonies.
 ### Exclude certain cards
 List project and prelude cards by name (with autocompletion) to leave out of this game.
+### Custom Colonies List (Colonies only)
+Choose what's in the colony pool, including community colonies.
 ### Remove Negative Global Events (Turmoil only)
-Exclude all global events that decrease player resources, production or global parameters.
+Exclude all global events that decrease player resources, production, or global parameters.
 
 ## Interface Options
 
 ### Set Predefined Game
-Enter a "seed" (the "game id" seen at the end of a Game Log) to replay that exact game, down to the shuffle order of every deck. Unselect "Random first player" to control which seat players are sent to.
+Enter a "seed" (the "game id" seen at the end of a Game Log) to replay that game, down to the exact shuffled order of every deck. Unselect "Random first player" to control which seat players are sent to.
 ### Allow Undo
-Lets a player undo only the first action of any turn (requires browser refresh afterward). (This does enable peeking at the deck, but a player can't abuse this quirk invisibly, at least.)
+Lets a player undo only the first action of any turn (requires browser refresh afterward). (A player could abuse this to peek at the deck, but at least they can't do this invisibly.)
 ### Random first player
 Seats all players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
 ### Show real-time VP
