@@ -1,4 +1,4 @@
-TODO: **This page will replace [Variants] once reviewed and once I make sure the links from game creation don't break.** I also plan to organize the game creation interface and this page more consistently.
+TODO: **This page will replace [Variants] once reviewed and once I make sure the links from game creation don't break.**
 
 # Game Options
 
@@ -100,29 +100,3 @@ Seats all players at the table randomly (otherwise, exactly as entered, beginnin
 Everyone will see a real-time VP total for their opponents instead of only themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
 ### Beginner Corporation (per-player, under Beginner Options)
 Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
-
-## Solo rules summary
-
-Try to get as many victory points as you can, but don't fail to meet the victory condition!
-
-There are quite a few rule changes:
-
-- Your starting Terraform Rating is 14 instead of 20.
-- Victory or defeat is judged immediately after the production phase of generation 14 (with Prelude: 12).
-- The victory condition depends on the mode:
-   - **Standard Solo:** you win if every global parameter is maximized at this time. (Venus Next: this _does_ include the Venus track!)
-   - **TR 63 Solo:** you win if your Terraform Rating is at least 63 at this time.
-- Then the endgame proceeds normally, including final plant conversion. You can still get TR and improve your score, _but you can't reverse a loss._
-
-You have an imaginary opponent (who doesn't do much):
-- Has limitless production and inventory for you to attack and even "steal".
-- Has 2 cities, and a greenery tile next to each, placed randomly on the board. They're visible from the beginning, but once you play your corporation they will trigger its effects as though placed just then.
-
-Further details:
-- Game length is fixed: maxing global parameters won't trigger an early endgame.
-- There are no Milestones or Awards.
-- (with Colonies) At game start, lose 2 MC production. Draw 4 Colony Tiles and throw one out.
-- (with Turmoil) You get the Reds Party ruling bonus if your TR is 20 or less.
-- Officially, you are required to include the Corporate Era expansion (not currently enforced by the app).
-
-Some divergence between the current app and the behavior described here is tracked [here](https://github.com/bafolts/terraforming-mars/issues/2055).
