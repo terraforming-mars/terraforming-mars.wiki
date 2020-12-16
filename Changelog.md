@@ -1,3 +1,9 @@
+## 16 December 2020
+
+* Add festive decorations to player board
+* Allow undoing actions 1 by 1 when all other players have passed or when in solo mode
+* Fix bug where Ecological Survey did not grant bonuses during WGT
+
 ## 7 December 2020
 
 * Add sticky top bar for player info
