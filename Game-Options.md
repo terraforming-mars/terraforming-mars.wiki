@@ -90,5 +90,7 @@ Lets a player undo only the first action of any turn (requires browser refresh a
 Seats all players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
 ### Show real-time VP
 Everyone will see a real-time VP total for their opponents instead of only themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
+### Show timers
+A stopwatch is displayed for each player, counting upward whenever the game is waiting on that player. For informational value only - there are no consequences on the game. 
 ### Beginner Corporation (per-player, under Beginner Options)
 Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does want it, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
