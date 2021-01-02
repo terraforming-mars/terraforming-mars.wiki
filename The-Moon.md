@@ -13,6 +13,8 @@ The expansion adds;
 
 https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bug, where major updates will go.
 
+It is available for preview at http://terraforming-mars-kberg.herokuapp.com
+
 ## Known issues
 * Of the 100 project cards, 84 have behavior, 53 have decent rendering.
 * Of the 10 corporation cards, 2 have behavior and rendering.
