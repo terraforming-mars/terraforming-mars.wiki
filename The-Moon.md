@@ -8,7 +8,7 @@ The expansion adds;
 
 * A separate board, which is the map of Moon itself, where you can place specific tiles.
 * Three additional global parameters, Colonization, Logistics and Mining. They also raise TR when increased.
-* 100 new project cards, 10 corporations, 5 preludes, 3 standard projects.
+* 100 new project cards, 10 corporations, 5 preludes, 3 standard projects, 2 milestones, 2 awards.
 * Colony, Mine, and Road tiles which will be used while building up the Moon map. They award game-end VPs like City-Forest tiles. (ie. Colony and Mine tiles benefit VPs from Road tiles adjacent to them).
 
 https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bug, where major updates will go.
