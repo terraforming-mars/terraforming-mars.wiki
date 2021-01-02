@@ -2,11 +2,7 @@
 
 State: very early feedback testing only.
 
-There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon)
-
-From that page:
-
-The expansion adds;
+There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
 
 * A separate board, which is the map of Moon itself, where you can place specific tiles.
 * Three additional global parameters, Colonization, Logistics and Mining. They also raise TR when increased.
