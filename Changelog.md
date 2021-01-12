@@ -1,4 +1,4 @@
-# 12 January 2021
+## 12 January 2021
 
 * Add resource values and protected plants to dashboard
 * Add buttons to hide played Automated and Event cards
@@ -10,7 +10,7 @@
 * Fix bug where Flooding could remove MC when oceans maxed
 * Fix bug where unbought cards were being added to hand
 
-# 4 January 2021
+## 4 January 2021
 
 * Remove festive decorations from player board
 * Show Standard Projects as graphical chips
