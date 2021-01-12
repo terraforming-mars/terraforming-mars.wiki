@@ -1,3 +1,24 @@
+# 12 January 2021
+
+* Add resource values and protected plants to dashboard
+* Add buttons to hide played Automated and Event cards
+* Add button for each game link to copy it to clipboard
+* Increase game retention to 10 days
+* Fix bug where TR boost would give too many TR
+* Fix bug where Undo can cause Self-Replicating Robots to eat your card
+* Fix bug where Strip Mine could be played without enough MC for Reds policy
+* Fix bug where Flooding could remove MC when oceans maxed
+* Fix bug where unbought cards were being added to hand
+
+# 4 January 2021
+
+* Remove festive decorations from player board
+* Show Standard Projects as graphical chips
+* Highlight Noctis and volcanic areas on the map
+* Fix bug where Buffer Gas was available in non-TR63 games
+* Fix bug where Beginner Corporation was in the corporation deck
+* Fix bug where Birds might not remove plant production
+
 ## 16 December 2020
 
 * Add festive decorations to player board
