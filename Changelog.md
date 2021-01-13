@@ -3,12 +3,15 @@
 * Add resource values and protected plants to dashboard
 * Add buttons to hide played Automated and Event cards
 * Add button for each game link to copy it to clipboard
+* Add Turmoil ruling party to sidebar
 * Increase game retention to 10 days
 * Fix bug where TR boost would give too many TR
+* Fix bug where Philares can place final greenery after passing
 * Fix bug where Undo can cause Self-Replicating Robots to eat your card
 * Fix bug where Strip Mine could be played without enough MC for Reds policy
 * Fix bug where Flooding could remove MC when oceans maxed
 * Fix bug where unbought cards were being added to hand
+* Implement rule that flipped Pharmacy Union counts as played event
 
 ## 4 January 2021
 
