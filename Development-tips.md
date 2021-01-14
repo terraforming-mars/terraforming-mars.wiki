@@ -2,7 +2,7 @@
 
 ## Browser debugging
 
-## Being a Database Superuser
+## Being a Database Superuser with the Local Filesystem Database.
 
 When developing, sometimes you need to manually test a very specific case: maybe you need 2 titanium and Security Fleet in the play area, or you need to be the Helion corporation. Maybe you're testing a solo game, and want the game to last a few more generations. Or maybe you just want 100,000 MC.
 
