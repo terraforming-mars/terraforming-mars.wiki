@@ -1,3 +1,10 @@
+## 14 January 2021
+
+* Add hotkey shortcuts
+* Remove Moon tag when the Moon expansion is not in play
+* Fix Helion card buying bugs
+* Fix bug where discarded cards are not shown in the log
+
 ## 12 January 2021
 
 * Add resource values and protected plants to dashboard
