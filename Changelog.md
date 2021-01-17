@@ -1,4 +1,5 @@
 ## 17 January 2021
+* Add automatic blue cards sorting
 * Fix timer and real-time VP
 * Fix Hi-tech lab bug that allows drawing 0 card
 * Fix missing space city labels
