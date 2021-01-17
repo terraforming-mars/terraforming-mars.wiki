@@ -1,3 +1,18 @@
+## 17 January 2021
+* Fix timer and real-time VP
+* Fix Hi-tech lab bug that allows drawing 0 card
+* Fix missing space city labels
+* Add game setup details on admin page and on the side bar
+* Fix a bug where players cannot pass
+
+## 16 January 2021
+* Add a line to separate event tag and none tag.
+
+## 15 January 2021
+* Switch hotkeys from 1,2,3,4 to A,S,D,F or the four keys next to CAPS LOCK if not QWERTY keyboard
+* Set timer to be on by default
+* Improve VP text consistency
+
 ## 14 January 2021
 
 * Add hotkey shortcuts
