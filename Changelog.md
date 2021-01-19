@@ -1,5 +1,5 @@
 ## 19 January 2021
-* Add more options randomized board tiles with
+* Add more options to randomized board tiles (fully randomized and randomized with ocean clumping)
 
 ## 18 January 2021
 * Fix Robotic Workforce bug with Space Elevator
