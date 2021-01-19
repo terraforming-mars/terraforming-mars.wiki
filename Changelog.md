@@ -1,3 +1,15 @@
+## 19 January 2021
+* Add more options randomized board tiles with
+
+## 18 January 2021
+* Fix Robotic Workforce bug with Space Elevator
+* Update Atmo Collector text
+* Fix Cutting Edge Tech bug
+* Add option for tile placement confirmation
+* Fix Playwright/Project Inspection infinite loop
+* Fix Tactician Milestone
+* Fix Turmoil resolution order
+
 ## 17 January 2021
 * Add automatic blue cards sorting
 * Fix timer and real-time VP
