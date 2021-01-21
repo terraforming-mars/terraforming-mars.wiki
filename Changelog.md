@@ -1,3 +1,10 @@
+## 21 January 2021
+* Fix Robotic Workforce bug with Building Industries
+
+## 20 January 2021
+* Add initial mc calculator during initial cards selection
+* Improve player board (resources and tag overview table)
+
 ## 18 January 2021
 * Fix Robotic Workforce bug with Space Elevator
 * Update Atmo Collector text
