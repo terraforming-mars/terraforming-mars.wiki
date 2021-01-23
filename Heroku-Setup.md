@@ -13,7 +13,7 @@ If you cloned the repo before Dec 2020, please switch branches from master to ma
 8. Enter your Heroku credentials
 9. `heroku create [app name]` ([app name] is whatever you want to call your server. The server will eventually be `[app name].herokuapp.com`,
    and the git repo will be `https://git.heroku.com/[app name].git.`)
-10. `git push heroku main`. If you want to push from another branch, for example, `dev`, use `dev:main` [ref](https://devcenter.heroku.com/articles/git#deploying-from-a-branch-besides-master))
+10. `git push heroku main`. If you want to push from another branch, for example, `dev`, use `dev:main` [ref](https://devcenter.heroku.com/articles/git#deploying-from-a-branch-besides-master)
 
 
 # To update
