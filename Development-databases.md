@@ -59,3 +59,13 @@ sudo -u postgres createdb terraforming-mars
 # .env file
 POSTGRES_HOST=postgresql://sammy:apassword@localhost/terraforming-mars
 ```
+
+## LocalFilesystem
+
+LocalFilesystem is a bunch of files stored in `./db/files/` (and is also
+therefore ignored by git) and stores files in readable JSON format. This
+allows you to edit games on the fly. (Though you will have to stop the server,
+edit the game file, and then restart the server.) It also stores game history
+in `./db/files/history/` which means you can compare past versions by running
+`diff` or perform undos by hand by copying files from the `history` directory,
+replacing the top-level entry.
