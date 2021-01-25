@@ -29,7 +29,7 @@ $ sudo apt update
 $ sudo apt install postgresql postgresql-contrib
 ```
 
-2. Create a user with your username, and give it admin priveleges (unless you are concerned about that, I suppose.)
+2. Create a user with a username, and give it admin priveleges (unless you are concerned about that, I suppose.)
 
 ```
 $ sudo -u postgres createuser --interactive
@@ -41,26 +41,21 @@ Shall the new role be a superuser? (y/n) y
 
 3. Give that new user a password
 ```
-$ sudo -u postgres createuser --interactive
-```
-[postgres] $ 
-Then give it a password
+$ sudo -u postgres psql
 
-$ psql
 postgres=# \du
-postgres=# alter user kberg with password 'apassword';
+postgres=# alter user sammp with password 'apassword';
+```
 
-
-Create the database:
+4. Create the database.
 
 ```
 sudo -u postgres createdb terraforming-mars
 ```
 
-
-Then update your .env file to indicate you want to connect to that postgresql instance.
+5. Then update your .env file to indicate you want to connect to that postgresql instance.
 
 ```
 # .env file
-POSTGRES_HOST=postgresql://kberg:apassword@localhost/terraforming-mars
+POSTGRES_HOST=postgresql://sammy:apassword@localhost/terraforming-mars
 ```
