@@ -13,6 +13,8 @@ https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bu
 
 It is available for preview at http://terraforming-mars-kberg.herokuapp.com
 
+You can get a look at all the cards, and the new map, at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. At the moment I'm not planning on using the version of the map with space bonuses.
+
 ## Known issues
 * Of the 100 project cards, 84 have behavior, 53 have decent rendering.
 * Of the 10 corporation cards, 2 have behavior and rendering.
