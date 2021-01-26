@@ -1,3 +1,7 @@
+## 23 January 2021
+* Fix undoing the first action going back to research phase
+* Update dialog box to allow turning off tile confirmation from the dialog box
+
 ## 21 January 2021
 * Fix Robotic Workforce bug with Building Industries
 
