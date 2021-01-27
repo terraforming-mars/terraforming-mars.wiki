@@ -1,5 +1,6 @@
 ## 27 January 2021
 * Add discount to player overview table
+* Add indicator for Jovian multipliers
 
 ## 23 January 2021
 * Fix undoing the first action going back to research phase
