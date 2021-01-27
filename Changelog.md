@@ -1,3 +1,6 @@
+## 27 January 2021
+* Add discount to player overview table
+
 ## 23 January 2021
 * Fix undoing the first action going back to research phase
 * Update dialog box to allow turning off tile confirmation from the dialog box
