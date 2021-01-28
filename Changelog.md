@@ -1,5 +1,6 @@
 ## 28 January 2021
 * Add discounts for Iapetus colony and Agendas' Unity #4
+* Fix disappearing initial draft label
 
 ## 27 January 2021
 * Add discount to player overview table
