@@ -1,3 +1,8 @@
+## 30 January 2021
+* Fix Turmoil delegate visual bug
+* Add Polish translation
+* Add no negative global event label to game setup details
+
 ## 29 January 2021
 * Add pink and orange as playable colors
 * Fix missing trade fleet for pink and orange
