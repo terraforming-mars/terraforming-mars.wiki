@@ -1,3 +1,8 @@
+## 29 January 2021
+* Add pink and orange as playable colors
+* Fix missing trade fleet for pink and orange
+* Add disease token icon for Pharmacy Union
+
 ## 28 January 2021
 * Add discounts for Iapetus colony and Agendas' Unity #4
 * Fix disappearing initial draft label
@@ -5,6 +10,7 @@
 ## 27 January 2021
 * Add discount to player overview table
 * Add indicator for Jovian multipliers
+* Fix many minor card text problems
 
 ## 23 January 2021
 * Fix undoing the first action going back to research phase
