@@ -1,3 +1,17 @@
+## 1 February 2021
+* Add mc indicator for Helion heat
+* Allow Pallas (fanmade colony) to send delegate from lobby
+* Add no negative global event label to game setup details
+* Reduce player overview table height when folded
+* Fix bug where Dirigibles and Psychrophiles were not accounted when determining whether Venus and plant cards can be played
+* Improve home page loading speed by reducing image size
+* Add button for hiding tiles and showing the tile bonuses below
+
+## 31 January 2021
+* Add the Moon expansion (alpha testing)
+* Fix names of some project cards (CEO's, Rad-chem, Titan floating-launchpad)
+* Improve timer to show hour digit only when needed
+
 ## 30 January 2021
 * Fix Turmoil delegate visual bug
 * Add Polish translation
