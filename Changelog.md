@@ -1,3 +1,8 @@
+## 2 February 2021
+* Improve search box in the card list page (.../debug-ui)
+* Improve undo in case of consecutive undo
+* Show cards during the initial research phase while waiting for other players
+
 ## 1 February 2021
 * Add mc indicator for Helion heat
 * Allow Pallas (fanmade colony) to send delegate from lobby
