@@ -11,10 +11,7 @@ There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/22731
 
 https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bug, where major updates will go.
 
-It is available for preview at http://terraforming-mars-kberg.herokuapp.com
-
-You can get a look at all the cards, and the new map, at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. At the moment I'm not planning on using the version of the map with space bonuses.
-
+You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. It's currently using the map from the first link on the main discussion thread (5 rows) but will be adapted to use the 6 rows on this map, including the space and track bonuses.
 <section id="status">
 
 ## Current status
