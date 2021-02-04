@@ -1,5 +1,6 @@
 ## 3 February 2021
 * Make the deployment time on the homepage more readable for Heroku deployment
+* Add Discord invite link to the create game page
 
 ## 2 February 2021
 * Improve search box in the card list page (.../debug-ui)
