@@ -1,3 +1,6 @@
+## 3 February 2021
+* Make the deployment time on the homepage more readable for Heroku deployment
+
 ## 2 February 2021
 * Improve search box in the card list page (.../debug-ui)
 * Improve undo in case of consecutive undo
