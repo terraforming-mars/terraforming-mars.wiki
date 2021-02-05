@@ -1,3 +1,8 @@
+## 4 February 2021
+* Add 'drafting' and 'researching' status in place of 'active' and 'next' during drafting and research phase
+* Add victory point breakdown for the Moon
+* Fix visual bugs of two Moon cards (Hypersensitive Silicon Chip Factory and Luna Train Station)
+
 ## 3 February 2021
 * Make the deployment time on the homepage more readable for Heroku deployment
 * Add Discord invite link to the create game page
