@@ -74,3 +74,5 @@ Exclude all global events that decrease player resources, production or global p
 Replay a previous game by selecting the game seed.
 ### Venus Terraforming
 Require Venus track to be completed to trigger game end.
+### Moon Terraforming
+Require Moon track to be completed to trigger game end.
