@@ -1,3 +1,13 @@
+## 7 February 2021
+* Show Buffer Gas option only in solo 63TR mode
+* Make currently unplayable cards darken instead of grayscale
+* Update energy production box to show energy to heat conversion
+* Put standard project option below pass
+
+## 6 February 2021
+* Show all standard projects at all time
+
+
 ## 4 February 2021
 * Add 'drafting' and 'researching' status in place of 'active' and 'next' during drafting and research phase
 
