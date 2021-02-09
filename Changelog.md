@@ -1,3 +1,7 @@
+## 8 February 2021
+* Show discount on cards
+* Fix cards not showing resources (animals, microbes, etc)
+
 ## 7 February 2021
 * Show Buffer Gas option only in solo 63TR mode
 * Make currently unplayable cards darken instead of grayscale
