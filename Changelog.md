@@ -1,3 +1,8 @@
+## 9 February 2021
+* Add animated browser tab title when waiting for input
+* Move pass back below standard projects
+* Add seasonal decorations
+
 ## 8 February 2021
 * Show discount on cards
 * Fix cards not showing resources (animals, microbes, etc)
