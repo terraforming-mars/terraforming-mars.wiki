@@ -52,8 +52,10 @@ Use drafting in the initial research phase. When drawing starting cards, draw on
 The player on turn must perform two actions, or be forced to pass. For a group who tend to be clear on their top two priorities most of the time, the game will play faster this way.
 ### Venus Milestone/Award (Venus Next only)
 Add Hoverlord/Venuphile to the game – or to the random pool (below). On by default (disabling it is the variant).
-### Mandatory Venus Terraforming (Venus Next only)
+### Mandatory Venus Terraforming (Venus Next, non-solo only)
 Endgame will not trigger until Venus is completed as well.
+### Mandatory Moon Terraforming (The Moon, non-solo only)
+Endgame will not trigger until the Moon tracks are completed as well.
 ### TR Boost (per-player; under Beginner Options)
 Give player(s) up to 10 additional starting TR as a game handicap. Or, give all players the same boost to slightly shorten the game.
 
