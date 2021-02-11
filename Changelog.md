@@ -1,3 +1,6 @@
+## 10 February 2021
+* Update the discount price with reverse design
+
 ## 9 February 2021
 * Add animated browser tab title when waiting for input
 * Move pass back below standard projects
