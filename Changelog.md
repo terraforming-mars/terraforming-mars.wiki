@@ -1,3 +1,7 @@
+## 11 February 2021
+* Include Community Expansion preludes in initial mc calculator
+* Allow Research Network to be copied by Robotic Workforce
+
 ## 10 February 2021
 * Update the discount price with reverse design
 
