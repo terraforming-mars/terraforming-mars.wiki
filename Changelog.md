@@ -1,3 +1,18 @@
+## 20 February 2021
+* Add an error message when there are not enough corporations selected
+* Upgrade Turmoil send delegate action with graphics
+* Show selected metal choice for Mining Rights and Mining Area
+
+## 19 February 2021
+* Made unavailable cards brighter
+* Add player aid page (question mark icon on the side bar) which contains game symbols, standard projects, game phases, and hotkeys
+* Fix buffer gas not available without Prelude
+* Change seasonal decoration, add Mars Perseverance
+
+## 18 February 2021
+* Add tutorial mode option under Preferences to show default metal values and milestone/award costs
+* Update the game log to allow pausing, resuming and selecting by generation.
+
 ## 11 February 2021
 * Include Community Expansion preludes in initial mc calculator
 * Allow Research Network to be copied by Robotic Workforce
