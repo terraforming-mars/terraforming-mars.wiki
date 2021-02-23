@@ -1,3 +1,6 @@
+## 22 February 2021
+* Fix discount not showing for Teractor and other corporation
+
 ## 20 February 2021
 * Add an error message when there are not enough corporations selected
 * Upgrade Turmoil send delegate action with graphics
