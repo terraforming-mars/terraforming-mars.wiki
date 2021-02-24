@@ -1,3 +1,6 @@
+## 23 February 2021
+* Add card ownership label for Ants and Predators action
+
 ## 22 February 2021
 * Fix discount not showing for Teractor and other corporation
 
