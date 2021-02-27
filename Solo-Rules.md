@@ -16,7 +16,7 @@ Try to meet the victory condition in time, and score as many VPs as you can in t
 * There are no milestones or awards.
 * You have an invisible opponent. This player doesn't *do* anything, but:
    * has 2 city tiles, and a greenery tile next to each, placed randomly (details on [page 13](https://www.fryxgames.se/TerraformingMars/TMRULESFINAL.pdf#page=13)). Though already visible on the board from the start, they are technically played just after your corporation and *can* trigger [its effects](https://raw.githubusercontent.com/vsrisuknimit/tm-discord-bot/master/TM_cards/corp08-tharsis_republic.png). They have no player cube, but are real [opponent tiles](https://raw.githubusercontent.com/vsrisuknimit/tm-discord-bot/master/TM_cards/corp35-philares.png).
-   * has infinite production and resources of all kinds. Your cards can reduce/remove them, and it's treated as having [actually happened](https://ssimeonoff.github.io/cards-list#124#C02#035#024#X16) despite being invisible.
+   * has infinite production and resources of all kinds. Your cards can reduce/remove them, and it's treated as having [actually happened](https://ssimeonoff.github.io/cards-list#024#035#124#C02#X16#CORP34) despite being invisible.
 
 ## Expansion changes/clarifications
 
