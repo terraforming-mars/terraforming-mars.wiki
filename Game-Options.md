@@ -1,4 +1,5 @@
 TODO: **This page will replace [Variants] once reviewed and once I make sure the links from game creation don't break.**
+TODO: Consider closer alignment between the organization of this page and the organization of the game creation pages.
 
 # Game Options
 
