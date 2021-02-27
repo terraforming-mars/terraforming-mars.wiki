@@ -91,9 +91,9 @@ Exclude all global events that decrease player resources, production, or global 
 ### Set Predefined Game
 Note the "game id" seen at the start or end of a Game Log; choose it here to replay that game, down to the exact shuffled order of every deck. Unselect "Random first player" to control which seat players are sent to.
 ### Allow Undo
-Lets a player undo only the first action of any turn (requires browser refresh afterward). (A player could abuse this to peek at the deck, but at least they can't do this invisibly.)
+Lets players undo their first action of any Action Phase turn (requires browser refresh afterward). In Solo, you can undo repeatedly, all the way back to the start of the phase (refresh after *each*!). Note that in either case, Undo can be abused to peek at the deck.
 ### Random first player (multiplayer only)
-Seats all players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
+Seats *all* players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
 ### Show real-time VP (multiplayer only)
 Everyone will see a real-time VP total for their opponents, not just for themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
 ### Show timers
