@@ -4,7 +4,7 @@ Try to meet the victory condition in time, and score as many VPs as you can in t
 
 ## How it works
 
-* You always play exactly 14 generations (subject to "Expansion changes" below). Maxing parameters early does not end the game.
+* You always play a fixed number of generations: 14 for the base game, but subject to "Expansion changes" below. Maxing parameters early does not end the game.
 * In the final generation, victory is checked immediately after production. The victory condition depends on the game option you chose:
    * **Standard Solo Mode:** win if every global parameter is maxed at this time.
    * **TR Solo Mode:** win if your TR is 63 or higher at this time. In this mode an extra Standard Project is available, called "Buffer Gas": pay 16 MC for 1 TR.
@@ -23,10 +23,10 @@ Try to meet the victory condition in time, and score as many VPs as you can in t
 Either solo mode can be played with any combination of expansions, except that the Corporate Era expansion is always mandatory.
 
 * **Prelude:** The game ends 2 generations earlier (e.g., 12 instead of 14).
-* **Colonies:** At game start, lose 2 MC production. Draw 4 colony tiles and discard one.
+* **Colonies:** At game start, lose 2 MC production. During Initial Research, draw 4 colony tiles and discard one.
 * **Turmoil:** The Reds Party ruling bonus is awarded if your TR is 20 or less. Your invisible opponent has no delegates; there are only yours and the neutral ones.
 * **Venus Next:** In Standard Solo Mode only: the Venus track must also be maxed to win. You get to control every World Government Terraforming.
-* **The Moon:** *(experimental rule)* In Standard Solo Mode only: all Moon tracks must also be maxed to win, but you get to play 2 extra generations.
+* **The Moon** [fan expansion]: *(experimental rule)* In Standard Solo Mode only: all Moon tracks must also be maxed to win, but you get to play 2 extra generations.
 
 ## Known issues
 
