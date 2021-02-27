@@ -31,16 +31,18 @@ Also see the "Randomize board tiles" option below.
 
 ## Official Variants
 
-### Draft variant
+### Draft variant (multiplayer only)
 For each "regular" Research phase, upon drawing 4 cards the players then select one at a time, passing the rest (alternating direction per generation), finally choosing which of their four selected cards to buy in the usual way.
 ### World Government Terraforming
 Standard when Venus Next is included, but can be enabled or disabled separately. Each generation, the World Government raises one non-maxed global parameter (the outgoing start player chooses which one). Include to shorten the game.
 ### Solo mode (1-player only)
-A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! (No button: you get this mode automatically if there's only one player.) (TODO: link to rules summary)
+See [Solo Rules](../Solo-Rules). A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! (No button: you get this mode automatically if there's only one player.)
 ### TR63 Solo mode (1-player only)
-Changes the victory condition: now reach 63 TR any way you can. A new Standard Project "Buffer Gas" (16 MC -> 1 TR) available only in this game mode can help.
+Changes the victory condition: now reach 63 TR any way you can. A new Standard Project "Buffer Gas" (16 MC -> 1 TR), available only in this game mode, can help.
 
 ## Unofficial Variants
+
+These mostly apply to multiplayer games only, except Starting Corporations and Randomize Board Tiles.
 
 ### Six-player game
 To play this variant... add a sixth player. And maybe prepare for severe claustrophobia. No rule changes.
@@ -87,14 +89,14 @@ Exclude all global events that decrease player resources, production, or global 
 ## Interface Options
 
 ### Set Predefined Game
-Enter a "seed" (the "game id" seen at the end of a Game Log) to replay that game, down to the exact shuffled order of every deck. Unselect "Random first player" to control which seat players are sent to.
+Note the "game id" seen at the start or end of a Game Log; choose it here to replay that game, down to the exact shuffled order of every deck. Unselect "Random first player" to control which seat players are sent to.
 ### Allow Undo
 Lets a player undo only the first action of any turn (requires browser refresh afterward). (A player could abuse this to peek at the deck, but at least they can't do this invisibly.)
-### Random first player
+### Random first player (multiplayer only)
 Seats all players at the table randomly (otherwise, exactly as entered, beginning with the generation-one start player).
-### Show real-time VP
-Everyone will see a real-time VP total for their opponents instead of only themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
+### Show real-time VP (multiplayer only)
+Everyone will see a real-time VP total for their opponents, not just for themselves. Includes all point sources, but chairperson/party-leader VPs appear only once the endgame is triggered. Award VPs are assigned as shown on the award tracker (i.e., ignoring that a final production will happen).
 ### Show timers
 A stopwatch is displayed for each player, counting upward whenever the game is waiting on that player. For informational value only - there are no consequences on the game. 
 ### Beginner Corporation (per-player, under Beginner Options)
-Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does want it, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option.
+Technically the game would start by offering each player a B.C., but that would get very old. So if anyone does want it, choose it here. Gets them into the game quicker without having to make big decisions up front. Expansions except Corporate Era disable this option. In solo just flip the switch called "Beginner".
