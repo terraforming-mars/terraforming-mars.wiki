@@ -7,7 +7,7 @@ The [Terraforming Mars web app](https://terraforming-mars.herokuapp.com) is prog
 
 ## Expansions
 
-Besides what the brief description says, each expansion also adds more corporations and project cards.
+Besides what the brief description below says, most expansions also adds more corporations and project cards.
 
 * All (a shortcut button to select all official expansions with a single click)
 * Corporate Era (the complete base game; most never play without it)
