@@ -1,3 +1,5 @@
+**TODO: This is a proposed new "Help" page. Its goal is to convey complete and correct understanding to readers, in as simple a manner as humanly possible. If the proposal is not accepted, please delete it.**
+
 # Rule changes for Solo (1-player) play
 
 Try to meet the victory condition in time, and score as many VPs as you can in the process.
