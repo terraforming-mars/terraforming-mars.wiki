@@ -12,13 +12,13 @@ State: Alpha.
 Game is in alpha. Some cards are still being added, most cards work. A new board is in flight. Many of the cards look TERRIBLE.
 </section>
 
-## Things to fix before Beta
+### Things to fix before Beta
 
 1.  New moon board (in review)
 2.  Fix the cards with the most egregous visualization issues.
 3.  Include the milestone and award.
 
-## Known issues
+### Known issues
 * Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
 * Both milestones and awards have been coded, not rendered.
 * https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
