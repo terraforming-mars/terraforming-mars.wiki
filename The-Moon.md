@@ -28,9 +28,9 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
 
 * https://github.com/bafolts/terraforming-mars/issues/2781: https://github.com/bafolts/terraforming-mars/issues/2781
 
-### Things to fix before removing the Beta tag:
+* https://github.com/bafolts/terraforming-mars/issues/2765 - decide on whether moon parameters are global parameters.
 
-*  https://github.com/bafolts/terraforming-mars/issues/2765 - decide on whether moon parameters are global parameters.
+* https://github.com/bafolts/terraforming-mars/issues/2241 - New Standard Projects cards are too small for The Moon.
 
 ## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
