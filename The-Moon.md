@@ -19,9 +19,18 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
 3.  Include the milestone and award.
 
 ### Known issues
+
 * Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
+
 * Both milestones and awards have been coded, not rendered.
+
 * https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
+
+* https://github.com/bafolts/terraforming-mars/issues/2781: https://github.com/bafolts/terraforming-mars/issues/2781
+
+### Things to fix before removing the Beta tag:
+
+*  https://github.com/bafolts/terraforming-mars/issues/2765 - decide on whether moon parameters are global parameters.
 
 ## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
