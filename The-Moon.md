@@ -1,7 +1,19 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym)
 
-State: Usable, but continually updated.
+State: Alpha.
 
+## Game options:
+**Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
+**Solo:** When playing solo with The Moon, and not playing the TR63 option, Mandatory Moon Terraforming is included by default.
+
+## Current status
+Game is in alpha. Some cards are still being added, most cards work. A new board is in flight. Many of the cards look TERRIBLE.
+</section>
+
+## Known issues
+* Both milestones and awards have been coded, not rendered.
+
+## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
 
 * A separate board, which is the map of Moon itself, where you can place specific tiles.
@@ -13,12 +25,3 @@ https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bu
 
 You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. It's currently using the map from the first link on the main discussion thread (5 rows) but will be adapted to use the 6 rows on this map, including the space and track bonuses.
 <section id="status">
-
-## Current status
-Over half the cards are working, as is most of the moon game's infrastructure. The game is usable. But note that the game will be changing as more cards appear, and even as behavior changes. As such, give it a try, but expect to find bugs, and please report them.
-</section>
-
-## Known issues
-* Both milestones and awards have been coded, not rendered.
-* This game relies on being able to pay units of steel and titanium as part of a card's cost, and not because of building or space tags. It is VERY EASY to circumvent this in certain circumstances, where you will wind up with a negative number of steel or titanium units.
-* Titanium Market Monopolists and Steel Market Monopolists are very easy to work around, and also have terrible UI.
