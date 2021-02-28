@@ -3,8 +3,10 @@
 State: Alpha.
 
 ## Game options:
-**Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
-**Solo:** When playing solo with The Moon, and not playing the TR63 option, Mandatory Moon Terraforming is included by default.
+
+*   **Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
+
+*   **Solo:** When playing solo with The Moon, and not playing the TR63 option, Mandatory Moon Terraforming is included by default.
 
 ## Current status
 Game is in alpha. Some cards are still being added, most cards work. A new board is in flight. Many of the cards look TERRIBLE.
