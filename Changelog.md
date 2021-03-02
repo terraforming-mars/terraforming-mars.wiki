@@ -1,3 +1,19 @@
+## 2 March 2021
+* Add Bio Printing Facility promo card
+
+## 1 March 2021
+* Add confirmation dialog when zero card is selected during initial research phase
+* Fix bug where cards do not show up for some users
+* Add auto-connecting before showing 'Unexpected Server Response' error
+* Fix Venus Next Milestone showing in game setting details when playing without Venus
+
+## 28 February 2021
+* Make the Moon board larger
+
+## 26 February 2021
+* Fix bug where the admin page becomes inaccessible after opening once
+
+
 ## 23 February 2021
 * Add card ownership label for Ants and Predators action
 
