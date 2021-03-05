@@ -1,3 +1,11 @@
+## 4 March 2021
+* Add Turmoil Scientists policy use markers
+* Show Prelude cards in hand before playing
+* Improve Mars University log
+
+## 3 March 2021
+* Improve log loading
+
 ## 2 March 2021
 * Add Bio Printing Facility promo card
 
