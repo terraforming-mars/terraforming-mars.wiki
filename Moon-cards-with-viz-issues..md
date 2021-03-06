@@ -4,7 +4,6 @@ High priority:
 * Copernicus Tower
 * HE3 Production Quotas
 * Luna Mining hub
-* Every Corporation
 
 
 Medium:
@@ -36,3 +35,4 @@ Low priority:
 * Sinus Iridium Road Network
 * We Grow As One: is it correct?
 * The two standard projects Lunar Habitat and Lunar Mine.
+* Every Corporation
