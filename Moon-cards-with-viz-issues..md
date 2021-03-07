@@ -1,11 +1,5 @@
 Moon cards with viz issues:
 
-High priority:
-* Copernicus Tower
-* HE3 Production Quotas
-* Luna Mining hub
-
-
 Medium:
 * Darkside Incubation Plant
 * Darkside Mining Syndicate
@@ -27,6 +21,7 @@ Medium-Low (requirements)
 
 Low priority:
 * Restore the Moon custom icon
+* HE3 Production Quotas
 * Ancient Shipyards: needs a resource icon
 * Grand Luna Academy
 * Luna Trade Station
@@ -34,3 +29,4 @@ Low priority:
 * We Grow As One: is it correct?
 * The two standard projects Lunar Habitat and Lunar Mine.
 * Every Corporation
+* Luna Mining hub
