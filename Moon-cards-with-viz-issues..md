@@ -31,8 +31,6 @@ Low priority:
 * Grand Luna Academy
 * Luna Trade Station
 * Mare Serenitatis Mine
-* Processor Factory
-* Sinus Iridium Road Network
 * We Grow As One: is it correct?
 * The two standard projects Lunar Habitat and Lunar Mine.
 * Every Corporation
