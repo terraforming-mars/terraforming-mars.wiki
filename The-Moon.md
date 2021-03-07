@@ -18,7 +18,7 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
 2.  Fix the cards with the most egregous visualization issues. (In review)
 3.  Include the milestone and award. (Under development)
 
-### Known issues
+### Known issues and AIs
 
 * Merge addTiles. It won't be that bad.
 
@@ -34,6 +34,8 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
   * Remember to  add TurmoilHandler.onGlobalParameterIncrease(player, GlobalParameter.TEMPERATURE, steps);
 
 * https://github.com/bafolts/terraforming-mars/issues/2241 - New Standard Projects cards are too small for The Moon.
+
+* Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
 
 ## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
