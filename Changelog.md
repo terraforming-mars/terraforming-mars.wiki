@@ -1,3 +1,6 @@
+## 6 March 2021
+* Update player board
+
 ## 4 March 2021
 * Add Turmoil Scientists policy use markers
 * Show Prelude cards in hand before playing
