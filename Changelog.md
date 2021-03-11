@@ -1,3 +1,9 @@
+## 10 March 2021
+* Fix game log not showing on the end game page
+
+## 9 March 2021
+* Change 'your turn' browser tab animation to be more visible
+
 ## 6 March 2021
 * Update player board
 
