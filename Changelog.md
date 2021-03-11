@@ -1,3 +1,6 @@
+## 11 March 2021
+* Add counter for active (blue) card actions
+
 ## 10 March 2021
 * Fix game log not showing on the end game page
 
