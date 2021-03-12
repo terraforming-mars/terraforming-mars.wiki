@@ -12,15 +12,27 @@ thing to know about SQLite is that everything is stored in one file locally on y
 filesystem. In fact, it's stored in your repo's directory in the file `./db/game.db`
 (`./db` is in `.gitignore` for this purpose.)
 
+Pros/cons
++ So simple to set up, it works even if you don't do anything
+- Beacuse of how Heroku works, if your instanceisn't touched for a few hours, the database disappears. I mean completely deleted, never to return.
+- It's not clear whether Heroku's version of SQLite supports the JSON1 extension https://www.sqlite.org/json1.html which would make it easy to change
+  data in a running database. That said, once an instance starts, the entire game is kept in memory only.
+- Cannot query the database from your local computer.
+
 ## PostgreSQL
 
-PostgreSQL is the preferred database for running on production. But how are you going
-to test changes to PostgreSQL code without a local database? Here's how to create your
-own local database. (This assumes you're using Ubuntu, but you can find the document
+PostgreSQL is the preferred database for running on production.
+
++ Free on Heroku for development instances
++ Preserves data even if your server shuts down or restarts.
+- Takes some work to set up.
++ Supports querying JSON out of the box.
++ Can run queries from your local computer using `heroku pg:psql`
+
+### Setting up a development instance
+(This assumes you're using Ubuntu, but you can find the document
 for your operating system anywhere.) I followed [these instructions]
 (https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04)
-
-(I'm no PostgreSQL expert here, so you're a bit on your own for details. But PLEASE update this document if you can.)
 
 1. Make sure PostgreSQL is installed and up to date:
 
