@@ -81,3 +81,11 @@ edit the game file, and then restart the server.) It also stores game history
 in `./db/files/history/` which means you can compare past versions by running
 `diff` or perform undos by hand by copying files from the `history` directory,
 replacing the top-level entry.
+
+Pros/cons
++ Very easy to set up.
++ Very easy to change data, just find the file you're interested in and edit it. (And then restart your server.)
++ Very easy to perform an arbitrary rollback. Just copy the old version from the `history` directory to the `files`
+directory.
+- Not fully compliant with the database API.
+- Not for production use.
