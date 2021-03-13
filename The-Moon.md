@@ -2,6 +2,10 @@
 
 State: Alpha.
 
+## How to play?
+
+[Here are the rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules).
+
 ## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
 
