@@ -15,8 +15,9 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
 ### Things to fix before Beta
 
 1.  New moon board (:heavy_check_mark:)
-2.  Fix the cards with the most egregous visualization issues. (In review)
-3.  Include the milestone and award. (Under development)
+2.  Fix the cards with the most egregous visualization issues (:heavy_check_mark:)
+3.  Include the milestone and award. (In Review)
+4.  Moon participates in WGT (In development)
 
 ### Known issues and AIs
 
