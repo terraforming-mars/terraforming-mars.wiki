@@ -7,7 +7,7 @@
 * A new tag (moon)
 * 3 new terraforming tracks
 * 3 new standard projects
-* 2 New Milestones, 2 New Awards
+* 2 new Mmlestones, 2 new awards
 
 ## Rules & Gameplay
 The Moon expansion introduces three different tracks which symbolize the colonization and
