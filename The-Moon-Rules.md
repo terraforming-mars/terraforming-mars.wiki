@@ -30,7 +30,7 @@ This is in addition to any alloy spent when
 those project cards have building or space tags. (Fortunately very few project cards have
 a building tag and a steel payment requirement, or a space tag and a titanium payment requirement.)
 
-### Track advancement
+## Track advancement
 The three tracks (Colonization Rate, Mining Rate, Logistics Rate) represent progress in
 developing a resource pipeline on The Moon. Placing a colony tile, mine tile or road tile
 increase the corresponding track one step. Any time you increase one of these three rates
@@ -42,12 +42,12 @@ you TR for each increased step without placing a tile.
 When playing with The Moon, these three parameters are considered Global Parameters, and are
 impacted by cards like Inventrix.
 
-#### World Government Terraforming
+### World Government Terraforming
 If you are playing with World Government Terraforming, you will be given options to place mines,
 colonies and roads. These will raise their associated tracks but like any solar phase benefits, are
 lost to the player directing the World Government.
 
-### Tiles
+## Tiles
 
 Mines, colonies and roads are placed either by playing project cards, or through the three new standard projects.
 
@@ -74,7 +74,7 @@ Variant 1: You can use steel as 2MC to pay for “Build Road” standard action 
 Variant 2: You can pay 3MC instead of paying 1 Steel for “Build Road” and pay 4MC instead of
 paying 1 Titanium for “Build Mine” and “Build Colony” actions.c. Milestones & Awards
 
-### Milestones and awards
+## Milestones and awards
 
 These additional milestones and awards can be added on top of existing ones or may be used to
 replace them.
@@ -88,7 +88,7 @@ replace them.
 * Lunar Magnate: Have the most tiles placed on moon.
 * Full Moon: Have the most number of moon tags played.
 
-### Differences from the base rules
+## Differences from the base rules
 
 I'll get to this, but I want to talk about how this is using the non-standard map, and even made derivatives from that. How it uses the advanced card set not listed on the first comment of the bgg post, and how not every card is implemented. Some other changes include
 very minor ones on the project cards. But also, milestones counts went from 4 to 6, since we're using a larger moon and more project cards.
