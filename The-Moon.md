@@ -45,6 +45,8 @@ You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlN
 
 * Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
 
+* https://github.com/bafolts/terraforming-mars/issues/2951 - consider making standard projects easier to pay for.
+
 ### Remaining cards with viz issues
 
 Medium: Darkside Incubation Plant, Darkside Mining Syndicate, Darkside Observatory, Earth Embassy, Luna Political Institute, Luna Project Office, Luna Train Station, Mooncrate Block Factory, Staging Station Behemoth
