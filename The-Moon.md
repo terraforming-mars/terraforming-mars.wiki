@@ -24,14 +24,9 @@ Game is in alpha. Some cards are still being added, most cards work. A new board
 
 * Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
 
-* Both milestones and awards have been coded, not rendered.
-
 * https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
 
 * https://github.com/bafolts/terraforming-mars/issues/2781: Moon: Colonist shuttles made alloys negative, and player couldn't play cards #2781
-
-* https://github.com/bafolts/terraforming-mars/issues/2765 - decide on whether moon parameters are global parameters.
-  * Remember to  add TurmoilHandler.onGlobalParameterIncrease(player, GlobalParameter.TEMPERATURE, steps);
 
 * https://github.com/bafolts/terraforming-mars/issues/2241 - New Standard Projects cards are too small for The Moon.
 
