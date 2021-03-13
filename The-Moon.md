@@ -33,7 +33,7 @@ You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlN
 1.  New moon board (:heavy_check_mark:)
 2.  Fix the cards with the most egregous visualization issues (:heavy_check_mark:)
 3.  Include the milestone and award. (In Review)
-4.  Moon participates in WGT (In development)
+4.  Moon participates in WGT (In review)
 
 ### Other issues and AIs
 
