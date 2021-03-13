@@ -2,35 +2,6 @@
 
 State: Alpha.
 
-## Game options:
-
-*   **Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
-
-*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two extra generations to complete the game.
-
-</section>
-
-### Things to fix before Beta
-
-1.  New moon board (:heavy_check_mark:)
-2.  Fix the cards with the most egregous visualization issues (:heavy_check_mark:)
-3.  Include the milestone and award. (In Review)
-4.  Moon participates in WGT (In development)
-
-### Known issues and AIs
-
-* Merge addTiles. It won't be that bad.
-
-* Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
-
-* https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
-
-* https://github.com/bafolts/terraforming-mars/issues/2781: Moon: Colonist shuttles made alloys negative, and player couldn't play cards #2781
-
-* https://github.com/bafolts/terraforming-mars/issues/2241 - New Standard Projects cards are too small for The Moon.
-
-* Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
-
 ## What it is
 There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
 
@@ -44,7 +15,37 @@ https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bu
 You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. It's currently using the map from the first link on the main discussion thread (5 rows) but will be adapted to use the 6 rows on this map, including the space and track bonuses.
 <section id="status">
 
-## Remaining cards with viz issues
+## Game options:
+
+*   **Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
+
+*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two extra generations to complete the game.
+
+</section>
+
+## Issues
+### Things to fix before Beta
+
+1.  New moon board (:heavy_check_mark:)
+2.  Fix the cards with the most egregous visualization issues (:heavy_check_mark:)
+3.  Include the milestone and award. (In Review)
+4.  Moon participates in WGT (In development)
+
+### Other issues and AIs
+
+* Merge addTiles. It won't be that bad.
+
+* Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
+
+* https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
+
+* https://github.com/bafolts/terraforming-mars/issues/2781: Moon: Colonist shuttles made alloys negative, and player couldn't play cards #2781
+
+* https://github.com/bafolts/terraforming-mars/issues/2241 - New Standard Projects cards are too small for The Moon.
+
+* Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
+
+### Remaining cards with viz issues
 
 Medium: Darkside Incubation Plant, Darkside Mining Syndicate, Darkside Observatory, Earth Embassy, Luna Political Institute, Luna Project Office, Luna Train Station, Mooncrate Block Factory, Staging Station Behemoth
 
