@@ -8,8 +8,6 @@ State: Alpha.
 
 *   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two extra generations to complete the game.
 
-## Current status
-Game is in alpha. Some cards are still being added, most cards work. A new board is in flight. Many of the cards look TERRIBLE.
 </section>
 
 ### Things to fix before Beta
