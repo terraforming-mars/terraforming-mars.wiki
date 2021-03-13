@@ -1,6 +1,7 @@
 ## What’s New
 * ~90 new project cards
 * 9 new corporation cards
+* 5 new preludes
 * 3 types of moon-exclusive tiles (colony, mines, roads)
 * Moon mini board
 * A new tag (moon)
