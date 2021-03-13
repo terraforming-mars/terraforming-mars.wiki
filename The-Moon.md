@@ -49,3 +49,11 @@ https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bu
 
 You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. It's currently using the map from the first link on the main discussion thread (5 rows) but will be adapted to use the 6 rows on this map, including the space and track bonuses.
 <section id="status">
+
+## Remaining cards with viz issues
+
+Medium: Darkside Incubation Plant, Darkside Mining Syndicate, Darkside Observatory, Earth Embassy, Luna Political Institute, Luna Project Office, Luna Train Station, Mooncrate Block Factory, Staging Station Behemoth
+
+Medium-Low: Luna Resort, Luna Senate, Lunar Security Stations, Microsingularity Plant
+
+Low: Restore the Moon custom icon, HE3 Production Quotas, Ancient Shipyards, Grand Luna Academy, Luna Trade Station, Mare Serenitatis Mine, We Grow As One, The two standard projects Lunar Habitat and Lunar Mine, Every Corporation, Luna Mining hub
