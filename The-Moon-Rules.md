@@ -69,22 +69,16 @@ Roads give their owner 1VP at the end of the game.
 
 **Other spaces**: “Luna Space Station“ and “Momentum Vitrium Habitat“ are spaces reserved for cards of the same name.
 
-Variant 1: You can use steel as 2MC to pay for “Build Road” standard action and use titanium as
-3MC to pay for “Build Mine” and “Build Colony” actions.
-Variant 2: You can pay 3MC instead of paying 1 Steel for “Build Road” and pay 4MC instead of
-paying 1 Titanium for “Build Mine” and “Build Colony” actions.c. Milestones & Awards
-
 ## Milestones and awards
 
-These additional milestones and awards can be added on top of existing ones or may be used to
-replace them.
+When playing with The Moon, the game will include one more milestone and one more award. These will be randomly chosen,
+but in the name of fairness, the app will not pair One Giant Step with Full Moon, or pair Lunarchitect with Lunar Magnate.
 
 **Milestones**
 * One Giant Step: Have 6 or more Moon tags in play.
 * Lunarchitect: Have 6 or more tiles built on Moon.
 
 **Awards**
-
 * Lunar Magnate: Have the most tiles placed on moon.
 * Full Moon: Have the most number of moon tags played.
 
