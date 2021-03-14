@@ -83,7 +83,11 @@ but in the name of fairness, the app will not pair One Giant Step with Full Moon
 * Lunar Magnate: Have the most tiles placed on moon.
 * Full Moon: Have the most number of moon tags played.
 
-## Differences from the base rules
+## Compatibility issues
+*  Philares and Mining Guild do not trigger when tiles are placed on the moon.
+   This is an intentional decision to prevent them from being overpowered.
+
+## Differences from the designer's original intent
 
 I'll get to this, but I want to talk about how this is using the non-standard map, and even made derivatives from that. How it uses the advanced card set not listed on the first comment of the bgg post, and how not every card is implemented. Some other changes include
 very minor ones on the project cards. But also, milestones counts went from 4 to 6, since we're using a larger moon and more project cards.
