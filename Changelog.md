@@ -1,3 +1,7 @@
+## 12 March 2021
+* Prevent HoverLord and Venuphile from being selected by milestone/award randomizer when Venus Next is not in used
+* Fix Buffer Gas to show only in solo games
+
 ## 11 March 2021
 * Add counter for active card actions
 
