@@ -20,6 +20,9 @@ If you cloned the repo before Dec 2020, please switch branches from master to ma
 2. `git pull origin main`
 3. `git push heroku main` (or `dev:main`)
 
+# To customize your server
+Edit the [dot env file](https://github.com/bafolts/terraforming-mars/wiki/dot-env) to customize your server such as how many days to keep unfinished games before deleting them.
+
 # To set up a database for game seeds
 The free Heroku server falls asleep after 20-30 minutes of inactivity. You can set up a database to contain seeds from previously played games. Without setting this up, the seeds will be wiped after Heroku server goes to sleep. This instruction is from 13and3.
 
