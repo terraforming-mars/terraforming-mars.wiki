@@ -1,6 +1,6 @@
 [[Home]]
 
-### Development
+#### Development
 * [[Databases]]
 * [[Development tips]]
 * [[Docker Setup]]
@@ -8,7 +8,7 @@
 * [[Heroku Setup]]
 * [[Local Setup]]
 
-### The game  
+#### The game  
 * [[Changelog]]
 * [[Ares]]
 * [[The Moon]]
