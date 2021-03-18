@@ -1,3 +1,9 @@
+## 17 March 2021
+* Fix Buffer Gas to show only with 63TR mode
+* Add color change to the sidebar when players need to take an action
+* Show in game log what resource is used to trade with colonies
+* Show in game log how much production is gained from production multiplier cards such as Cartel and Toll Station
+
 ## 15 March 2021
 * Fix Buffer Gas again to show only in solo games and not shown in multiplayer games
 
