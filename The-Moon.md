@@ -1,6 +1,6 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym), Art by [David J](https://boardgamegeek.com/user/dd333)
 
-State: Alpha.
+State: Beta.
 
 ## How to play?
 
@@ -27,21 +27,11 @@ You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlN
 
 </section>
 
-## Issues
-### Things to fix before Beta
-
-1.  New moon board (:heavy_check_mark:)
-2.  Fix the cards with the most egregous visualization issues (:heavy_check_mark:)
-3.  Include the milestone and award. (In Review)
-4.  Moon participates in WGT (In review)
-
-### Other issues and AIs
+## Issues and AIs
 
 * Merge addTiles. It won't be that bad.
 
 * Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
-
-* https://github.com/bafolts/terraforming-mars/issues/2858: [The Moon] Luna Project Office is kinda broken #2858
 
 * https://github.com/bafolts/terraforming-mars/issues/2781: Moon: Colonist shuttles made alloys negative, and player couldn't play cards #2781
 
