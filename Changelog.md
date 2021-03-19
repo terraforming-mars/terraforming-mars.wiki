@@ -1,3 +1,6 @@
+## 19 March 2021
+* The Moon fan expansion is in Beta.
+
 ## 17 March 2021
 * Fix Buffer Gas to show only with 63TR mode
 * Add color change to the sidebar when players need to take an action
