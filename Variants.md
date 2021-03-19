@@ -51,7 +51,10 @@ Shuffles all available tiles to generate a dynamic board. Noctis City and volcan
 ### Community
 Adds some [fan-made stuff](https://www.notion.so/Community-Add-ons-98a78a03dc6b4006926bf14e046309c8) to the game
 ### Ares
-Introduces a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/bafolts/terraforming-mars/wiki/Ares).
+Includes a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/bafolts/terraforming-mars/wiki/Ares).
+### The Moon
+Includes a fan-made expansion that introduces an additional board, more global parameters, and a new tag. More at
+[TheiMoon] and [TheiMooniRules]
 
 ## Custom Game Options
 ### Custom Corporation List
