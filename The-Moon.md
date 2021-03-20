@@ -1,14 +1,8 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym), Art by [David J](https://boardgamegeek.com/user/dd333)
 
-State: Beta.
-
-## How to play?
-
-[Here are the rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules).
+State: Beta. [Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules) [BGG source ](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) 
 
 ## What it is
-There's a [discussion thread here on BGG](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon), From that page:
-
 * A separate board, which is the map of Moon itself, where you can place specific tiles.
 * Three additional global parameters, Colonization, Logistics and Mining. They also raise TR when increased.
 * 100 new project cards, 10 corporations, 5 preludes, 3 standard projects, 2 milestones, 2 awards.
