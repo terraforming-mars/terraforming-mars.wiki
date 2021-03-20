@@ -8,8 +8,6 @@ State: Beta. [Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-
 * 100 new project cards, 10 corporations, 5 preludes, 3 standard projects, 2 milestones, 2 awards.
 * Colony, Mine, and Road tiles which will be used while building up the Moon map. They award game-end VPs like City-Forest tiles. (ie. Colony and Mine tiles benefit VPs from Road tiles adjacent to them).
 
-https://github.com/bafolts/terraforming-mars/issues/2146 is the main tracking bug, where major updates will go.
-
 You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. It's currently using the map from the first link on the main discussion thread (5 rows) but will be adapted to use the 6 rows on this map, including the space and track bonuses.
 <section id="status">
 
