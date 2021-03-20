@@ -33,7 +33,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M) Darkside Observatory :heavy_check_mark:
   * (M) Earth Embassy
   * (M) Luna Political Institute :heavy_check_mark:
-  * (M) Luna Project Office
+  * (M) Luna Project Office :heavy_check_mark:
   * (M) Luna Train Station
   * (M) Mooncrate Block Factory
   * (M) Staging Station Behemoth
