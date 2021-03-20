@@ -29,8 +29,8 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 
 * Cards with visualization issues:
   * (M) Darkside Incubation Plant :heavy_check_mark:
-  * (M) Darkside Mining Syndicate
-  * (M) Darkside Observatory
+  * (M) Darkside Mining Syndicate :heavy_check_mark:
+  * (M) Darkside Observatory :heavy_check_mark:
   * (M) Earth Embassy
   * (M) Luna Political Institute
   * (M) Luna Project Office
