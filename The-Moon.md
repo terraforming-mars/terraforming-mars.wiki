@@ -34,7 +34,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M) Earth Embassy
   * (M) Luna Political Institute :heavy_check_mark:
   * (M) Luna Project Office :heavy_check_mark:
-  * (M) Luna Train Station
+  * (M) Luna Train Station :heavy_check_mark:
   * (M) Mooncrate Block Factory
   * (M) Staging Station Behemoth
   * (M/L) Luna Resort
@@ -50,4 +50,4 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (L) We Grow As One
   * (L) The two standard projects Lunar Habitat and Lunar Mine
   * (L) Every Corporation
-  * (L) Luna Mining hub
+  * (L) Luna Mining hub 
