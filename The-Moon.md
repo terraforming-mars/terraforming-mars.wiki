@@ -35,7 +35,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M) Luna Political Institute :heavy_check_mark:
   * (M) Luna Project Office :heavy_check_mark:
   * (M) Luna Train Station :heavy_check_mark:
-  * (M) Mooncrate Block Factory
+  * (M) Mooncrate Block Factory :heavy_check_mark:
   * (M) Staging Station Behemoth
   * (M/L) Luna Resort
   * (M/L) Luna Senate
