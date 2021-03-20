@@ -28,7 +28,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 * Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
 
 * Cards with visualization issues:
-  * (M) Darkside Incubation Plant
+  * (M) Darkside Incubation Plant :heavy_check_mark:
   * (M) Darkside Mining Syndicate
   * (M) Darkside Observatory
   * (M) Earth Embassy
