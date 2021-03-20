@@ -41,7 +41,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M/L) Luna Senate
   * (M/L) Lunar Security Stations
   * (M/L) Microsingularity Plant
-  * (L) Restore the Moon custom icon
+  * (L) Restore the Moon custom icon :heavy_check_mark:
   * (L) HE3 Production Quotas
   * (L) Ancient Shipyards
   * (L) Grand Luna Academy
