@@ -29,6 +29,8 @@ You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlN
 
 ## Issues and AIs
 
+In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+moon+in%3Atitle
+
 * Merge addTiles. It won't be that bad.
 
 * Fix the SelectHowToPayForProjectCard ui to confirm alloys are well used.
