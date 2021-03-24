@@ -31,7 +31,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M) Darkside Incubation Plant :heavy_check_mark:
   * (M) Darkside Mining Syndicate :heavy_check_mark:
   * (M) Darkside Observatory :heavy_check_mark:
-  * (M) Earth Embassy
+  * (M) Earth Embassy :heavy_check_mark:
   * (M) Luna Political Institute :heavy_check_mark:
   * (M) Luna Project Office :heavy_check_mark:
   * (M) Luna Train Station :heavy_check_mark:
@@ -48,6 +48,6 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (L) Luna Trade Station
   * (L) Mare Serenitatis Mine
   * (L) We Grow As One
-  * (L) The two standard projects Lunar Habitat and Lunar Mine
+  * (L) The two standard projects Lunar Habitat and Lunar Mine  :heavy_check_mark:
   * (L) Every Corporation
   * (L) Luna Mining hub 
