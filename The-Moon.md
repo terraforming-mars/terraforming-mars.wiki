@@ -46,7 +46,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (L) Ancient Shipyards
   * (L) Grand Luna Academy
   * (L) Luna Trade Station :heavy_check_mark:
-  * (L) Mare Serenitatis Mine
+  * (L) Mare Serenitatis Mine :heavy_check_mark:
   * (L) We Grow As One :heavy_check_mark:
   * (L) The two standard projects Lunar Habitat and Lunar Mine  :heavy_check_mark:
   * (L) Every Corporation
