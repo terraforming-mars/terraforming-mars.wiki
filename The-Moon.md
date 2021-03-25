@@ -37,8 +37,8 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M) Luna Train Station :heavy_check_mark:
   * (M) Mooncrate Block Factory :heavy_check_mark:
   * (M) Staging Station Behemoth :heavy_check_mark:
-  * (M/L) Luna Resort
-  * (M/L) Luna Senate
+  * (M/L) Luna Resort :heavy_check_mark:
+  * (M/L) Luna Senate :heavy_check_mark:
   * (M/L) Lunar Security Stations
   * (M/L) Microsingularity Plant
   * (L) Restore the Moon custom icon :heavy_check_mark:
