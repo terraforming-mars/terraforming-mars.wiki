@@ -40,14 +40,14 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M/L) Luna Resort :heavy_check_mark:
   * (M/L) Luna Senate :heavy_check_mark:
   * (M/L) Lunar Security Stations
-  * (M/L) Microsingularity Plant
+  * (M/L) Microsingularity Plant :heavy_check_mark:
   * (L) Restore the Moon custom icon :heavy_check_mark:
   * (L) HE3 Production Quotas
   * (L) Ancient Shipyards
   * (L) Grand Luna Academy
-  * (L) Luna Trade Station
+  * (L) Luna Trade Station :heavy_check_mark:
   * (L) Mare Serenitatis Mine
-  * (L) We Grow As One
+  * (L) We Grow As One :heavy_check_mark:
   * (L) The two standard projects Lunar Habitat and Lunar Mine  :heavy_check_mark:
   * (L) Every Corporation
   * (L) Luna Mining hub 
