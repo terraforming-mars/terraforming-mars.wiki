@@ -1,3 +1,18 @@
+## 27 March 2021
+* Fix ETag notification bug (no notification/too many notifications)
+* Fix bug where default payment is overspending and cannot be adjusted lower
+* Fix game end scoring table visuals
+
+## 26 March 2021
+* Fix Leavitt colony bug
+* Add corporation contest winning design: Curiosity II
+
+## 22 March 2021
+* Improve game end scoring table
+
+## 19 March 2021
+* Allow CSV string for banned cards
+
 ## 19 March 2021
 * The Moon fan expansion is in Beta.
 
