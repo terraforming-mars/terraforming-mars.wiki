@@ -1,5 +1,7 @@
-## 27 March 2021
+## 28 March 2021
 * Fix ETag notification bug (no notification/too many notifications)
+
+## 27 March 2021
 * Fix bug where default payment is overspending and cannot be adjusted lower
 * Fix game end scoring table visuals
 
