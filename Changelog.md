@@ -1,3 +1,13 @@
+## 30 March 2021
+* Fix a bug where Curiosity II's production could not be copied by Robotic Workforce
+
+## 29 March 2021
+* Add Global Event name to the log after resolution
+* Fix a logging bug where Sabotage global event logs production decrease when that does not happen
+* Add option not to attack for Sabotage, Hire Raider, and Comet for Venus
+* Fix a bug where Generous Funding global event can deduct money
+* Add side bar notification (color gradient and rotating player cube) when it is a player's turn. Add an option to turn this off in the preferences panel.
+
 ## 28 March 2021
 * Fix ETag notification bug (no notification/too many notifications)
 
