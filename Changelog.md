@@ -1,3 +1,9 @@
+## 31 March 2021
+* Simplify Preferences Panel (gear icon)
+* Improve visibility of player cubes on the colony tiles
+* Fix bug where Great Dam: promo shows incorrectly on the end game scoring
+
+
 ## 30 March 2021
 * Fix a bug where Curiosity II's production could not be copied by Robotic Workforce
 
