@@ -14,8 +14,6 @@
 * **[[The Moon]]**
    * **[[The Moon Rules]]**
 * **[[Variants]]**
-* **[[Game Options]]**
 
 **Other**
 * **[[About game correctness]]**
-* **[[Solo Rules]] (prototype)**
