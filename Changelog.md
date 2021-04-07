@@ -1,3 +1,6 @@
+## 2 April 2021
+* Fix log to show multiple card bonus from tile placement in one line
+
 ## 31 March 2021
 * Simplify Preferences Panel (gear icon)
 * Improve visibility of player cubes on the colony tiles
