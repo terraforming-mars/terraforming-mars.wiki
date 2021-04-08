@@ -1,5 +1,5 @@
 ## 7 April 2021
-* Make resource amount max by default when activating Titan Shuttles and Sulphur-Eating Bacteria
+* Make resource amount max by default when converting resources from Titan Shuttles and Sulphur-Eating Bacteria
 * Update Thermalist, Industrialist, and Miner awards to take final production into account. Real-time VP calculates the award standings with the final production.
 
 ## 2 April 2021
