@@ -29,7 +29,6 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 * Rename Logistic rate Logistics rate, and Colony rate Colonization rate.
 
 * Cards with visualization issues:
-  * (M/L) Lunar Security Stations
   * (L) HE3 Production Quotas
   * (L) Ancient Shipyards
   * (L) Grand Luna Academy
@@ -47,6 +46,7 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (M/L) Luna Resort :heavy_check_mark:
   * (M/L) Luna Senate :heavy_check_mark:
   * (M/L) Microsingularity Plant :heavy_check_mark:
+  * (M/L) Lunar Security Stations :heavy_check_mark:
   * (L) Restore the Moon custom icon :heavy_check_mark:
   * (L) Luna Trade Station :heavy_check_mark:
   * (L) Mare Serenitatis Mine :heavy_check_mark:
