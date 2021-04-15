@@ -30,7 +30,6 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 
 * Cards with visualization issues:
   * (L) HE3 Production Quotas
-  * (L) Grand Luna Academy
   * (L) Every Corporation
   * (L) Luna Mining hub 
   * (M) Darkside Incubation Plant :heavy_check_mark:
@@ -52,3 +51,4 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
   * (L) We Grow As One :heavy_check_mark:
   * (L) The two standard projects Lunar Habitat and Lunar Mine :heavy_check_mark:
   * (L) Ancient Shipyards :heavy_check_mark:
+  * (L) Grand Luna Academy :heavy_check_mark:
