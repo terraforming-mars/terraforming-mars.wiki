@@ -72,6 +72,11 @@ sudo -u postgres createdb terraforming-mars
 POSTGRES_HOST=postgresql://sammy:apassword@localhost/terraforming-mars
 ```
 
+### Maintenance
+
+If you need access to this database from a command-line, read https://devcenter.heroku.com/articles/heroku-postgresql#pg-credentials
+for instructions on fetching credentials.
+
 ## LocalFilesystem
 
 LocalFilesystem is a bunch of files stored in `./db/files/` (and is also
