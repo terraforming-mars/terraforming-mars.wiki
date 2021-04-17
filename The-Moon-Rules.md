@@ -75,7 +75,9 @@ Every mine, colony and road has an owner (exception: World Government Terraformi
 ### Theme
 
 **Mines**: One of the major reasons to establish The Moon is to exploit its raw resources.
+
 **Colonies:** The colonies are the population centers where the moon colonists live.
+
 **Roads**: As Moon colonization progresses, there will be a need for larger and safer pathways between colonies, mines and other facilities. Huge rovers, land haulers and other small vehicles traverse these pathways and create a land logistics system.
 **Other tiles**: Like the base game, this expansion has special tiles for the lunar surface, too.
 
