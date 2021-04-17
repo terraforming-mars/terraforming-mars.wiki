@@ -94,12 +94,35 @@ When playing with The Moon, the game will include one more milestone and one mor
 but in the name of fairness, the app will not pair One Giant Step with Full Moon, or pair Lunarchitect with Lunar Magnate.
 
 **Milestones**
-* One Giant Step: Have 6 or more Moon tags in play.
-* Lunarchitect: Have 6 or more tiles built on Moon.
+
+<table><tr><td valign="top">
+<ul>
+<li>One Giant Step: Have 6 or more Moon tags in play.
+<li>Lunarchitect: Have 6 or more tiles built on Moon.
+</ul>
+</td>
+<td>
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/one-giant-step.png|alt=octocat]]
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/lunarchitect.png|alt=octocat]]
+</td>
+</tr>
+</table>
 
 **Awards**
-* Lunar Magnate: Have the most tiles placed on moon.
-* Full Moon: Have the most number of moon tags played.
+
+<table><tr><td valign="top">
+<ul>
+<li>Lunar Magnate: Have the most tiles placed on moon.
+<li>Full Moon: Have the most number of moon tags played.
+</ul>
+</td>
+<td>
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/lunar-magnate.png|alt=octocat]]
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/full-moon.png|alt=octocat]]
+</td>
+</tr>
+</table>
+
 
 ## Compatibility issues
 *  Philares and Mining Guild do not trigger when tiles are placed on the moon.
