@@ -100,7 +100,7 @@ Every mine, colony and road has an owner (exception: World Government Terraformi
 ## Milestones and awards
 
 When playing with The Moon, the game will include one more milestone and one more award. These will be randomly chosen,
-but in the name of fairness, the app will not pair One Giant Step with Full Moon, or pair Lunarchitect with Lunar Magnate.
+but in the name of fairness, the app will neither pair One Giant Step with Full Moon nor Lunarchitect with Lunar Magnate.
 
 **Milestones**
 
