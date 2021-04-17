@@ -1,18 +1,29 @@
 ## What’s New
-* ~90 new project cards
-* 9 new corporation cards
-* 5 new preludes
-* 3 types of moon-exclusive tiles (colony, mines, roads)
-* Moon mini board
-* A new tag (moon)
-* 3 new terraforming tracks
-* 3 new standard projects
-* 2 new Mmlestones, 2 new awards
+<table>
+<tr><td valign="top">
+<ul>
+<li> ~90 new project cards
+<li> 9 new corporation cards
+<li> 5 new preludes
+<li> 3 types of moon-exclusive tiles (colony, mines, roads)
+<li> Moon mini board
+<li> A new tag (moon)
+<li> 3 new terraforming tracks
+<li> 3 new standard projects
+<li> 2 new milestones, 2 new awards
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/413481/115101814-1f1c2580-9f15-11eb-9b22-e111acb87168.png" width="225" height="300">
+</td>
+</tr>
+</table>
 
 ## Rules & Gameplay
 The Moon expansion introduces three different tracks which symbolize the colonization and
 establishment of the Moon colony. These tracks are associated with three different tiles,
 which you can place on the moon just like the tiles used for the base game.
+
+![image](https://user-images.githubusercontent.com/413481/115101990-563f0680-9f16-11eb-96f6-d43649b4d723.png)
 
 ## Term: alloy
 
@@ -25,7 +36,6 @@ Many Moon cards (and the Moon standard projects) not only require a megacredit p
 but also an up-front steel or titanium cost. These alloy costs should be considered
 project requirements just like any other project requirement. These units will be deducted
 from your supply when playing the project. **If you cannot pay the full cost you won't be allowed to play the card.**
-
 
 This is in addition to any alloy spent when
 those project cards have building or space tags. (Fortunately very few project cards have
