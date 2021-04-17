@@ -72,21 +72,28 @@ Mines, colonies and roads are placed either by playing project cards, or through
 
 Every mine, colony and road has an owner (exception: World Government Terraforming) and so when you place one of these tiles, your player marker goes on top.
 
-**Mines**: One of the major reasons to establish The Moon is to exploit its raw resources. Brown shaded areas of the map are reserved for mines, and some mine spaces are reserved for special cards, and will be indicated on the map.
+### Theme
 
-Mines give their owner 1VP at the end of the game for each road touching them.
-
-**Colonies:** The colonies are the population centers where the moon colonists live. Colonies can be placed anywhere on the Moon's surface.
-
-Coplonies give their owner 1VP at the end of the game for each road touching them.
-
+**Mines**: One of the major reasons to establish The Moon is to exploit its raw resources.
+**Colonies:** The colonies are the population centers where the moon colonists live.
 **Roads**: As Moon colonization progresses, there will be a need for larger and safer pathways between colonies, mines and other facilities. Huge rovers, land haulers and other small vehicles traverse these pathways and create a land logistics system.
+**Other tiles**: Like the base game, this expansion has special tiles for the lunar surface, too.
 
-Roads can be placed on anywhere on the Moon's surface.
+### Placement
 
-Roads give their owner 1VP at the end of the game.
+**Mines**: Brown shaded areas of the map are reserved for mines. Some mine spaces are reserved for special cards, and will be indicated on the map.
+
+**Colonies:** Colonies can be placed anywhere on the Moon's surface.
+
+**Roads**: Roads can be placed on anywhere on the Moon's surface.
 
 **Other spaces**: “Luna Space Station“ and “Momentum Vitrium Habitat“ are spaces reserved for cards of the same name.
+
+### End-game Scoring
+
+* **Mines**: score 1VP for each road touching them.
+* **Colonies**: score 1VP for each road touching them.
+* **Roads**: score 1VP.
 
 ## Milestones and awards
 
