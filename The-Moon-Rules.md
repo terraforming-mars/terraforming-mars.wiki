@@ -39,8 +39,10 @@ but also an up-front steel or titanium cost. These alloy costs should be conside
 project requirements just like any other project requirement. These units will be deducted
 from your supply when playing the project. **If you cannot pay the full cost you won't be allowed to play the card.**
 
-This is in addition to any alloy spent when
-those project cards have building or space tags. (Fortunately very few project cards have
+<img src="https://user-images.githubusercontent.com/413481/115102136-175d8080-9f17-11eb-904f-d090c46d1ee1.png" width="600"/>
+
+This is in addition to any alloy spent when those project cards have building or space tags.
+(Fortunately very few project cards have
 a building tag and a steel payment requirement, or a space tag and a titanium payment requirement.)
 
 ## Track advancement
@@ -62,9 +64,13 @@ lost to the player directing the World Government.
 
 ## Tiles
 
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/minetile.png|alt=octocat]]
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/colonytile.png|alt=octocat]]
+[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/roadtile.png|alt=octocat]]
+
 Mines, colonies and roads are placed either by playing project cards, or through the three new standard projects.
 
-Every mine, colony and road has an owner (exception: World Government Terraforming) and so when you place a mine, your player marker will be placed on top.
+Every mine, colony and road has an owner (exception: World Government Terraforming) and so when you place one of these tiles, your player marker goes on top.
 
 **Mines**: One of the major reasons to establish The Moon is to exploit its raw resources. Brown shaded areas of the map are reserved for mines, and some mine spaces are reserved for special cards, and will be indicated on the map.
 
