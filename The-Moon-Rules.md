@@ -25,7 +25,7 @@ which you can place on the moon just like the tiles used for the base game.
 
 ![image](https://user-images.githubusercontent.com/413481/115101990-563f0680-9f16-11eb-96f6-d43649b4d723.png)
 
-In this game, colonies and the colony rate are 🔵 blue, mines and the mining rate are 🟤 brown, and roads, and the logistics rate are grey ⚪.
+In this game, colonies and the colony rate are 🔵 blue, mines and the mining rate are 🟤 brown, and roads and the logistics rate are grey ⚪.
 
 ## Term: alloy
 
