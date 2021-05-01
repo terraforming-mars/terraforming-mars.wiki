@@ -91,6 +91,14 @@ Every mine, colony and road has an owner (exception: World Government Terraformi
 
 **Other spaces**: “Luna Space Station“ and “Momentum Vitrium Habitat“ are spaces reserved for cards of the same name.
 
+### Standard Projects
+The three new Standard Projects are:
+
+![image](https://user-images.githubusercontent.com/413481/116796926-7b9f4900-aaae-11eb-8ba4-29d83fa22b66.png)
+![image](https://user-images.githubusercontent.com/413481/116796938-8c4fbf00-aaae-11eb-8b86-02506ba9cdec.png)
+![image](https://user-images.githubusercontent.com/413481/116796946-9671bd80-aaae-11eb-9302-e8c49ecffd40.png)
+
+
 ### End-game Scoring
 
 * **Mines**: score 1VP for each road touching them.
