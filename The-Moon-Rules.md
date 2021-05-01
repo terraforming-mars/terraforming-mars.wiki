@@ -64,9 +64,9 @@ lost to the player directing the World Government.
 
 ## Tiles
 
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/minetile.png|alt=octocat]]
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/colonytile.png|alt=octocat]]
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/roadtile.png|alt=octocat]]
+<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/minetile.png" width="100" />
+<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/colonytile.png" width="100" />
+<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/roadtile.png" width="100" />
 
 Mines, colonies and roads are placed either by playing project cards, or through the three new standard projects.
 
