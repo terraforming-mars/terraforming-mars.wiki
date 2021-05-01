@@ -7,7 +7,7 @@
 <li> 5 new preludes
 <li> 3 types of moon-exclusive tiles (colony, mines, roads)
 <li> Moon mini board
-<li> A new tag (moon)
+<li> New tags (moon, data)
 <li> 3 new terraforming tracks
 <li> 3 new standard projects
 <li> 2 new milestones, 2 new awards
