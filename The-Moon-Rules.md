@@ -94,10 +94,17 @@ Every mine, colony and road has an owner (exception: World Government Terraformi
 ### Standard Projects
 The three new Standard Projects are:
 
-![image](https://user-images.githubusercontent.com/413481/116796926-7b9f4900-aaae-11eb-8ba4-29d83fa22b66.png)
-![image](https://user-images.githubusercontent.com/413481/116796938-8c4fbf00-aaae-11eb-8b86-02506ba9cdec.png)
-![image](https://user-images.githubusercontent.com/413481/116796946-9671bd80-aaae-11eb-9302-e8c49ecffd40.png)
-
+<table>
+<tr>
+<td><b>Road Infrastructure</b>: Spend 18 M€ and 1 steel to place a road on the moon and raise the Logistics Rate 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796926-7b9f4900-aaae-11eb-8ba4-29d83fa22b66.png" width="60%"></td>
+</tr>
+<tr>
+<td><b>Lunar Mine</b>: Spend 20 M€ and 1 titanium to place a mine on the moon, raise the Mining Rate 1 step, and raise steel production 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796938-8c4fbf00-aaae-11eb-8b86-02506ba9cdec.png" width="60%"></td>
+</tr>
+<tr>
+<td><b>Lunar Habitat</b>: Spend 22 M€ and 1 titanium to place a colony on the moon and raise your M€ production 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796946-9671bd80-aaae-11eb-9302-e8c49ecffd40.png" width="60%"></td>
+</tr>
+</table>
 
 ### End-game Scoring
 
