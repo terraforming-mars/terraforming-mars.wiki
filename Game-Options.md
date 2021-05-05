@@ -2,7 +2,7 @@ TODO: **Please consider whether this page is an improvement over [Variants](../V
 
 # Game Options
 
-The [Terraforming Mars web app](https://terraforming-mars.herokuapp.com) is programmed by enthusiasts who have played the game thousands of times. You can create a game using almost any mix of the expansions, variants, and other options detailed below.
+You can create a game using almost any mix of the expansions, variants, and other options detailed below.
 
 ## Expansions
 
@@ -36,7 +36,7 @@ For each "regular" Research phase, upon drawing 4 cards the players then select 
 ### World Government Terraforming
 Standard when Venus Next is included, but can be enabled or disabled separately. Each generation, the World Government raises one non-maxed global parameter (the outgoing start player chooses which one). Include to shorten the game.
 ### Solo mode (1-player only)
-See [Solo Rules](../Solo-Rules). A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! (No button: you get this mode automatically if there's only one player.)
+See [Solo Rules](../Solo-Rules). A score-attack game -- but if you don't *fully* terraform the planet before the generation clock runs out, you lose! (No button: you get this mode automatically if there's only one player. Per official rules you *should* include the Corporate Era expansion.)
 ### TR63 Solo mode (1-player only)
 Changes the victory condition: now reach 63 TR any way you can. A new Standard Project "Buffer Gas" (16 MC -> 1 TR), available only in this game mode, can help.
 
