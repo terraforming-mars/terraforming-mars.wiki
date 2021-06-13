@@ -1,3 +1,14 @@
+## June 2021
+* Add Bactoviral Research promo card
+* Add support for private messages in player logs
+* Add logs for Arctic Algae and variable production gains like Interplanetary Trade
+* Make Global Events in logs clickable
+* Improve Mars University logging to show discarded card
+* Fix bug with Stratospheric Birds payment when player has only one Dirigibles floater
+* Fix bug with Decomposers / Ecological Zone not getting resources when played via Ecology Experts
+* Fix Vitor bugs for Colosseum mode
+* Fiix bug with Desperate Measures being removed when hazard tiles are upgraded to severe
+
 ## 7 April 2021
 * Make resource amount max by default when converting resources from Titan Shuttles and Sulphur-Eating Bacteria
 * Update Thermalist, Industrialist, and Miner awards to take final production into account. Real-time VP calculates the award standings with the final production.
