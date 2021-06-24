@@ -59,15 +59,57 @@ Open the file in your favorite editor, and you'll see the whole file available a
 Now, this is the whole game as a readable file. And we are going to do three things:
 
 1. Give the player some titanium.
-2. Add Space Station to the player's played cards
-3. Add Giant Space Mirror to the player's hand
-
-I won't go too much into the JSON file's structure, but it matches the structure in `SerializedGame`. A top level field is `players`, which is itself an array. If you have multiple players in your test game, you'll have to find the correct one by searching for the subfield `name`, `color`, or `id`, or by any other bit of data you know about what's in the player's state.
-
-1. Add Space Station to the player's played cards
 2. Add Giant Space Mirror to the player's hand
-3. Give the player some titanium.
+3. Add Space Station to the player's played cards
 
+I won't go too much into the JSON file's structure, but it matches the structure in `SerializedGame`. A top level field is `players`, which is itself an array. If you have multiple players in your test game, you'll have to find the correct one by searching for the subfield `name`, `color`, or `id`, or by any other bit of data you know about what's in the player's state. You can read more about what goes into a player by reading the interface `SerializedPlayer`.
+
+1. Give the player some titanium.
+
+This is the simplest part: within the player's entry is a field called `titanium`. Set the value to whatever you want.
+
+2. Add Giant Space Mirror to the player's hand
+
+3. Add Space Station to the player's played cards
+
+Within the `player` object is a field called `playedCards`. It's possible the array is empty, so while you might think the right thing is to add the cards by name like so:
+
+```
+"playedCards": [
+  "Space Station"
+],
+```
+
+you would be surprised. Going back to look at `SerializedPlayer` you can see that `playedCards` is of type `SerializedCard`. Here's an example of a set of played cards in the middle of a game:
+
+```
+"playedCards": [
+  {
+    "name": "Peroxide Power"
+  },
+  {
+    "name": "Power Supply Consortium"
+  },
+  {
+    "name": "Olympus Conference",
+    "resourceCount": 1
+  },
+  {
+    "name": "Mining Area",
+    "bonusResource": "steel"
+  }
+],
+```
+
+So if this is a brand new game, you'll create an entry that looks like this:
+
+```
+"playedCards": [
+  {
+    "name": "Space Station"
+  },
+],
+```
 
 Save the file.
 
