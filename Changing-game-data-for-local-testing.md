@@ -73,6 +73,10 @@ This is the simplest part: within the player's entry is a field called `titanium
 `SerializedPlayer` has a field called `cardsInHand` which represents the player's hand. Its type is `CardName`, so adding the card to that array is pretty simple:
 
 ```
+"cardsInHand": [
+  "Giant Space Mirror"
+],
+```
 
 3. Add Space Station to the player's played cards
 
@@ -121,7 +125,16 @@ Save the file.
 
 Once you restart the server and refresh the player's page, you will see the new game's state.
 
-## Gotchas
+## Gotchas and Tips
 
 ### JSON format is more strict than Javascript.
+
+Always use double-quotes around strings. Don't include trailing commas at the end of lists. I'm sure there are more, but take care.
+
 ### Card name can have a colon after it.
+
+Expansions and promos have replacement cards. So if you mean to use the promo version of Great Dam, you'll see in `CardName.ts` that it's defined as
+
+```
+GREAT_DAM_PROMO = 'Great Dam:promo',
+```
