@@ -70,6 +70,10 @@ This is the simplest part: within the player's entry is a field called `titanium
 
 2. Add Giant Space Mirror to the player's hand
 
+`SerializedPlayer` has a field called `cardsInHand` which represents the player's hand. Its type is `CardName`, so adding the card to that array is pretty simple:
+
+```
+
 3. Add Space Station to the player's played cards
 
 Within the `player` object is a field called `playedCards`. It's possible the array is empty, so while you might think the right thing is to add the cards by name like so:
@@ -116,3 +120,8 @@ Save the file.
 ## Step 5: Restart the server
 
 Once you restart the server and refresh the player's page, you will see the new game's state.
+
+## Gotchas
+
+### JSON format is more strict than Javascript.
+### Card name can have a colon after it.
