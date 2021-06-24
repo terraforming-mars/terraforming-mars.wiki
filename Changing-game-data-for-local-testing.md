@@ -51,11 +51,26 @@ You have to take this step because the server keeps a lot of data in memory. Onc
 
 ### Step 4: Edit the game.
 
-Now, here’s the tricky part. You’re going to edit the following file relative to the repo’s root directory: db/files/<gameid>.json
+Like I said above, the game is stored as a file on disk. Given the game id, the file is stored relative to the repo root directory at
+`db/files/${gameid}.json`.
 
---- draft below here ---
+Open the file in your favorite editor, and you'll see the whole file available as a large json file.
 
 Now, this is the whole game as a readable file. And we are going to do three things:
-Add Giant Space Mirror
-Add Space Station
-Give the player some titanium.
+
+1. Give the player some titanium.
+2. Add Space Station to the player's played cards
+3. Add Giant Space Mirror to the player's hand
+
+I won't go too much into the JSON file's structure, but it matches the structure in `SerializedGame`. A top level field is `players`, which is itself an array. If you have multiple players in your test game, you'll have to find the correct one by searching for the subfield `name`, `color`, or `id`, or by any other bit of data you know about what's in the player's state.
+
+1. Add Space Station to the player's played cards
+2. Add Giant Space Mirror to the player's hand
+3. Give the player some titanium.
+
+
+Save the file.
+
+## Step 5: Restart the server
+
+Once you restart the server and refresh the player's page, you will see the new game's state.
