@@ -7,6 +7,7 @@
 * **[[dot env]]**
 * **[[Heroku Setup]]**
 * **[[Local Setup]]**
+* **[[Changing-game-data-for-local-testing]]**
 
 **The game**
 * **[[Changelog]]**
