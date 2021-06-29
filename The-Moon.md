@@ -30,62 +30,42 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 
 Some cards haven't been implemented. They are listed below with reasons why they aren't implemented.
 
-**54: Road Piracy**
-
-Description: Steal up to 6 steel or 4 titanium from other players (resources can be stolen from more than 1 opponent.)
+**54: Road Piracy**: _Steal up to 6 steel or 4 titanium from other players (resources can be stolen from more than 1 opponent.)_
 
 Problem: Extra work to implement.
 
-**60: Mooncrate Convoys To Mars**
-
-Description: Raise Logistic Rate 1 step. All play ers can sell their steel resources for 3MC each.
+**60: Mooncrate Convoys To Mars**: _Raise Logistic Rate 1 step. All play ers can sell their steel resources for 3MC each._
 
 Problem: Setting up an interim disruption to the entire flow probably needs some special code. I'm sure it's doable, it's just *work.*
 
-**61: LunarIndependenceWar**
-
-Description: Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to colony tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the colony tiles adjacent to those tiles.
+**61: LunarIndependenceWar**: _Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to colony tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the colony tiles adjacent to those tiles._
 
 Problem: Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
 
-**62: AnOfferHeCannotRefuse**
-
-Description: Replace one of the opponents' non-leader delegates with yours, and then you may move it to another party.
+**62: AnOfferHeCannotRefuse**: _Replace one of the opponents' non-leader delegates with yours, and then you may move it to another party._
 
 Problem: I just don't know enough about Turmoil. This can probably get done.
 
-**63: HostileTakeover**
-
-Description: Add your player marker to a colony tile and mining tile owned by an oponent. These count as your tiles as well.
+**63: HostileTakeover**: _Add your player marker to a colony tile and mining tile owned by an oponent. These count as your tiles as well._
 
 Problem: This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
 
-**67: HE3Propulsion**
-
-Description: You can trade for free once per 3 minung rate each generation
+**67: HE3Propulsion**:  _You can trade for free once per 3 minung rate each generation_
 
 Problem: I just need some more colonies experience.
 
-**69: LunaArchives**
-
-Description: Add 1 science resource for each moon tag you have. You can use resources here as MC to pay for Moon tag cards for 1MC each.
+**69: LunaArchives**: _Add 1 science resource for each moon tag you have. You can use resources here as MC to pay for Moon tag cards for 1MC each._
 
 Problem: This will expand and impact SelectHowToPayForProjectCard.
 
-**76: MartianEmbassy**
-
-Description: Raise Mars Planetary Track 1 step for each 3 Moon tags you have.
+**76: MartianEmbassy**: _Raise Mars Planetary Track 1 step for each 3 Moon tags you have._
 
 Problem: Requires the Pathfinder expansion.
 
-**84: LunaEcumenopolis**
-
-Description: Spend 2 Titanium. Place 2 colony tiles adjacent to at least 2 other colony tiles and raise Colony rate 2 steps. Increase your TR 1 step per each colony rate
+**84: LunaEcumenopolis**: _Spend 2 Titanium. Place 2 colony tiles adjacent to at least 2 other colony tiles and raise Colony rate 2 steps. Increase your TR 1 step per each colony rate_
 
 Problem: This is doable. There are some edge cases to deal with (What if there aren't 2 places where 2 colony tiles are next to each other, etc?) that kept me from being particularly focused on it.
 
-**Corp: LunaTradeFederation**
-
-Description: Effect: You may use titanium resources as 2MC each, but not vice versa.
+**Corp: LunaTradeFederation**: _Effect: You may use titanium resources as 2MC each, but not vice versa._
 
 Problem: Originally I thought this would be *too* difficult, but it would just impact SelectHowToPay and SelectHowToPayForProjectCard (in the case where space tags aren't played.) So I think it's doable. Huh.
