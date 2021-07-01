@@ -34,10 +34,6 @@ Some cards haven't been implemented. They are listed below with reasons why they
 
 Extra work to implement.
 
-**60: Mooncrate Convoys To Mars**: _Raise Logistic Rate 1 step. All play ers can sell their steel resources for 3MC each._
-
-Setting up an interim disruption to the entire flow probably needs some special code. I'm sure it's doable, it's just *work.*
-
 **61: LunarIndependenceWar**: _Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to colony tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the colony tiles adjacent to those tiles._
 
 Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
