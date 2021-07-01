@@ -62,10 +62,6 @@ This will expand and impact SelectHowToPayForProjectCard.
 
 Requires the Pathfinder expansion.
 
-**84: LunaEcumenopolis**: _Spend 2 Titanium. Place 2 colony tiles adjacent to at least 2 other colony tiles and raise Colony rate 2 steps. Increase your TR 1 step per each colony rate_
-
-This is doable. There are some edge cases to deal with (What if there aren't 2 places where 2 colony tiles are next to each other, etc?) that kept me from being particularly focused on it.
-
 **Corp: LunaTradeFederation**: _Effect: You may use titanium resources as 2MC each, but not vice versa._
 
 Originally I thought this would be *too* difficult, but it would just impact SelectHowToPay and SelectHowToPayForProjectCard (in the case where space tags aren't played.) So I think it's doable. Huh.
