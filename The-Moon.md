@@ -50,10 +50,6 @@ This is actually less complicated than Lunar Independence War because moon tiles
 
 I just need some more colonies experience.
 
-**69: LunaArchives**: _Add 1 science resource for each moon tag you have. You can use resources here as MC to pay for Moon tag cards for 1MC each._
-
-This will expand and impact SelectHowToPayForProjectCard.
-
 **76: MartianEmbassy**: _Raise Mars Planetary Track 1 step for each 3 Moon tags you have._
 
 Requires the Pathfinder expansion.
