@@ -38,10 +38,6 @@ Extra work to implement.
 
 Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
 
-**62: AnOfferHeCannotRefuse**: _Replace one of the opponents' non-leader delegates with yours, and then you may move it to another party._
-
-I just don't know enough about Turmoil. This can probably get done.
-
 **63: HostileTakeover**: _Add your player marker to a colony tile and mining tile owned by an oponent. These count as your tiles as well._
 
 This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
