@@ -12,6 +12,7 @@
 **The game**
 * **[[Changelog]]**
 * **[[Ares]]**
+   * **[[Ares Rules]]**
 * **[[The Moon]]**
    * **[[The Moon Rules]]**
 * **[[Variants]]**
