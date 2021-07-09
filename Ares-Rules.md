@@ -66,6 +66,18 @@ During play, a player may remove a hazard by placing a tile on top of it. This r
 additional payment of 8 or 16 M€ as indicated on the hazard tile, but also rewards the player
 one or two TR for making Mars more hospitable.
 
+## Global Parameters and Hazards
+
+Global parameter changes during the game will cause changes in the hazards on the moon.
+
+* 5% oxygen, the dust storms become severe. *(Denser atmosphere greately increases the impact of the storms.)
+
+* 3 oceans, adds 2 erosion tiles to the surface. *(Introducing water to a super-arid terrain has consequences.)*
+
+* -4C, erosions become severe. *(Thawing permafrost leads to massive terrain instability)*
+
+* 6 oceans, remove the dust storms entirely and the active player gains 1 TR. *(With a proper hydrological cycle, the storms finally diminish.)*
+
 ## FAQ
 
 Q: If you place a tile next to the Ocean City or another special ocean tile, do
