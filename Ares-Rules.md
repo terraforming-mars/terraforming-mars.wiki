@@ -120,19 +120,27 @@ step for placing that tile.
 <sub>
 First of all I would like to thank Jacob Fryxelius and FryxGames for
 making Terraforming Mars such a wonderful game.
+</sub>
 
+<sub>
 A big thank you to Jakub Wiecheć on boardgamegeek.com for providing
 graphical templates to design project cards, and for making his Pathfinders
 Expansion, which served as an inspiration.
+</sub>
 
+<sub>
 I would also like to thank I-Sheng Yang on boardgamegeek.com for making
 his Quantified Guide to Terraforming Mars. This was very helpful in
 determining the price of the new project cards.
+</sub>
 
+<sub>
 Finally I would like to extend my gratitude to all the talented people who
 have helped me by playtesting the expansion and by providing analysis and
 feedback:
+</sub>
 
+<sub>
 Anders Frost Bertelsen, Andreas Ravn Skovse, Bo Thomasen, Martin
 Lindhart, Michael Dietz, Morten Andersen, Morten Lund, Ole Baerentzen,
 Ole Sørensen, René Reinholdt, Tilde Hoffmann, Thomas Mygind Jensen,
