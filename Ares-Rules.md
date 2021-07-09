@@ -70,27 +70,36 @@ one or two TR for making Mars more hospitable.
 
 Q: If you place a tile next to the Ocean City or another special ocean tile, do
 you still get the 2 M€ bonus for placing a tile next to an ocean?
+
 A: Yes. The special ocean tiles are regarded as ocean tiles on the board in
 addition to their other special properties.
 
 Q: Will a Dust Storm tile with a bronze cube on it (from the “Desperate
 Measures” event card) be removed by the “Remove dust storms” marker?
+
 A: No, that hazard tile will not be removed.
 
 Q: Do I gain progress towards the Networker milestone if another player
 places a tile granting adjacency bonus next to one of my tiles?
+
 A: No. You gain progress when YOU place a tile adjacent to a tile granting
 adjacency bonus (and thus collecting the adjacency bonus).
+
 Q: What happens if temperature has reached the “Flip erosions to severe
 side” marker before the marker to “Place 2 erosions” has been reached?
+
 A: When it is time to place the erosions, they will be placed on the board as
 severe erosions.
+
 Q: When a player removes a hazard by placing a tile on top of it, does that
 player receive any placement bonus printed on the board on the space
 beneath the hazard tile?
+
 A: No, the player does not receive any such reward.
+
 Q: Is the special ability of the Mining Guild corporation triggered by
 adjacency bonus.
+
 A: Yes. But if placing a tile grants bonus steel or titanium from several
 sources, the Mining Guild may still only increase their steel production 1
 step for placing that tile.
