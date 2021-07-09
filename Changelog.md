@@ -1,3 +1,16 @@
+## More June 2021 (latest #3426)
+* Reduce allowable heat when using Helion with Local Heat Trapping.
+* Don't grant bonuses to Ecological Survey and Geological Survey when overplacing tiles. 
+* Final greenery placement now works with Philares.
+* Display ruling bonus for the new Chairman.
+* Disable Mining Guild bonus when overplacing.
+* Updated fancy icons for Ares.
+* The Moon is out of beta.
+* Added Moon cards: Luna Ecumenopolis, Mooncrate Convoys to Mars, Luna Archives, An Offer You Can't Refuse
+* Fixed Moon visualization cooncerns.
+* Better fit for card tiles in Russian and Spanish languages.
+
+
 ## June 2021
 * Add Bactoviral Research promo card
 * Add support for private messages in player logs
