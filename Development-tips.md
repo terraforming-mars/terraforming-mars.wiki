@@ -1,6 +1,16 @@
 ## Server debugging
 
+## Front-end development
+
+If you are using VSCode, I strongly recommend you install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) and when you do, you must enable these settings for a good development experience:
+
+* Vetur > Experimental: Template Interpolation Service
+* Vetur > Validation: Interpolation 
+* Vetur > Validation: Template Props
+
 ## Browser debugging
+
+It's very useful to install the [Vue Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) extension. Check out the instructions, it's pretty easy to use, and instead of just fighting your way through the debugger, you can see each component on the page, their properties, and data. Really helps pinpoint problems.
 
 ## Being a Database Superuser with the Local Filesystem Database.
 
