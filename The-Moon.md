@@ -16,7 +16,9 @@ You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlN
 
 *   **Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
 
-*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two extra generations to complete the game.
+*   **Standard Project Variant:** The three Moon standard projects can be gained without steel or titanium, at a slightly increased cost.
+
+*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two additional generations to complete the game.
 
 </section>
 
