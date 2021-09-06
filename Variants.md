@@ -80,4 +80,4 @@ Require Venus track to be completed to trigger game end.
 ### Moon Terraforming
 Require Moon track to be completed to trigger game end.
 ### Moon Standard Project Variant
-Moon standard projects are now also available without steel and titanium, at a slightly raisedcost.
+Moon standard projects are now also available without steel and titanium, at a slightly raised cost.
