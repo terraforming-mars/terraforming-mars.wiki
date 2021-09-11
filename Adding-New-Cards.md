@@ -14,33 +14,33 @@ Here are a mery abbreviated set of steps for adding a new card.
 5. Make the card look like what you want it to. This is going to be the very hard part. But, you can see how the card looks by starting a server and opening your browser to http://localhost:8080/cards and type in your card name.
 6. Make the card behave like you want it to. If you thought the last part was hard, this is harder.
 7. If you want to be able to test your card in action, you can force a card into a player's hand. See https://github.com/bafolts/terraforming-mars/wiki/Changing-game-data-for-local-testing for guidance here.
-
+8. At this point you have a working card. But if you really want to make sure your card works, you'll need to write a unit test for it. This page won't address the details, but you would add your test to `tests/cards/community/`
 ### Example
 
-Let's say you wanted to create something just like MicroMills, but raises your MC production one step. Let's call it `MicroCredits`. You would:
+Let's say you wanted to create something just like `Micro Mills`, but raises your MC production one step. Let's call it `Micro Credits`. You would:
 
 1. Create an entry in `CardName.ts` that reads like this:
 
 ```
-MICRO_MONEY = 'Micro Money',
+MICRO_CREDITS = 'Micro Credits',
 ```
 
 2. Create an entry in `CommunityCardManifest` that reads like this:
 
 ```
 projectCards: [
-{cardName: CardName.MICRO_MONEY, Factory: MicroMoney },
+{cardName: CardName.MICRO_CREDITS , Factory: MicroCredits},
 ],
 ```
 
-3. Create `src/card/community/MicroMoney.ts`, which will read like this:
+3. Create `src/card/community/MicroCredits.ts`, which will read like this:
 
 ```
-export class MicroMills extends Card implements IProjectCard {
+export class MicroCredits extends Card implements IProjectCard {
   constructor() {
     super({
       cardType: CardType.AUTOMATED,
-      name: CardName.MICRO_MILLS,
+      name: CardName.MICRO_CREDITS,
       cost: 3,
 
       metadata: {
@@ -60,9 +60,9 @@ export class MicroMills extends Card implements IProjectCard {
 }
 ```
 
-If you wanted to test what it looked like, build your project, start it locally, and see it at
+4. Create a unit test at `tests/cards/community/MicroCredits.spec.ts`
 
-http://localhost:8080/cards?search=micro%20money
+5. To see what the card looks like without having to go through dozens of plays hoping to see it, build your project, start it locally, and see it at http://localhost:8080/cards?search=micro%20money
 
 ### Other notes
 
