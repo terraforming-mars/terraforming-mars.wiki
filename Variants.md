@@ -75,8 +75,12 @@ Cannot end turn after one action (either play 2 actions or pass for the current 
 Exclude all global events that decrease player resources, production or global parameters.
 ### Set Predefined Game
 Replay a previous game by selecting the game seed.
+
 ### Venus Terraforming
 Require Venus track to be completed to trigger game end.
+### Alternative Venus Board
+Provides a new Air Scrapping standard project and resource bounses on the higher end of the track.
+
 ### Moon Terraforming
 Require Moon track to be completed to trigger game end.
 ### Moon Standard Project Variant
