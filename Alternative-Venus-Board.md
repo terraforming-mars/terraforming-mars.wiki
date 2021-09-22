@@ -10,8 +10,8 @@ Because there’s no actual Venus map, and thus no placement bonuses, additional
 ![image](https://user-images.githubusercontent.com/413481/134436395-ad4597b1-a4bf-4b75-9d66-9b7dbb8bf7fa.png)
 
 ### Air Scrapping Standard Project discount
-Terraforming of Venus lacks integral mechanism to push the Process, despite being driven by variety of technologies represented by Venus-tagged projects.
-Change lowers cost of Air Scrapping standard project by 1 MC per every Venus tag you control (only tags on green and blue cards count), with minimum cost of 10 MC/per Venus terraforming step.
+Terraforming of Venus lacks integral mechanism to push the process, despite being driven by variety of technologies represented by Venus-tagged projects.
+This variant lowers the cost of the Air Scrapping standard project by 1 M€ per Venus tag you have played, up to 5 M€. As usual, tags on events do not count.
 
 ![image](https://user-images.githubusercontent.com/413481/134436556-146f3756-4a3c-4a38-9c97-6d587352c642.png)
 
