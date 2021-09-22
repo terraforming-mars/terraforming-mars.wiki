@@ -4,8 +4,8 @@ Even if you understand the expansion, please read the **Before you play** sectio
 
 While the BGG expansion provides three changes, this only provides two of them.
 
-### Virtual placement/Venus scale bonuses
-Because there’s no actual Venus map, and thus no placement bonuses, additional incentive to push terraforming of Venus is introduced. Every step, beyond 16% provides subtype of wild resource, basic wild resource unit for player who increased it (wild resource icon with colour-checked rectangle). Basic wild resource is limited to basic 6 resources (Money, Steel, Titanium, Plants, Energy or Heat). Final, 30% step provides plain wild resource in addition to basic wild resource.
+### Venus scale bonuses
+Because there’s no actual Venus map, and thus no placement bonuses, additional incentive to push terraforming of Venus is introduced. Every step beyond 16% provides subtype of wild resource or basic wild resource unit for the player who increased it. The basic wild resource is limited to basic 6 resources (Money, Steel, Titanium, Plants, Energy or Heat). Along with the basic wild resource, at 30% step the player gains a standard wild resource, which can be turned into a basic wild resource, or a resource on any card the player has.
 
 ![image](https://user-images.githubusercontent.com/413481/134436395-ad4597b1-a4bf-4b75-9d66-9b7dbb8bf7fa.png)
 
