@@ -2,16 +2,19 @@ The Alternative Venus Board was designed by [Adhai Gray](https://boardgamegeek.c
 
 Even if you understand the expansion, please read the **Before you play** section.
 
-![image](https://user-images.githubusercontent.com/413481/133340117-4203d6b3-b390-4f6a-a012-9cc34b9f87b9.png)
-
 While the BGG expansion provides three changes, this only provides two of them.
 
 ### Virtual placement/Venus scale bonuses
 Because there’s no actual Venus map, and thus no placement bonuses, additional incentive to push terraforming of Venus is introduced. Every step, beyond 16% provides subtype of wild resource, basic wild resource unit for player who increased it (wild resource icon with colour-checked rectangle). Basic wild resource is limited to basic 6 resources (Money, Steel, Titanium, Plants, Energy or Heat). Final, 30% step provides plain wild resource in addition to basic wild resource.
 
+![image](https://user-images.githubusercontent.com/413481/134436395-ad4597b1-a4bf-4b75-9d66-9b7dbb8bf7fa.png)
+
 ### Air Scrapping Standard Project discount
 Terraforming of Venus lacks integral mechanism to push the Process, despite being driven by variety of technologies represented by Venus-tagged projects.
 Change lowers cost of Air Scrapping standard project by 1 MC per every Venus tag you control (only tags on green and blue cards count), with minimum cost of 10 MC/per Venus terraforming step.
+
+![image](https://user-images.githubusercontent.com/413481/134436454-63a06641-3b4e-47a6-a32c-f32299efb6bd.png)
+
 
 ### The Colony Tile
 There is a Venus-focused Colony tile that is not included in this implementation of the expansion.
