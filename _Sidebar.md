@@ -15,7 +15,7 @@
    * **[[Ares Rules]]**
 * **[[The Moon]]**
    * **[[The Moon Rules]]**
-* **[[AlternativeVenusBoard]]**
+* **[[Alternative Venus Board]]**
 * **[[Variants]]**
 
 **Other**
