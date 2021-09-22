@@ -13,8 +13,7 @@ Because there’s no actual Venus map, and thus no placement bonuses, additional
 Terraforming of Venus lacks integral mechanism to push the Process, despite being driven by variety of technologies represented by Venus-tagged projects.
 Change lowers cost of Air Scrapping standard project by 1 MC per every Venus tag you control (only tags on green and blue cards count), with minimum cost of 10 MC/per Venus terraforming step.
 
-![image](https://user-images.githubusercontent.com/413481/134436454-63a06641-3b4e-47a6-a32c-f32299efb6bd.png)
-
+![image](https://user-images.githubusercontent.com/413481/134436556-146f3756-4a3c-4a38-9c97-6d587352c642.png)
 
 ### The Colony Tile
 There is a Venus-focused Colony tile that is not included in this implementation of the expansion.
