@@ -75,7 +75,9 @@ POSTGRES_HOST=postgresql://sammy:apassword@localhost/terraforming-mars
 ### Maintenance
 
 If you need access to this database from a command-line, read https://devcenter.heroku.com/articles/heroku-postgresql#pg-credentials
-for instructions on fetching credentials.
+for instructions on fetching credentials (hint `$ heroku pg:credentials:url --app your-app-name`
+
+
 
 ## LocalFilesystem
 
