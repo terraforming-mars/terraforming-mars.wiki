@@ -48,10 +48,6 @@ This is actually less complicated than Lunar Independence War because moon tiles
 
 I just need some more colonies experience.
 
-**76: MartianEmbassy**: _Raise Mars Planetary Track 1 step for each 3 Moon tags you have._
-
-Requires the Pathfinder expansion.
-
 **Corp: LunaTradeFederation**: _Effect: You may use titanium resources as 2MC each, but not vice versa._
 
 Originally I thought this would be *too* difficult, but it would just impact SelectHowToPay and SelectHowToPayForProjectCard (in the case where space tags aren't played.) So I think it's doable. Huh.
