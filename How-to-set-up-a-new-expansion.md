@@ -14,14 +14,6 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
   * In `src/Game.ts`, update `GameOptions`, `DEFAULT_GAME_OPTIONS`
 
-  * In `src/SerializedGame.ts` add the matching field in `GameOptions`.
-
-  * In `src/Game.ts`, update methods `serialize` and `deserialize`.
-
-     * If you are concerned about existing games' backward compatibility, 
-       add tests that ensure old games can load even without the serialized
-       game option.
-
   * Add the option to `src/models/ServerModel.ts`
 
   * Define the option in `src/models/GameOptionModel.ts`
@@ -55,3 +47,13 @@ I've set up four game expansions, and it's really a lot of work. This list will 
   * The server-end of this change has to be changed in `src/routes/Game.ts`
 
   * It is possible you will need to hook up into `GameEnd.vue`, `SpectatorHome.vue` and `PlayerHome.vue`
+
+8. If you want to create additional data to be stored as part of the game, that's something else, but here's two steps you'll need to take:
+
+  * In `src/SerializedGame.ts` add the matching field in `GameOptions`.
+
+  * In `src/Game.ts`, update methods `serialize` and `deserialize`.
+
+     * If you are concerned about existing games' backward compatibility, 
+       add tests that ensure old games can load even without the serialized
+       data.
