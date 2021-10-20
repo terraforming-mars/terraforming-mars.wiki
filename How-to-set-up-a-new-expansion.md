@@ -8,6 +8,8 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
 3. Create a manifest `src/cards/aliens/AliensManifest.ts`
 
+1. Add the manifest to `AllCards.ts`.
+
 4. If you're creating Global Events, update `GlobalEventDealer.ts`
 
 5. Define the option.
