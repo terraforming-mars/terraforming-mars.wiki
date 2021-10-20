@@ -32,9 +32,9 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
 7. Update the UI components.
 
-  * Add the CSS entry for the new icon in `src/styles/cards.less` and also add any resources to `assets`.
+  * Add the CSS entry called `.aliens-icon:after` for the gmae icon in `src/styles/cards.less`.
 
-    * Consider adding the asset to `assets/aliens`.
+    * Consider adding any assets to `assets/aliens` rather than `assets`.
 
   * Create an entry for the icon in `src/client/components/card/CardExpansion.vue`
 
