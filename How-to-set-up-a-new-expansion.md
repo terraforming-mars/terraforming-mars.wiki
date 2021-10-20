@@ -14,6 +14,12 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
   * In `src/Game.ts`, update `GameOptions`, `DEFAULT_GAME_OPTIONS`
 
+  * Add line in Game.deserialize, below `const gameOptions = d.gameOptions`
+
+>     `gameOptions.aliensExpansion = d.gameOptions.aliensExpansion ?? false;`
+
+    This will maintain backward compatibility for old games. You can remove that some time long after you no longer have games on your server that didn't have that variable defined.
+
   * Add the option to `src/models/ServerModel.ts`
 
   * Define the option in `src/models/GameOptionModel.ts`
