@@ -34,7 +34,7 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
 7. Update the UI components.
 
-  * Add the CSS entry called `.aliens-icon:after` for the gmae icon in `src/styles/cards.less`.
+  * In `src/styles/cards.less`, add `.aliens-icon:after` and `expansion-icon-aliens`
 
     * Consider adding any assets to `assets/aliens` rather than `assets`.
 
