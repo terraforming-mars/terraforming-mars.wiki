@@ -8,11 +8,9 @@ I've set up four game expansions, and it's really a lot of work. This list will 
 
 3. Create a manifest `src/cards/aliens/AliensManifest.ts`
 
-4. Register the manifest in `src/CardLoader.ts`, in both `manifests` and possibly `expansions`.
+4. If you're creating Global Events, update `GlobalEventDealer.ts`
 
-5. If you're creating Global Events, update `GlobalEventDealer.ts`
-
-6. Define the option.
+5. Define the option.
 
   * In `src/Game.ts`, update `GameOptions`, `DEFAULT_GAME_OPTIONS`
 
@@ -31,6 +29,8 @@ I've set up four game expansions, and it's really a lot of work. This list will 
   * Add a default value to `src/tools/analyze_ma.ts`
 
   * Update `ApiGame.spec.ts`
+
+6. Register the manifest in `src/CardLoader.ts`, in both `manifests` and possibly `expansions`.
 
 7. Update the UI components.
 
