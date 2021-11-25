@@ -21,3 +21,4 @@
 
 **Other**
 * **[[About game correctness]]**
+* **[[A note about sharing]]**
