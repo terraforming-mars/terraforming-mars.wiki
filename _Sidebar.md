@@ -16,6 +16,7 @@
    * **[[Ares Rules]]**
 * **[[The Moon]]**
    * **[[The Moon Rules]]**
+* **[[Pathfinders]]**
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 * **[[Variants]]**
