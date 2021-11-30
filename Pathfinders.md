@@ -1,6 +1,6 @@
 ## Pathfinders
 
-[b]Status: Near release [/b]
+**Status: Near release**
 
 Pathfinders is a fan expansion that introduces
 
