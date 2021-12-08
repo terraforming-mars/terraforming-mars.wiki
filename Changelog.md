@@ -5,7 +5,7 @@
   * Pathfinder corp card logos on cards
   * Pathfinder planetary track icons on cards
   * Red City icon on the map
-  * Specialized Robots on the map
+  * Specialized Robots on the player card.
 
 ## More June 2021 (latest #3426)
 * Reduce allowable heat when using Helion with Local Heat Trapping.
