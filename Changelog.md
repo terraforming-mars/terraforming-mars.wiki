@@ -1,3 +1,12 @@
+## 2021-12-08
+* Fix interaction bug between Chimera + Full Moon
+* Fix interaction bug between Luna Ecumenopolis + Lunar Mine Urbanization
+* Updated iconography for
+  * Pathfinder corp card logos on cards
+  * Pathfinder planetary track icons on cards
+  * Red City icon on the map
+  * Specialized Robots on the map
+
 ## More June 2021 (latest #3426)
 * Reduce allowable heat when using Helion with Local Heat Trapping.
 * Don't grant bonuses to Ecological Survey and Geological Survey when overplacing tiles. 
