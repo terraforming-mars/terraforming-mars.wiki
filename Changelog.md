@@ -1,3 +1,9 @@
+## 2021-12-09
+* Add resource counter icons for cards missing them.
+* Remove the neutral icon from the board.
+* Use a proper icon representing Martian Nature Wonders.
+* Fixed a bunch of the experimental UI requirements iconography.
+
 ## 2021-12-08
 * Fix interaction bug between Chimera + Full Moon
 * Fix interaction bug between Luna Ecumenopolis + Lunar Mine Urbanization
