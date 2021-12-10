@@ -65,3 +65,5 @@ I've set up four game expansions, and it's really a lot of work. This list will 
      * If you are concerned about existing games' backward compatibility, 
        add tests that ensure old games can load even without the serialized
        data.
+
+9. Update `CreateGameForm.vue` and `CustomCorporationsFilter` to make the new expansion selectable.
