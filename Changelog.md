@@ -1,3 +1,8 @@
+## 2021-12-11
+* Add Pathfinders Prelude Vital Colony and Pathfinders Corp Polaris.
+* Improve experimental global event rendering and experimental rqeuirements rendering.
+* Rewrite MC -> M€ for Pathfinders cards.
+
 ## 2021-12-09
 * Add resource counter icons for cards missing them.
 * Remove the neutral icon from the board.
