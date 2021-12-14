@@ -1,3 +1,9 @@
+## 2021-12-13
+* Add Pathfinders project card **Geological Expedition**
+* Add Pathfinders corp **Mars Direct**
+* Add Pathfinders corp **Robin Haulings**
+* Add a Spectator link at the botton of players' pages.
+
 ## 2021-12-11
 * Add Pathfinders Prelude Vital Colony and Pathfinders Corp Polaris.
 * Improve experimental global event rendering and experimental rqeuirements rendering.
