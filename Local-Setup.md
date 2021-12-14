@@ -23,6 +23,10 @@ Pointing your web browser to `http://localhost:8080/games-overview?serverId=`_SE
 
 You can either set a value by settimg the environment variable `SERVER_ID`, or instead it will generate one randomly at server startup. Either way, the secret ID is shown in the console at startup.
 
-### Local Setup
+### Additional Instructions via Operating System
 
-Additional information on how to setup the game server locally in Windows can be found [here](https://docs.google.com/document/d/1r4GlqA6DkrSAtR6MMYmX_nmh6o4igVTqDUUETiJYGt8/edit?usp=sharing) (short version) and [here](https://docs.google.com/document/d/1y-QnffzkQtpasBkDAFQwBoqhLmUpVTzRPybtvmbktDQ/edit?usp=sharing) (detailed version).
+* Windows
+  * [Short version](https://docs.google.com/document/d/1r4GlqA6DkrSAtR6MMYmX_nmh6o4igVTqDUUETiJYGt8/edit?usp=sharing).
+  * [Detailed version](https://docs.google.com/document/d/1y-QnffzkQtpasBkDAFQwBoqhLmUpVTzRPybtvmbktDQ/edit?usp=sharing).
+
+* Chromebook: Instructions are [here](https://docs.google.com/document/d/1OGyg7i7mmSDfh7pXAwTKskMHrhKtJobnuWt7_NMdn6I/edit)
