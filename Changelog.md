@@ -1,3 +1,14 @@
+## 2021-12-19
+* Fix Robin Haulings. 
+* Add Executive Order community prelude (thanks @nwai90!)
+* getDistinctTagCount didn't take Mars into consideration. 
+* Fix Geological Expedition when placing on a single resource. 
+* Fix Prefabrication of Human Habitats
+* Added missing board spaces for pathfinders 
+* Minor fixes for Archaic Foundation Institute. 
+* Fix German mis-translation (thanks @borbarad!) 
+* Simplify SelectColony API 
+
 ## 2021-12-13
 * Add Pathfinders project card **Geological Expedition**
 * Add Pathfinders corp **Mars Direct**
