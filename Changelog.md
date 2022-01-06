@@ -1,3 +1,17 @@
+## 2022-01-06
+
+* Happy New Year!
+* Add Pathfinders corp *Collegium Corpus*
+* Add Pathfinders corp *Ambient* (already deployed but unannounced.)
+* Fix bug with Eos Chasma National Park productionBox 
+* Make Gyrpolis compatible with Moon Embassy. 
+* Update known Celestic-compatible cards. 
+* Change High Temp Superconductors behavior. 
+* Make Corroder Suits compatible with Floater Urbanism. 
+* Removed extraneous > characters. 
+* Restore ability to add new colonies to the game. 
+* Fix timing issue when calling onCardPlayed before clone tags are defined.
+
 ## 2021-12-19
 * Fix Robin Haulings. 
 * Add Executive Order community prelude (thanks @nwai90!)
