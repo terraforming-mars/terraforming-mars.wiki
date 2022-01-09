@@ -22,7 +22,7 @@
 * **[[Local Setup]]**
 * **[[Changing-game-data-for-local-testing]]**
 * **[[Adding New Cards]]**
-* **[[Working with VSCode]]*
+* **[[Working with VSCode]]**
 
 **Other**
 * **[[About game correctness]]**
