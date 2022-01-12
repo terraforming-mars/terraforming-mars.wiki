@@ -1,3 +1,11 @@
+## 2022-01-11
+* Add Pathfinders corp *Soylent Seedling Systems*
+* Fix bad log in Cultivation of Venus 
+* Luna Senate should not count opponent's wild tags. 
+* Compress Moon images.
+* Restore ability to play Stratospheric Birds
+* Add corp logo for Ambient. 
+
 ## 2022-01-06
 
 * Happy New Year!
