@@ -1,3 +1,14 @@
+## 2022-01-14
+
+* [Moon] Fixing another Luna Ecumenopolis placement bug (thank you, @puuj!)
+* [Turmoil] Log TR gains and losses for global events. 
+* [Agendas] Fix bug preserving Scientists free science tag policy.
+* [Ares] Lava Flows space filter to understand Ares Hazards. 
+* [PF] Update Collegium Copernicus log message. 
+* [PF] Fix minor card typo. 
+* [PF] Update Huygens Observatory iconography 
+
+
 ## 2022-01-11
 * Add Pathfinders corp *Soylent Seedling Systems*
 * Fix bad log in Cultivation of Venus 
