@@ -1,3 +1,10 @@
+## 2022-01-20
+* Cards list sort order fixed.
+* Fix Artificial Lake edge case placement. (thanks @nwai90!)
+* Requirements strip only shows icons now.
+* [PF] Fix Robin Haulings initial resource count.
+* [PF] Fix Collegium Copernicus rule for placing data on any resource.
+
 ## 2022-01-14
 
 * [Moon] Fixing another Luna Ecumenopolis placement bug (thank you, @puuj!)
