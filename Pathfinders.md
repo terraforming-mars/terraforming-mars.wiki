@@ -23,8 +23,9 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Communication Center: This is doable, but it has a tricky behavior.
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Botanical Experience: This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Charity Donation: Just a matter of time.
+* ~~![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Charity Donation: Just a matter of time.~~ In Review
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
+* ~~![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Wetlands: A lot of work to make it a greenery, an ocean, and sometimes not an ocean.~~ In review.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Think Tank: Introduces complicated requirements rules.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Crashlanding: Has particularly complicated adjacency rules.
@@ -34,7 +35,7 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 
 ### Corp cards:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) BioSol: Just a matter of time.
+* ~~![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) BioSol: Just a matter of time.~~ In review.
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Mind Set Mars
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  SolBank: Spending resources like this isn't that easily centralized.
