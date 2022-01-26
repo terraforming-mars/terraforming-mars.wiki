@@ -11,7 +11,7 @@
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 * **[[Variants]]**
-* **[Game Options]]**
+* **[[Game Options]]**
 
 **Development**
 * **[[Databases]]**
