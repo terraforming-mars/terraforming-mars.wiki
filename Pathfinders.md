@@ -21,8 +21,8 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 
 10 project cards unimplemented:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Communication Center: This is doable, but it has a tricky behavior.
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Botanical Experience: This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.
+* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Communication Center: ~~This is doable, but it has a tricky behavior.~~ In review.
+* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Botanical Experience: ~~This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.~~ In review
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Charity Donation: ~~Just a matter of time.~~ In Review
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Wetlands: ~~A lot of work to make it a greenery, an ocean, and sometimes not an ocean.~~ In review.
