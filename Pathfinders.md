@@ -35,7 +35,6 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 
 ### Corp cards:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) BioSol: ~~Just a matter of time.~~ In review.
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Mind Set Mars
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  SolBank: Spending resources like this isn't that easily centralized.
