@@ -1,6 +1,6 @@
 ## 2022-01-26
 
-* Fix scoring bug in Immigration Shuttles.
+* Fix scoring bug in Immigration Shuttles. (thanks puuj!)
 * [PF]: Added card Botanical Experience
 * [PF]: Added card Charity Donation
 * [PF]: Added corp Bio-Sol
