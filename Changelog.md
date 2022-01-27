@@ -1,3 +1,13 @@
+## 2022-01-26
+
+* Fix scoring bug in Immigration Shuttles.
+* [PF]: Added card Botanical Experience
+* [PF]: Added card Charity Donation
+* [PF]: Added corp Bio-Sol
+* [PF]: Make the Soylent seed icon visible when paying for stuff.
+* [PF]: Buff Mars Direct until more Mars cards appear.
+* [PF]: Fixed typo in Lunar Embassy (thanks puuj!)
+
 ## 2022-01-20
 * Cards list sort order fixed.
 * Fix Artificial Lake edge case placement. (thanks @nwai90!)
