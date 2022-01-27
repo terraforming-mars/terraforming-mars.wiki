@@ -1,3 +1,6 @@
+## 2022-01-27
+* Fix city-counting bug in Greenhouses and Energy Saving.
+
 ## 2022-01-26
 
 * Fix scoring bug in Immigration Shuttles. (thanks puuj!)
