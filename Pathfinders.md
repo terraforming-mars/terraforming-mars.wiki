@@ -1,7 +1,8 @@
 ## Pathfinders
 
 **Status: Available**
-Bugs: https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D
+
+**Bugs:** [link](https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D)
 
 Pathfinders is a fan expansion that introduces
 
