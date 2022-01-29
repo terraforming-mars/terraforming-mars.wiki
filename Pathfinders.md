@@ -1,6 +1,7 @@
 ## Pathfinders
 
 **Status: Available**
+Bugs: https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D
 
 Pathfinders is a fan expansion that introduces
 
@@ -48,10 +49,5 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
 
-## Bugs:
-* See official list of bugs at https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D
-* Martian Culture does not trigger third communication center.
-* Communication Center an some event condition breaks the game. I don't know what to do.
-
-FR:
+## Feature request
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
