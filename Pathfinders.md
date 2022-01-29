@@ -12,14 +12,12 @@ This expansion more than most has its variants out on the web, and [this is the 
 
 The expansion has components that touch on Colonies, Turmoil, Venus, and also The Moon. The Moon track comes from [David J.](https://boardgamegeek.com/thread/2492137/article/35678290#35678290) (see the Solar Board without the Mercurial Market.)
 
-## Status
+## Unimplemented features / cards
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `Unlikely`
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Maybe`
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 ### Project cards:
-
-10 project cards unimplemented:
 
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Communication Center: ~~This is doable, but it has a tricky behavior.~~ In review.
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
