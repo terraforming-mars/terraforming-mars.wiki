@@ -44,7 +44,7 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Habitat Martae: This turns out to be really really tricky. The card is worded different from how wild tags work.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)  Adhai High Orbit Construction: A lot of work.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Adhai High Orbit Construction: ~~A lot of work.~~ In review.
 
 ### Preludes
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.
