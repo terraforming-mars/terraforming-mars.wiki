@@ -1,3 +1,9 @@
+## 2022-01-29
+* Fix regression where databse was not saving end game position.
+* [PF] Add Wetlands project card
+* [PF] Don't log drawn cards with Return to Abandoned Technology
+* Italian and Polish translations fixes (thank you @aberkunov and @picakia!)
+
 ## 2022-01-27
 * Fix city-counting bug in Greenhouses and Energy Saving.
 
