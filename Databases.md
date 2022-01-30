@@ -57,7 +57,7 @@ Shall the new role be a superuser? (y/n) y
 $ sudo -u postgres psql
 
 postgres=# \du
-postgres=# alter user sammp with password 'apassword';
+postgres=# alter user sammy with password 'apassword';
 ```
 
 4. Create the database.
