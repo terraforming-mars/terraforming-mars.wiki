@@ -30,6 +30,8 @@ PostgreSQL is the preferred database for running on production.
 + Can run queries from your local computer using `heroku pg:psql`
 
 ### Setting up a development instance
+First, useful links in an pinch: [Forgot password](https://stackoverflow.com/questions/10845998/i-forgot-the-password-i-entered-during-postgres-installation) [delete all data](https://dba.stackexchange.com/questions/154061/delete-all-data-in-postgres-database) and [list all databases](https://dba.stackexchange.com/questions/1285/how-do-i-list-all-databases-and-tables-using-psql)
+
 (This assumes you're using Ubuntu, but you can find the document
 for your operating system anywhere.) I followed [these instructions]
 (https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-20-04)
