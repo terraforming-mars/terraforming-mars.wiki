@@ -21,7 +21,6 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 ### Project cards:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Communication Center: ~~This is doable, but it has a tricky behavior.~~ In review.
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Think Tank: Introduces complicated requirements rules.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
