@@ -22,12 +22,16 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 ### Project cards:
 
 * ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Think Tank: Introduces complicated requirements rules.
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Crashlanding: Has particularly complicated adjacency rules.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Martian Transhipment Station: Has a particularly complicated effect.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Specialized Settlement: Hard to make compatible with Robotic Workforce
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gateway Station: Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
+* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **49 Think Tank:** _When playing a card, you can remove data
+from this card to change its heat, Venus, oxygen or ocean requirement by 1 step for every 1 data removed._ Introduces complicated requirements rules.
+* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
+this card._ Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
+* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **48 Crashlanding:** Has particularly complicated adjacency rules.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) ** 13 Martian Transhipment Station:** _For every Mars or space tag you play
+(including these), add 1 data to this card. You can use
+any data on this card as steel or plant or energy or heat._ That might be doable, but what a mess. I think it's too much work.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) ** 57 Specialized Settlement:** _Place a city tile on Mars. Increase your production by 1 of the resource related to the placement bonus of this city._ Hard to make compatible with Robotic Workforce
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **T4 Gateway Station: ** _Place a city tile on the orbit of Mars (adjacent to but outside of its areas)._ Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
 
 ### Corp cards:
 
