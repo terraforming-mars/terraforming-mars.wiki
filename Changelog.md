@@ -1,3 +1,8 @@
+## 2022-02-01
+* Happy New Year!
+* [PF] Add corporation Adhai High Orbit Constructions
+* [PF] Change a tag on New Venice from Microbe to Mars.
+
 ## 2022-01-31
 * [Turmoil] Improved experimental UI global event rendering. (Check it out! I think this can be the new default.)
 * [PF] Add card Communication Center.
