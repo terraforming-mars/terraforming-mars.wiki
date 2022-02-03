@@ -21,7 +21,7 @@ The expansion has components that touch on Colonies, Turmoil, Venus, and also Th
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 ### Project cards:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Oumuamua Type Object Survey: Just a weird card, you know?
+* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) ~~Oumuamua Type Object Survey~~ Out for review.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **49 Think Tank:** _When playing a card, you can remove data
 from this card to change its heat, Venus, oxygen or ocean requirement by 1 step for every 1 data removed._ Introduces complicated requirements rules.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
