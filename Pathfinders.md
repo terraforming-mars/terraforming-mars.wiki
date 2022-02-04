@@ -30,7 +30,7 @@ this card._ Making the app support one care with two resource types is nearly im
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **13 Martian Transhipment Station:** _For every Mars or space tag you play
 (including these), add 1 data to this card. You can use
 any data on this card as steel or plant or energy or heat._ That might be doable, but what a mess. I think it's too much work.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **57 Specialized Settlement:** _Place a city tile on Mars. Increase your production by 1 of the resource related to the placement bonus of this city._ Hard to make compatible with Robotic Workforce
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) ~~**57 Specialized Settlement:** _Place a city tile on Mars. Increase your production by 1 of the resource related to the placement bonus of this city._ Hard to make compatible with Robotic Workforce~~ Out for review
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **T4 Gateway Station:** _Place a city tile on the orbit of Mars (adjacent to but outside of its areas)._ Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
 
 ### Corp cards:
