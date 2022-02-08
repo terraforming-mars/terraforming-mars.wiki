@@ -1,3 +1,7 @@
+## 2022-02-08
+
+* Patch Noctis City on broken random maps https://github.com/terraforming-mars/terraforming-mars/issues/4056
+
 ## 2022-02-07
 
 * Make requirements icons look nicer. (Thanks, @ssimeonoff!)
