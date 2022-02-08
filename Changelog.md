@@ -1,7 +1,6 @@
 ## 2022-02-07
 
 * Make requirements icons look nicer. (Thanks, @ssimeonoff!)
-
 * [PF]: Cards that reduce production should not be playable if the only opponent has Private Security.
 * [PF]: Add Pathfinders card Oumuama Type Object Survey
 * [PF]: Add Pathfinders card Specialized Settlement
