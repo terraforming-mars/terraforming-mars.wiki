@@ -1,3 +1,15 @@
+## 2022-02-07
+
+* Make requirements icons look nicer. (Thanks, @ssimeonoff!)
+
+* [PF]: Cards that reduce production should not be playable if the only opponent has Private Security.
+* [PF]: Add Pathfinders card Oumuama Type Object Survey
+* [PF]: Add Pathfinders card Specialized Settlement
+* [PF]: Show the Wetlands icon
+* [PF]: Make the Deep Space Operations behavior a little more obvious
+* [PF]: Geological Exedition shouldn't give bonuses on colony cities.
+* [PF]: Fix Luxury Estate iconography.
+
 ## 2022-02-01
 * Happy New Year!
 * [PF] Add corporation Adhai High Orbit Constructions
