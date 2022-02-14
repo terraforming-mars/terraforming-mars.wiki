@@ -1,3 +1,17 @@
+## 2022-02-14
+
+* Show all milestone and award descriptions with one click.
+* Properly prevent random maps to be broken.
+* Show notifications on Android devices.
+* Show the owner of corporation cards when they're shown as targets.
+* Spectator view improvements!
+
+* [i18n] a few translation corrections
+* [Colonies]: Fix regression where Helion could not pay for a colony with heat.
+* [Colonies]: Fix rendering Iapetus card discount.
+* [Moon]: Ancient Shipyards had the wrong point penalty.
+* [PF]: Minor visualization repairs.
+
 ## 2022-02-08
 
 * Patch Noctis City on broken random maps https://github.com/terraforming-mars/terraforming-mars/issues/4056
