@@ -1,3 +1,8 @@
+## 2022-02-16
+
+* `$card` command in Discord now supports Ares, CEO, Community and Moon cards.
+* `$card` command in Discord now returns a random card if no card name is provided.
+
 ## 2022-02-14
 
 * Show all milestone and award descriptions with one click.
