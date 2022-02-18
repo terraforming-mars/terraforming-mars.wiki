@@ -33,7 +33,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 
 ### Corp cards:
 
-* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) Mind Set Mars
+* ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) **In Review** Mind Set Mars
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Aurorai: Soylent Seedling Systems made it possible for a customized resource discounting standard projects.
@@ -43,7 +43,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Habitat Martae: This turns out to be really really tricky. The card is worded different from how wild tags work.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **In Development** Habitat Marte: This turns out to be really really tricky. The card is worded different from how wild tags work.
 
 ### Preludes
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.
