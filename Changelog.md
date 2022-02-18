@@ -1,3 +1,6 @@
+## 2022-02-17
+*  New Discord command: `$rules` which shows the rules of many of the game expansions. e.g. `$rules venus` `$rules moon`
+
 ## 2022-02-16
 
 * `$card` command in Discord now supports Ares, CEO, Community and Moon cards.
