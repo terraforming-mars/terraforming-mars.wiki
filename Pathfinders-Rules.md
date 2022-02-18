@@ -29,9 +29,9 @@ When playing a card with a Clone tag, you get to choose which planet it represen
 Venus, Earth, Mars, Jupiter (or The Moon, when you're playing with The Moon expansion.) The tag remains that
 new type for the rest of the game, and any effect for playing a card of that tag type takes immediate effect.
 
-**Example**: You previously played the _Saturn SYstems_ corporation which gives you 1 MC production anytime someone plays a Jovian tag. Somebody then plays _Lobby Halls_ which has a Clone tag, and chooses to turn the it into a Jovian tag. The Jovian track rises one step, and you gain 1 MC production.
+**Example**: You previously played the _Saturn Systems_ corporation which gives you 1 M€  production anytime someone plays a Jovian tag. Somebody then plays _Lobby Halls_ which has a Clone tag, and chooses to turn the it into a Jovian tag. The Jovian track rises one step, and you gain 1 M€ production.
 
-**Example**: You previously played _Venus Waystation_ which gives you a 2MC discount on all cards with a Venus Tag. You then play _Lobby Halls_ which has a Clone tag, and you choose to turn the Clone tag into a Venus tag. While the Venus track rises one step, _Venus Waystation_'s effect does not apply, since the discount only applies to paying for the project card, which happened before you chose the tag type.
+**Example**: You previously played _Venus Waystation_ which gives you a 2 M€  discount on all cards with a Venus Tag. You then play _Lobby Halls_ which has a Clone tag, and you choose to turn the Clone tag into a Venus tag. While the Venus track rises one step, _Venus Waystation_'s effect does not apply, since the discount only applies to paying for the project card, which happened before you chose the tag type.
 
 ### The Data resource
 
