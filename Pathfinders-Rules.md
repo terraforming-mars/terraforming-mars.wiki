@@ -48,7 +48,7 @@ Standard Projects increasing planetary influence tracks, each time ANY player pl
 tag(s) (Venus, Earth, Mars, Jupiter, or the Moon*), that player immediately increases the matching planetary
 influence track by one space for each such tag on that card.
 
-* Yeah. The Moon is not a planet, we know.
+\* Yeah. The Moon is not a planet, we know.
 
 **Example**: When you play the *Rare-Earth Elements* card which has an Earth and a Mars tag, you increase
 both the Earth and Mars tracks one step each.
