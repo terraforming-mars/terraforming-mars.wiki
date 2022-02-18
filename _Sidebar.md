@@ -8,7 +8,7 @@
 * **[[The Moon]]**
    * **[[The Moon Rules]]**
 * **[[Pathfinders]]**
-   * [[Pathfinders Rules]]
+   * **[[Pathfinders Rules]]**
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 * **[[Variants]]**
