@@ -64,11 +64,12 @@ Rewards become better the higher the tracks go. Additionally, in most cases, the
 the track to that level gains an _additional_ reward.
 
 Track symbols as follows:
+
 `^` - the player who increased the track to that step gains this reward;
-`*` - every player gets this reward, including the player who increased the track (in addition to the
-`^` reward);
-`!` - the player with the most of that planetary tag gains the reward (always the last space of the track
-for the biggest contributor).
+
+`*` - every player gets this reward, including the player who increased the track (in addition to the `^` reward);
+
+`!` - the player with the most of that planetary tag gains the reward (always the last space of the track for the biggest contributor).
 
 Do not expect to reach the highest level each game but every maximum level is achievable. Make your
 own story of the exploration and which planet progressed the furthest.
