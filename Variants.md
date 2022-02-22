@@ -79,7 +79,7 @@ Replay a previous game by selecting the game seed.
 ### Venus Terraforming
 Require Venus track to be completed to trigger game end.
 ### Alternative Venus Board
-Provides a new Air Scrapping standard project and resource bounses on the higher end of the track.
+Provides a new Air Scrapping standard project and resource bounses on the higher end of the track. [See here for more information.](Alternative-Venus-Board)
 
 ### Moon Terraforming
 Require Moon track to be completed to trigger game end.
