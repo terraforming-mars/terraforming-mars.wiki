@@ -1,3 +1,17 @@
+## 2022-02-26
+* [Scalability] In game set-up, the game id for cloning is now a text box instead of a drop-down.
+* [Scalability] The admin games overview loads faster.
+
+* Improved hover text on a couple of areas.
+* Improved logging when removing resources from a card.
+* Log when a player has to take action when Philares is in play.
+
+* [Turmoil] icon view for global events are now the default.
+* [Turmoil] Election global event now rewards correctly in solo mode.
+
+* [PF] Show tag discounts for Terraforming Control Station
+* [PF] Add corporation Mind Set Mars
+
 ## 2022-02-17
 *  New Discord command: `$rules` which shows the rules of many of the game expansions. e.g. `$rules venus` `$rules moon`
 
