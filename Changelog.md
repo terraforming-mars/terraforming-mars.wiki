@@ -9,8 +9,8 @@
 * [Turmoil] icon view for global events are now the default.
 * [Turmoil] Election global event now rewards correctly in solo mode.
 
-* [PF] Show tag discounts for Terraforming Control Station
-* [PF] Add corporation Mind Set Mars
+* [Pathfinders] Show tag discounts for Terraforming Control Station
+* [Pathfinders] Add corporation Mind Set Mars
 
 ## 2022-02-17
 *  New Discord command: `$rules` which shows the rules of many of the game expansions. e.g. `$rules venus` `$rules moon`
