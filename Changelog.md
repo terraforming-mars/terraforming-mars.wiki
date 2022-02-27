@@ -1,3 +1,8 @@
+## 2022-02-27
+* [Colonies] Restore ability to use "Custom Colonies List"
+* [Colonies] Allow player to use Floater Technology action as a "stall" action.
+* [Pathfinders] Disallow placing Wetlands next to Red City
+
 ## 2022-02-26
 * [Scalability] In game set-up, the game id for cloning is now a text box instead of a drop-down.
 * [Scalability] The admin games overview loads faster.
