@@ -1,3 +1,9 @@
+## 2022-02-28
+* Don't log when 0 resources are added to a card.
+* [Turmoil] Log global events when removing resources and production
+* [i18n] Added some Spanish translations **(thanks PerseoFIC!)**
+* [Promo] Added new promo card New Partner
+
 ## 2022-02-27
 * [Colonies] Restore ability to use "Custom Colonies List"
 * [Colonies] Allow player to use Floater Technology action as a "stall" action.
