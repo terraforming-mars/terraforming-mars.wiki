@@ -1,3 +1,10 @@
+## 2022-03-05
+
+* [Turmoil] Fix Election global event in solo mode.
+* [Fans] Add fan map Vasistas Borealis
+* [i18n] More ES translations **(thanks PerseoFIC!)**
+* Four preferences' defaults have changed to be more beginner-friendly: See https://github.com/terraforming-mars/terraforming-mars/issues/3259 for details
+
 ## 2022-02-28
 * Don't log when 0 resources are added to a card.
 * [Turmoil] Log global events when removing resources and production
