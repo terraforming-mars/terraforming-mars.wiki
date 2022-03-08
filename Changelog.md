@@ -1,5 +1,13 @@
-## 2022-03-05
+## 2022-03-08
+* Log more data with Arklight and GMO Contract
+* Add missing temperature visual on Vastitas Borealis
+* [PF] When playing Oumuamua Type Object Survey, keep unplayed cards.
+* [PF] Bonatical Experience should only apply to plants.
+* [PF] Fix Mind Set Mars iconography
+* [PF] Show seed icon when paying for standard greenery project.
+* Show resource counts for corporation cards on the log panel
 
+## 2022-03-05
 * [Turmoil] Fix Election global event in solo mode.
 * [Fans] Add fan map Vasistas Borealis
 * [i18n] More ES translations **(thanks PerseoFIC!)**
