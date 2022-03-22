@@ -1,3 +1,9 @@
+## 2022-03-22
+* [Colonies] Restore ability to upload game settings with custom colonies.
+* [i18n] Fixed some Polish translations (thannk you PM!)
+* [Colonies] Add "all/none/invert" options when selecting custom colonies
+* [PF] Add Pathfiners corp Habitat Martae
+
 ## 2022-03-08
 * Log more data with Arklight and GMO Contract
 * Add missing temperature visual on Vastitas Borealis
