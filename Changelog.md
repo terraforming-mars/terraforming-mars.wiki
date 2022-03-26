@@ -1,3 +1,14 @@
+## 2022-03-26
+* [Colonies] App was allowing games to be created with invalid colonies, causing unplayable games.
+* [Colonies] Added "All/None/Invert" links for the Colonies Filter just like the ones for the Corporations Filter.
+* [PF/PA]: When High Temp Superconductors is in play, show the correct costs for the custom Kelvinist's action.
+* [PF/Turmoil]: Make Valuable Gases only omit global requirements, not _all_ requirements.
+* [Moon]: Show discount for Crescent Research Association.
+* [PF/Colonies]: Coordinated Raid is not a trade, and so should not get trade benefits.
+* Update Earth Office card text. (Benefits are per tag, not per card.)
+* Fix broken French translation for Business Contacts.
+* [PF/Prelude]: When playing Polaris with preludes, show the adjusted megacredit values.
+
 ## 2022-03-22
 * [Colonies] Restore ability to upload game settings with custom colonies.
 * [i18n] Fixed some Polish translations (thannk you PM!)
