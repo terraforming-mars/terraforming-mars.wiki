@@ -6,7 +6,7 @@
 * [Moon]: Show discount for Crescent Research Association.
 * [PF/Colonies]: Coordinated Raid is not a trade, and so should not get trade benefits.
 * Update Earth Office card text. (Benefits are per tag, not per card.)
-* Fix broken French translation for Business Contacts.
+* [i18n] Fix broken French translation for Business Contacts.
 * [PF/Prelude]: When playing Polaris with preludes, show the adjusted megacredit values.
 
 ## 2022-03-22
