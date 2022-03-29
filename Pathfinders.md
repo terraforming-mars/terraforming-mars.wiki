@@ -36,7 +36,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Aurorai: In review. ~~Soylent Seedling Systems made it possible for a customized resource discounting standard projects.~~
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) OdysseyEffect: Cool card. Not sure how the viz will work.
+* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Odyssey: Cool card. Not sure how the viz will work.
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: Card viz might be tricky, but it's doable.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
