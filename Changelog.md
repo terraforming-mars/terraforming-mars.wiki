@@ -1,3 +1,10 @@
+## 2022-04-01
+* [base] Mass Converter only gives discounts for a card with tags, not for each tag on that card.
+* [base] Improve priorities for Mars University and Artificial Photosynthesis.
+* [PF] Add corporation Aurorai
+* [PF] Add corporation Odyssey
+* [PF] Fixed Tired Earth global event viz.
+
 ## 2022-03-26
 * [Colonies] App was allowing games to be created with invalid colonies, causing unplayable games.
 * [Colonies] Added "All/None/Invert" links for the Colonies Filter just like the ones for the Corporations Filter.
