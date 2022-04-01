@@ -44,6 +44,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 
 ### Preludes
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.
+
 ![image](https://user-images.githubusercontent.com/413481/161322539-6c289ff0-7dfd-46b9-8f99-36d012097f89.png)
 
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
