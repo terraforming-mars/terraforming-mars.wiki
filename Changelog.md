@@ -1,3 +1,11 @@
+## 2022-04-07
+* [app] Preferences icon is now available on other game pages.
+* [app] Card magnification is animated.
+* [Colonies] Fix broken colonies rendering.
+* [Ares] Improve logging for Geological Survey and Ecological Survey
+* [base] Fix viz error showing the data resource in some circumstances.
+* [PF] Added corp icons
+
 ## 2022-04-01
 * [base] Mass Converter only gives discounts for a card with tags, not for each tag on that card.
 * [base] Improve priorities for Mars University and Artificial Photosynthesis.
