@@ -1,6 +1,6 @@
 ## 2022-04-07
 * [app] Preferences icon is now available on other game pages.
-* [app] Card magnification is animated.
+* [app] Card magnification is animated. (thank you Argeento!)
 * [Colonies] Fix broken colonies rendering.
 * [Ares] Improve logging for Geological Survey and Ecological Survey
 * [base] Fix viz error showing the data resource in some circumstances.
