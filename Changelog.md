@@ -1,3 +1,7 @@
+## 2022-04-12
+* [app] Graph is shown at the end of the game with an accumulation of players' VP per generation.
+* [i18n] Fixed some Polish-language translations (thanks Argeento and Rafau!)
+
 ## 2022-04-07
 * [app] Preferences icon is now available on other game pages.
 * [app] Card magnification is animated. (thank you Argeento!)
