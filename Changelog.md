@@ -1,3 +1,11 @@
+## 2022-04-15
+* Show warning when during initial research phase, player buys no cards. (This is specific to when Prelude is in use.)
+* [pf] Habitat Marte tag calculation fixed.
+* [app] It should be possible now to see end-game even after the conclusion. This fixes a regression where this was not possible.
+* [app] By default do not log adding card resources when zero resources are added.
+* [pf] Remove Aurorai VP, fix Botanical Experience viz.
+* [community, colonies] Fix regression with Leavitt and Vitor.
+
 ## 2022-04-12
 * [app] Graph is shown at the end of the game with an accumulation of players' VP per generation.
 * [i18n] Fixed some Polish-language translations (thanks Argeento and Rafau!)
