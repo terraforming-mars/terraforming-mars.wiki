@@ -1,3 +1,15 @@
+## 2022-04-21
+* Clicking on opponent's name or corp name shows their cards.
+* [Promo] Mons Insurance should remove MC when player plays solo.
+* The card number is no longer shown as part of a card.
+* [i18n] A Korean translation is now available! (Thank you @derornos!)
+* Fix inconsistent visual between tag order on different parts of the app
+* !! Games are now saved after every action. This means undo goes backward one action.
+* Logging and visualization improvements
+* [PF, Ares] Don't give the bonus for Specialized Settlement when placing on top of an Ares hazard.
+* Added more content to `/help`
+* [PF] Wetlands is supposed to raise oxygen 1%
+
 ## 2022-04-15
 * Show warning when during initial research phase, player buys no cards. (This is specific to when Prelude is in use.)
 * [pf] Habitat Marte tag calculation fixed.
