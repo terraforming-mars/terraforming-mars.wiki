@@ -1,3 +1,9 @@
+## 2022-04-22
+* Closed over 30 bugs in the last three days. A couple were duplicates, some were fixed long ago. Many fixes.
+* [PF, Turmoil] make Habitat Marte apply in esoteric Turmoil areas.
+* [i18n] Fixed many translations, mostly French.
+* Added a bug reporting widget in the app.
+
 ## 2022-04-21
 * Clicking on opponent's name or corp name shows their cards.
 * [Promo] Mons Insurance should remove MC when player plays solo.
