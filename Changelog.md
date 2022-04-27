@@ -1,3 +1,13 @@
+## 2022-04-27
+* [REGRESSION] Fixed the tag view regression.
+* [REGRESSION] Undid the game save operation.
+* When choosing which card gets a resource, cards you've taken action with this generation are called out.
+* Report Bug dialog improvements
+* [PF] Solar Storm should not remove from self if self is only target.
+* When paying for standard projects (and some other cases) MC has a "Max" button.
+* [Moon, Community] Make Ancient Shipyards and Project Workshop compatible.
+* [Moon, Agendas] Reds policy to decrease global parameters now applies to Moon parameters
+
 ## 2022-04-22
 * Closed over 30 bugs in the last three days. A couple were duplicates, some were fixed long ago. Many fixes.
 * [PF, Turmoil] make Habitat Marte apply in esoteric Turmoil areas.
