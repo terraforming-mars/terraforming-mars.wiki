@@ -1,3 +1,11 @@
+## 2022-04-28
+* [PF] Make Chimera compatible with Ecologist (milestone)
+* [PF] Make Asteroid standard project compatible with Aurorai.
+* When selecting a solo game, enable Corporate Era, as it is the standard way to play.
+* [PF] Martian Monuments requirements should not count cities in colonies.
+* [Moon] The Moon Standard Project variants should not appear if the option is not chosen.
+* MORE Report Bug dialog improvements
+
 ## 2022-04-27
 * [REGRESSION] Fixed the tag view regression.
 * [REGRESSION] Undid the game save operation.
