@@ -1,3 +1,9 @@
+## 2022-04-29
+* [PF] Make Chimera compatible with Diversifier (milestone)
+* [PF] Lobby Halls should only raise planetary track once.
+* [Turmoil] Global Event Red Influence removing MC beyond its self-imposed limit.
+* [Moon] Freshen up Intragen Sanctuary Headquarters
+
 ## 2022-04-28
 * [PF] Make Chimera compatible with Ecologist (milestone)
 * [PF] Make Asteroid standard project compatible with Aurorai.
