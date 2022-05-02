@@ -43,9 +43,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
 
 ### Preludes
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.
-
-![image](https://user-images.githubusercontent.com/413481/161322539-6c289ff0-7dfd-46b9-8f99-36d012097f89.png)
+* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: **In Review** ~~It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.~~
 
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
 
