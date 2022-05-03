@@ -14,6 +14,12 @@ This expansion, more than most, has its variants out on the web, and [this is th
 
 The expansion has components that touch on Colonies, Turmoil, Venus, and also The Moon. The Moon track comes from [David J.](https://boardgamegeek.com/thread/2492137/article/35678290#35678290) (see the Solar Board without the Mercurial Market.)
 
+### Rule Clarifications
+
+Many rules in the game are not clear, and so we had to make some decisions, such as:
+
+* VP rewards on the planetary track are gained at the time the track position is reached, and not re-evaluated at game end.
+
 ## Unimplemented features / cards
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `Unlikely`
