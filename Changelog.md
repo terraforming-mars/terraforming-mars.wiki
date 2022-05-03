@@ -1,3 +1,11 @@
+## 2022-05-02
+* [i18n] German localization overhaul. Should have some updated German translations, but I can't be certain which.
+* [promo] Cards on self-replicating robots will always show resource count and price.
+* [PF] Update visualization on cards that require 2 titanium production.
+* The web app is now half the size it used to be. You might notice faster performance when loading the app page.
+* [Alt-Venus] The reward at 30% is restructured so it's easier to see you can get a card resource bonus.
+
+
 ## 2022-04-29
 * [PF] Make Chimera compatible with Diversifier (milestone)
 * [PF] Lobby Halls should only raise planetary track once.
