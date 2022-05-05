@@ -1,3 +1,12 @@
+## 2022-05-05
+* Issue a warning when playing solo without the corp era.
+* [Ares] Place hazards the way the rulebook says.
+* [Pathfinders] Add prelude Survey Mission
+* [Turmoil] Ensure Corrosive Rain only applies to cards with 2 resources.
+* Show the discounted cost of a card when selling patents.
+* [Promo] Show resource count and discounted cost of a card tied to Self-Replicating Robots
+* [Promo, Turmoil] Fix edge case of Pharmacy Union, Media Group and Reds.
+
 ## 2022-05-02
 * [i18n] German localization overhaul. Should have some updated German translations, but I can't be certain which.
 * [promo] Cards on self-replicating robots will always show resource count and price.
