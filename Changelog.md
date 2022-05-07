@@ -1,3 +1,9 @@
+## 2022-05-06
+* [Pathfinders] Private Security does not apply to the player who played it.
+* [Prelude] Make Valley Trust corp work even if Prelude isn't included.
+* Log the number of cards bought during the initial draft.
+* Overhaul the card ui at http://terraforming-mars.herokuapp.com/cards
+
 ## 2022-05-05
 * Issue a warning when playing solo without the corp era.
 * [Ares] Place hazards the way the rulebook says.
