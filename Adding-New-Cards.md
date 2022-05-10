@@ -4,7 +4,7 @@ Cards are stored in `src/cards` and each module has its own directory (Corp Era 
 
 **Which directory should I put my card in?** Well, the simplest thing to do is add your card to `src/cards/community` as that's the directory where all fan-made cards that aren't clustered with any other expansion. Full fan expansions can be in their own directory, like `src/cards/ares` and `src/cards/moon`. But I'm going to assume you don't want to write your own expansion. If you do, there's going to be more work that I won't go into.
 
-Here are a mery abbreviated set of steps for adding a new card.
+Here is a _very_ abbreviated set of steps for adding a new card.
 
 1. Add the name of the card to `src/CardName.ts`. Take a moment to ensure that string does not already exist in that file. We don't have a way of preventing that (we really should, [but Typescript doesn't help us.](https://stackoverflow.com/questions/51170387/duplicate-string-values-in-ts-enum-does-not-cause-compilation-error/51170518))
 2. Open `src/cards/community/CommunityCardManifest.ts`. Add the entry in one of the three sections. Is it a project card? Add it to the `projectCards` array. If it's a corporation card or prelude, add the entry to those sections.
