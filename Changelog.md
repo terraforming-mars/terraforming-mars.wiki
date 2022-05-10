@@ -1,3 +1,9 @@
+## 2022-05-10
+* Warn when creating a game using a list of custom corporations if some of those corporations require expansions not selected.
+* [i18n] Additional German, Polish and Chinese translations. (Thank you pczyk and Andersonfeng!)
+* [Pathfinders] fix Steelaris tags
+
+
 ## 2022-05-06
 * [Pathfinders] Private Security does not apply to the player who played it.
 * [Prelude] Make Valley Trust corp work even if Prelude isn't included.
