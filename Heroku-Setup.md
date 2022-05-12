@@ -1,7 +1,3 @@
-***
-If you cloned the repo before Dec 2020, please switch branches from master to main by running `git checkout main` in your Terminal before updating normally. Otherwise, your server will not be up to date with the most current code.
-***
-
 # To install and run
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on Terminal
 2. [Sign up](https://signup.heroku.com) for a free Heroku account
