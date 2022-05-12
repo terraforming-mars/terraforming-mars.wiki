@@ -27,3 +27,11 @@ This is pretty minor, but right now we're just expecting that a response is just
 This might have the side-effect of making the app less severe on restart.
 
 It will also have the side-effect of improving the situation where you play a card that turns out doesn't do what you want it to do.
+
+## Integrate more Community Features
+
+CEOs looks really nice. So does Random Turmoil, New Ops, Archaeology.
+
+## OAuth integration
+
+This is something I've been wanting to do for some time. OAuth integration enables useful features like secure games, being able to save more state and history for the player (all the games you've ever played) creating sets of game configurations instead of relying purely on JSON files.
