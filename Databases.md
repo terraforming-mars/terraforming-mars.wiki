@@ -73,6 +73,20 @@ sudo -u postgres createdb terraforming-mars
 POSTGRES_HOST=postgresql://sammy:apassword@localhost/terraforming-mars
 ```
 
+Also useful:
+```
+$ sudo -u postgres psql -U postgres
+psql (12.10 (Ubuntu 12.10-0ubuntu0.20.04.1))
+Type "help" for help.
+
+postgres=# \du
+                                   List of roles
+ Role name |                         Attributes                         | Member of 
+-----------+------------------------------------------------------------+-----------
+ postgres  | Superuser, Create role, Create DB, Replication, Bypass RLS | {}
+
+```
+
 ### Maintenance
 
 If you need access to this database from a command-line, read https://devcenter.heroku.com/articles/heroku-postgresql#pg-credentials
