@@ -1,3 +1,13 @@
+## 2022-05-24
+* When the only player that can be targeted by an attack is the active player, no longer automatically select that.
+* When no standard projects are available don't select by default.
+* [i18n] Lots of German and more Chinese translations (thank you Borbarad and Andersonfeng, and pczyk!)
+* [Moon] Minor moon card corrections.
+* [Pathfinders] Fix Dyson Screens
+* [Pathfinders] Fix Martian Monuments tags
+* SQLite instances will purge unfinished games more reliably
+* [Pathfinders] Make Survey Mission compatible with Mining Guild
+
 ## 2022-05-10
 * Warn when creating a game using a list of custom corporations if some of those corporations require expansions not selected.
 * [i18n] Additional German, Polish and Chinese translations. (Thank you pczyk and Andersonfeng!)
