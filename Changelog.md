@@ -1,3 +1,9 @@
+## 2022-05-25
+* Don't log twice with Nitrite Reducing Bacteria
+* [PF] Replace wrong tags for Designed Organisms
+* [PF] Make Public Sponsored Grants compatible with Mons Insurance.
+* [Community] Make Project Workshop more compatible with Reds taxes.
+
 ## 2022-05-24
 * When the only player that can be targeted by an attack is the active player, no longer automatically select that.
 * When no standard projects are available don't select by default.
