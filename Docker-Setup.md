@@ -125,3 +125,4 @@ For more "production-like" usage consider the following:
 - You can customise your instance with [environment variables](https://github.com/terraforming-mars/terraforming-mars/blob/main/.env.sample)
 - For the database, you probably should not use sqlite or json files. Read more [here](https://github.com/terraforming-mars/terraforming-mars/wiki/Databases)
 - To improve performance, you can run with environment variable `NODE_ENV` set to `production`
+- Environment variables have to be defined in the docker-compose file. For example `POSTGRES_HOST=${POSTGRES_HOST}`. This forwards the `.env` variable to docker
