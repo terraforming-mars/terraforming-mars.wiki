@@ -2,7 +2,7 @@
 
 From the unofficial FAQ 1.7:
 
-* **This card ONLY copies the production box (brown background) on the bottom of a building card, not other effects. Any decreases in production outlined in the box must still be performed.**
+* **This card ONLY copies the __production box (brown background)__ on the bottom of a __building card,__ not other effects. Any decreases in production outlined in the box must still be performed.**
 
   For example, if playing this card on “Immigrant City” [44], you would copy only the bottom production box (minus 1 energy production, minus 2 MC production) and not the top production box (1 MC production when a city is played).
 
