@@ -1,3 +1,9 @@
+## 2022-06-03
+* More translations
+* Minor iconography changes
+* Experimental UI Feature: Card Help
+* Fix the ongoing bug with Aridor.
+
 ## 2022-05-25
 * Don't log twice with Nitrite Reducing Bacteria
 * [PF] Replace wrong tags for Designed Organisms
