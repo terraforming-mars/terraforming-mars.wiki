@@ -50,7 +50,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 ### Preludes
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: **In Review** ~~It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.~~
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: ~~I love the idea of this card, but it'll be tricky.~~ if we implement the new promo card [Merger](https://www.fryxgames.se/produkt/summer-season-promo-2022/) this becomes an easier follow, but it's still not simple.
 
 ![image](https://user-images.githubusercontent.com/413481/161322599-32f3c1b7-e4e2-4e8b-a090-08cf5ed65271.png)
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
