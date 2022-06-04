@@ -22,40 +22,37 @@ Many rules in the game are not clear, and so we had to make some decisions, such
 
 ## Unimplemented features / cards
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `Unlikely`
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `Maybe`
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
+![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) `Unlikely`
+![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) `Maybe`
+![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 ### Project cards:
 
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **49 Think Tank:** _When playing a card, you can remove data
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **49 Think Tank:** _When playing a card, you can remove data
 from this card to change its heat, Venus, oxygen or ocean requirement by 1 step for every 1 data removed._ Introduces complicated requirements rules.
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
 this card._ Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) **48 Crashlanding:** Has particularly complicated adjacency rules.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **13 Martian Transhipment Station:** _For every Mars or space tag you play
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **48 Crashlanding:** Has particularly complicated adjacency rules.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **13 Martian Transhipment Station:** _For every Mars or space tag you play
 (including these), add 1 data to this card. You can use
 any data on this card as steel or plant or energy or heat._ That might be doable, but what a mess. I think it's too much work.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **T4 Gateway Station:** _Place a city tile on the orbit of Mars (adjacent to but outside of its areas)._ Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **T4 Gateway Station:** _Place a city tile on the orbit of Mars (adjacent to but outside of its areas)._ Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
 
 ### Corp cards:
 
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: Card viz might be tricky, but it's doable.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: Card viz might be tricky, but it's doable.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
 
 ### Preludes
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: **In Review** ~~It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.~~
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Survey Mission: **In Review** ~~It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.~~
 
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: I love the idea of this card, but it'll be tricky.
 
 ![image](https://user-images.githubusercontent.com/413481/161322599-32f3c1b7-e4e2-4e8b-a090-08cf5ed65271.png)
-* ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
 
 ![image](https://user-images.githubusercontent.com/413481/161322563-ea0ce9de-f937-4dd7-a828-cb8766422e45.png)
-
-## Feature request
-* Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
