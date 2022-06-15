@@ -1,3 +1,12 @@
+## 2022-06-15
+* More translations (Thanks @feng, @pczyk, @Andersonfeng!)
+* `api/stats` debug endpoint for admins
+* `api/game/history` debug endpoint for admins
+* Be able to load finished games.
+* [Moon] Minor iconography fixes
+* Make card selectiont translucent (thanks @StaticBR!)
+* [Colonies] Market Manipulation visual fixes (thanks @justin-dupre!)
+
 ## 2022-06-03
 * More translations
 * Minor iconography changes
