@@ -1,3 +1,9 @@
+## 2022-06-22
+* Dedicated New Solo game page is deleted, replaced with "How to play" link.
+* On game settings upload, ensure solar phase option is respected. (Thank you @bradwerth!)
+* Updated the Discord invitation links
+* [Pathfinders] add Odyssey corp
+
 ## 2022-06-15
 * More translations (Thanks @feng, @pczyk, @Andersonfeng!)
 * `api/stats` debug endpoint for admins
