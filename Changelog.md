@@ -1,3 +1,6 @@
+## 2022-06-23
+* Added fan maps Terra Cimmeria and Amazonis Planitia. (No milestones or awards at this time.)
+
 ## 2022-06-22
 * Dedicated New Solo game page is deleted, replaced with "How to play" link.
 * On game settings upload, ensure solar phase option is respected. (Thank you @bradwerth!)
