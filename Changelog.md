@@ -1,3 +1,11 @@
+## 2022-06-28
+* [i18n] More German translation (thank you @Borbarad!)
+* [i18n] More Korean translation (thank you @derornos!)
+* [promo] Fix minor bug with Arcadian Communities.
+* [Community] Fix Diversifier & Leavitt Station compatibility.
+* [Fan Maps] Add milestones and awards for Terra Cimmeria and Amazonis Planitia.
+* Other bug fixes (thanks @justin-dupre!)
+
 ## 2022-06-23
 * Added fan maps Terra Cimmeria and Amazonis Planitia. (No milestones or awards at this time.)
 
