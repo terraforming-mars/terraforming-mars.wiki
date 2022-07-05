@@ -1,3 +1,11 @@
+## 2022-07-04
+* Robotic Workforce can target cards with wild tags since they can be building tags.
+* Card and text updates. (thank you @ni0ki!)
+* [PF] Moved the Pathfinders track.
+* Standardize descriptions for tag-based awards
+* [Fan maps] update Curator.
+* [PF, Ares] Make Odyssey corp compatible with Butterfly Effect.
+
 ## 2022-06-28
 * [i18n] More German translation (thank you @Borbarad!)
 * [i18n] More Korean translation (thank you @derornos!)
