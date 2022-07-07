@@ -1,3 +1,10 @@
+## 2022-07-07
+* Update discord link (thanks @chrisevett!)
+* Fix UI in Search for Life
+* [PF] When using Odyssey to discard an event, trigger other effects.
+* [Undo] Pushed a new fix for Undo. This seems to fix multi-player and solo (though not multiple solo undos in a row.)
+
+
 ## 2022-07-04
 * Robotic Workforce can target cards with wild tags since they can be building tags.
 * Card and text updates. (thank you @ni0ki!)
