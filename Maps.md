@@ -1,0 +1,22 @@
+# Maps in the game
+
+## Tharsis
+![tharsis](https://user-images.githubusercontent.com/413481/178087324-522c66ba-3ce6-45b1-9824-3cd00583a18c.png)
+
+## Hellas
+![hellas](https://user-images.githubusercontent.com/413481/178087322-91dfd8eb-46c1-4d1b-87f8-e1cf817d138d.png)
+
+## Elysium
+![elysium](https://user-images.githubusercontent.com/413481/178087321-5199c12f-9bba-4e80-8b0a-a95c3acbb786.png)
+
+## Arabia Terra
+![arabia-terra](https://user-images.githubusercontent.com/413481/178087320-664245cb-c136-40b7-a608-056745558767.png)
+
+## Amazonis Plaitia
+![amazonis-planitia](https://user-images.githubusercontent.com/413481/178087319-523f283f-1940-482b-ba95-e94fa241ed1b.png)
+
+## Terra Cimmeria
+![terra-cimmeria](https://user-images.githubusercontent.com/413481/178087323-3e7ec280-f64c-4eab-a098-c25b50b0f6e0.png)
+
+## Vastitas Borealis
+![vastitas-borealis](https://user-images.githubusercontent.com/413481/178087325-160e06f4-4cc7-41be-9177-0d6494c04e23.png)
