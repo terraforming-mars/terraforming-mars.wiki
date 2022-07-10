@@ -3,13 +3,15 @@
 If you are using VSCode, use these recommended configurations and settings:
 
 ## Vue development
-I strongly recommend you install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) and when you do, you must enable these settings for a good development experience:
+Install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) and when you do, you must enable these settings for a good development experience:
 
 * Vetur > Experimental: Template Interpolation Service
 * Vetur > Validation: Interpolation 
 * Vetur > Validation: Template Props
 
-### Running and debugging insude VSCode.
+NOTE: Vetur is falling out of favor, Volar might be the new hotness.
+
+### Running and debugging inside VSCode.
 
 To run the server and unit tests in VSCode, add these entries to `.vscode/launch.json`
 
