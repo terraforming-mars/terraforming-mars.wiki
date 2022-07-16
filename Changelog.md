@@ -1,3 +1,9 @@
+## 2022-07-16
+* Changes to memory management, hopefully this is the end of unintentional server crashes.
+* Undo should now be working fully.
+* Fixed `games-overview` page.
+* Single admin page.
+
 ## 2022-07-07
 * Update discord link (thanks @chrisevett!)
 * Fix UI in Search for Life
