@@ -3,15 +3,17 @@
 **The game**
 * **[[Rulebooks]]**
 * **[[Changelog]]**
-* Fan Expansions
-  * **[[Ares]]**
-     * **[[Ares Rules]]**
-  * **[[The Moon]]**
-     * **[[The Moon Rules]]**
-  * **[[Pathfinders]]**
-     * **[[Pathfinders Rules]]**
-  * **[[Alternative Venus Board]]**
-  * **[[Escape Velocity]]**
+
+**Fan Expansions**
+
+* **[[Ares]]**
+   * **[[Ares Rules]]**
+* **[[The Moon]]**
+   * **[[The Moon Rules]]**
+* **[[Pathfinders]]**
+   * **[[Pathfinders Rules]]**
+* **[[Alternative Venus Board]]**
+* **[[Escape Velocity]]**
 
 * **[[Variants]]**
 * **[[Game Options]]**
