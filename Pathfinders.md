@@ -48,7 +48,7 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
 
 ### Preludes
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  Consolidation: ~~I love the idea of this card, but it'll be tricky.~~ if we implement the new promo card [Merger](https://www.fryxgames.se/produkt/summer-season-promo-2022/) this becomes an easier follow, but it's still not simple.
+* ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  Consolidation: Once Merger is complete, this is a quick follow. Of course, it means that a player could have three corporations, wow.
 
 ![image](https://user-images.githubusercontent.com/413481/161322599-32f3c1b7-e4e2-4e8b-a090-08cf5ed65271.png)
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
