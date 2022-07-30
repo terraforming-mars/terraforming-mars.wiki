@@ -5,13 +5,12 @@
 * **[[Changelog]]**
 
 **Fan Expansions**
-
 * **[[Ares]]**
-   * **[[Ares Rules]]**
+  * **[[Ares Rules]]**
 * **[[The Moon]]**
-   * **[[The Moon Rules]]**
+  * **[[The Moon Rules]]**
 * **[[Pathfinders]]**
-   * **[[Pathfinders Rules]]**
+  * **[[Pathfinders Rules]]**
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 
