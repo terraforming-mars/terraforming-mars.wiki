@@ -8,8 +8,8 @@
 
 **Fan Expansions**
 * **[[Ares]]**
-* **[[The Moon]]**, **[[The Moon Rules]]**
-* **[[Pathfinders]]**, **[[Pathfinders Rules]]**
+* **[[The Moon]]**
+* **[[Pathfinders]]**
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 
