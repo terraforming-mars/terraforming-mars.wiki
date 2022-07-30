@@ -6,8 +6,6 @@
 
 ## Rules
 
-(Most of the content on this page comes directly from the Pathfinders rulebook.)
-
 ## What’s New
 <table>
 <tr><td valign="top">
