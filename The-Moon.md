@@ -22,7 +22,6 @@
 </tr>
 </table>
 
-## Rules & Gameplay
 The Moon expansion introduces three different tracks which symbolize the colonization and
 establishment of the Moon colony. These tracks are associated with three different tiles,
 which you can place on the moon just like the tiles used for the base game.
