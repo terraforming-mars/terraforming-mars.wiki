@@ -150,15 +150,13 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 </tr>
 </table>
 
-
 ## Compatibility issues
 *  Philares and Mining Guild do not trigger when tiles are placed on the moon.
    This is an intentional decision to prevent them from being overpowered.
 
 ## Differences from the designer's original intent
 
-I'll get to this, but I want to talk about how this is using the non-standard map, and even made derivatives from that. How it uses the advanced card set not listed on the first comment of the bgg post, and how not every card is implemented. Some other changes include
-very minor ones on the project cards. But also, milestones counts went from 4 to 6, since we're using a larger moon and more project cards.
+This expansion has its variants out on the web. The designer started with a much smaller map and only 50 cards. There are some minor changes on the project cards, and some of the milestones were tweaked (because we're using a larger Moon map and more project cards.)
 
 <section id="status">
 
