@@ -1,6 +1,6 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym), Art by [David J](https://boardgamegeek.com/user/dd333)
 
-[Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules) | [BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) 
+[Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules) | [BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) | [Source](https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA)
 
 ## Rules
 <table>
@@ -159,14 +159,6 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 
 I'll get to this, but I want to talk about how this is using the non-standard map, and even made derivatives from that. How it uses the advanced card set not listed on the first comment of the bgg post, and how not every card is implemented. Some other changes include
 very minor ones on the project cards. But also, milestones counts went from 4 to 6, since we're using a larger moon and more project cards.
-
-## What it is
-* A separate board, which is the map of Moon itself, where you can place specific tiles.
-* Three additional global parameters, Colonization, Logistics and Mining. They also raise TR when increased.
-* 100 new project cards, 10 corporations, 5 preludes, 3 standard projects, 2 milestones, 2 awards.
-* Colony, Mine, and Road tiles which will be used while building up the Moon map. They award game-end VPs like City-Forest tiles. (ie. Colony and Mine tiles benefit VPs from Road tiles adjacent to them).
-
-You can get a look at all the cards at https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA. 
 
 <section id="status">
 
