@@ -1,3 +1,9 @@
+## 2022-07-30
+* [Promo] Added Merger Prelude
+* New feature: Corporations draft
+* [i18n] minor language translations
+* [Pathfinders] When playing Odyssey, events must be paid for.
+
 ## 2022-07-16
 * Changes to memory management, hopefully this is the end of unintentional server crashes.
 * Undo should now be working fully.
