@@ -1,8 +1,10 @@
 # Terraforming Mars: Ares	
 
+[Rules](https://www.dropbox.com/s/3akc8e6lt3vqrdf/TM%20-%20Ares%20Expansion%20v1-0.pdf?dl=0) | [Tutorial Video](https://www.youtube.com/watch?v=o-QapI2YtX0) | [BGG source](https://boardgamegeek.com/thread/2218211/tm-ares-fan-expansion-more-interaction-map-mars) 
+
 ## What is it?
 
-Ares is a fan-made expansion to Terraforming Mars that refocuses the game on the map of Mars, promoting player interaction on the board. The expansion includes new mechanics, new tiles, new cards as well as replacement cards and tiles. You can read the [rules](https://www.dropbox.com/s/3akc8e6lt3vqrdf/TM%20-%20Ares%20Expansion%20v1-0.pdf?dl=0), watch a [tutorial video](https://www.youtube.com/watch?v=o-QapI2YtX0) or discuss it on [boardgamegeek](https://boardgamegeek.com/thread/2218211/tm-ares-fan-expansion-more-interaction-map-mars).
+Ares is a fan-made expansion to Terraforming Mars that refocuses the game on the map of Mars, promoting player interaction on the board. The expansion includes new mechanics, new tiles, new cards as well as replacement cards and tiles.
 
 # Ares Rules
 
