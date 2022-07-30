@@ -22,7 +22,7 @@ culture. Focusing on some extra projects on Mars connected with information and 
 <li> New resource type (data)
 </td>
 <td>
-<!-- img src="https://user-images.githubusercontent.com/413481/115101814-1f1c2580-9f15-11eb-9b22-e111acb87168.png" width="225" height="300" -->
+<img src="https://user-images.githubusercontent.com/413481/181871102-092ba636-be79-405b-a533-f672618c077c.png" width="225" height="300">
 </td>
 </tr>
 </table>
