@@ -6,7 +6,10 @@
 
 ## Rules
 
-## What’s New
+The expansion focuses on the theme of expansion of humanity in the solar system. Building new societies and
+culture. Focusing on some extra projects on Mars connected with information and culture.
+
+### What’s New
 <table>
 <tr><td valign="top">
 <ul>
@@ -23,11 +26,6 @@
 </td>
 </tr>
 </table>
-
-## Rules & Gameplay
-
-The expansion focuses on the theme of expansion of humanity in the solar system. Building new societies and
-culture. Focusing on some extra projects on Mars connected with information and culture.
 
 ### The Clone tag
 
@@ -81,15 +79,6 @@ Do not expect to reach the highest level each game but every maximum level is ac
 own story of the exploration and which planet progressed the furthest.
 
 ## Compatibility issues
-
-## Differences from the designer's original intent
-
-
-Pathfinders is a fan expansion that introduces
-
-* lots of new project cards, preludes, global events, and corporations.
-* two new tags (Mars, and a very special tag called a _Clone tag_)
-* the Planetary Track.
 
 This expansion, more than most, has its variants out on the web, and [this is the implementation we use](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0). It contains the rulebook and a list of all the cards.
 
