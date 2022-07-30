@@ -7,9 +7,9 @@
 * **[[Game Options]]**
 
 **Fan Expansions**
-* **[[Ares]]** **[[Ares Rules]]**
-* **[[The Moon]]** **[[The Moon Rules]]**
-* **[[Pathfinders]]** **[[Pathfinders Rules]]**
+* **[[Ares]]**, **[[Ares Rules]]**
+* **[[The Moon]]**, **[[The Moon Rules]]**
+* **[[Pathfinders]]**, **[[Pathfinders Rules]]**
 * **[[Alternative Venus Board]]**
 * **[[Escape Velocity]]**
 
