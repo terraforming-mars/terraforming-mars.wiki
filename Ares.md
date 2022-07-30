@@ -6,7 +6,7 @@
 
 Ares is a fan-made expansion to Terraforming Mars that refocuses the game on the map of Mars, promoting player interaction on the board. The expansion includes new mechanics, new tiles, new cards as well as replacement cards and tiles.
 
-# Ares Rules
+# Rules
 
 ## What's New
 * 23 cards 11 of which replace base game cards
