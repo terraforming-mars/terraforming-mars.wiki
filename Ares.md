@@ -9,11 +9,20 @@ Ares is a fan-made expansion to Terraforming Mars that refocuses the game on the
 # Rules
 
 ## What's New
-* 23 cards 11 of which replace base game cards
-* New special tiles to replace the base game special tiles
-* Ocean upgrade tiles
-* Hazard tiles
-* A new milestone and a new award
+<table>
+<tr><td valign="top">
+<ul>
+<li> 23 cards 11 of which replace base game cards
+<li> New special tiles to replace the base game special tiles
+<li> Ocean upgrade tiles
+<li> Hazard tiles
+<li> A new milestone and a new award
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/413481/181871793-9ad8174f-25fb-42ed-814a-87f7a192a44c.png" width="225" height="300">
+</td>
+</tr>
+</table>
 
 ## Adjacency Bonus
 
