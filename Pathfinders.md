@@ -42,7 +42,7 @@ new type for the rest of the game, and any effect for playing a card of that tag
 Pathfinders also introduces a new resource: Data! Data represents information that may be of value in
 the development of the solar system. Data is collected on cards and work in the same way as microbes and animals.
 
-(Data is also on available The Moon expansion.)
+(Data is also used in [The Moon](https://github.com/terraforming-mars/terraforming-mars/wiki/The-Moon) expansion.)
 
 ### The Planetary Influence Tracks
 
