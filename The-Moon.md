@@ -1,6 +1,6 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym), Art by [David J](https://boardgamegeek.com/user/dd333)
 
-Status: Released | [Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules) | [BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) 
+[Rules](https://github.com/bafolts/terraforming-mars/wiki/The-Moon-Rules) | [BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) 
 
 ## Rules
 <table>
