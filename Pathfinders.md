@@ -120,4 +120,4 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 ### Preludes
 * ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  Consolidation: Once Merger is complete, this is a quick follow. Of course, it means that a player could have three corporations, wow.
 
-* ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
+* ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party.
