@@ -1,3 +1,7 @@
+## 2022-08-03
+* [Pathfiders] Add Prelude The New Space Race. Note this special rule: If both this and By-Election are in the deck, one will be randomly removed from the game.
+* Other minor fixes
+
 ## 2022-07-30
 * [Promo] Added Merger Prelude
 * New feature: Corporations draft
