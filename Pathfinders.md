@@ -84,11 +84,13 @@ This expansion, more than most, has its variants out on the web, and [this is th
 
 The expansion has components that touch on Colonies, Turmoil, Venus, and also The Moon. The Moon track comes from [David J.](https://boardgamegeek.com/thread/2492137/article/35678290#35678290) (see the Solar Board without the Mercurial Market.)
 
-### Rule Clarifications
+### Rule Adjustments
 
 Many rules in the game are not clear, and so we had to make some decisions, such as:
 
 * VP rewards on the planetary track are gained at the time the track position is reached, and not re-evaluated at game end.
+
+*  If The New Space Race is in the same deck as By-Election (Promo), one will be randomly removed from the game. This is because they both change the Ruling Party for the first generation.
 
 ## Unimplemented features / cards
 
@@ -119,5 +121,3 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 
 ### Preludes
 * ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  Consolidation: Once Merger is complete, this is a quick follow. Of course, it means that a player could have three corporations, wow.
-
-* ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  The New Space Race: **In review**
