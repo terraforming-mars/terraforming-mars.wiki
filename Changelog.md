@@ -4,6 +4,7 @@
 * [UI] Drag and drop now behaves more like you would expect; insert instead of swap.
 * [Turmoil] Fix logging in Aquifer Released By Public Council (thanks @norm!)
 * Minor: improved hover descriptions on tiles, UI feature for developer-only stuff.
+
 ## 2022-08-03
 * [Pathfiders] Add Prelude The New Space Race. Note this special rule: If both this and By-Election are in the deck, one will be randomly removed from the game.
 * Other minor fixes
