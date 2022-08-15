@@ -1,3 +1,8 @@
+## 2022-08-15
+* [PF] Ringcom gets its initial titanium bonus when it is played
+* [PF] Fix severe Aurorai bug making it essentially limitless.
+* Minor bug report dialog box fixes.
+
 ## 2022-08-06
 * [Venus] Fixed regression in paying for Stratospheric Birds
 * [Promo] Fixed regression in adding cards to Self-Replicating Robots
