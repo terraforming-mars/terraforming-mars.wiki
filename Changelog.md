@@ -2,6 +2,8 @@
 * [PF] Ringcom gets its initial titanium bonus when it is played
 * [PF] Fix severe Aurorai bug making it essentially limitless.
 * Minor bug report dialog box fixes.
+* Animal resource icons now showing on Amazonis Planitia.
+* Fixed regression where player markers were absent from end-game screen.
 
 ## 2022-08-06
 * [Venus] Fixed regression in paying for Stratospheric Birds
