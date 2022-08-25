@@ -1,3 +1,10 @@
+## 2022-08-25
+* Translation fix thanks to @gilesl. :pray::tada: 
+* [Colonies] Minority Refuge regression thanks to @puuj. :pray::tada:
+* [PF, Moon] Shield icon showing resource protection now shows production protection, and Bonatincal Experiences' half-protection.
+* It used to be possible to underpay for standard projects. Not any more!
+* [PF] Make Odyssey compatible with Project Inspection
+
 ## 2022-08-15
 * [PF] Ringcom gets its initial titanium bonus when it is played
 * [PF] Fix severe Aurorai bug making it essentially limitless.
