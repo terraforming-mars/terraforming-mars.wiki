@@ -1,3 +1,7 @@
+## 2022-08-26
+* Initial card selection now gives a warning indicating what's left to complete your selection.
+* If "Experimental UI" is enabled, initial card selection will let you choose more cards than required while you whittle down your choices.
+
 ## 2022-08-25
 * Translation fix thanks to @gilesl. :pray::tada: 
 * [Colonies] Minority Refuge regression thanks to @puuj. :pray::tada:
