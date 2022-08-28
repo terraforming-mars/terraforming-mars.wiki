@@ -20,7 +20,6 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   "name":"Run Server",
   "type":"node",
   "request":"launch",
-  "protocol":"inspector",
   "cwd":"${workspaceRoot}",
   "runtimeExecutable":"${workspaceRoot}/node_modules/.bin/ts-node-dev",
   "args":[
@@ -34,7 +33,7 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   "name": "Run Single Unit Test",
   "program": "${workspaceFolder}/node_modules/ts-mocha/bin/ts-mocha",
   "request": "launch",
-  "type": "pwa-node",
+  "type": "node",
   "args": [
     "${file}",
     "-r",
