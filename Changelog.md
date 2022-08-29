@@ -1,3 +1,8 @@
+## 2022-08-28
+* Fixed regression regarding some corporation cards' starting production.
+* Don't include both versions of Valuable Gases when using Pathfinders.
+* Make card display order consistent (e.g. between selecting an action card, and selecting a card to receive a resource.)
+
 ## 2022-08-26
 * Initial card selection now gives a warning indicating what's left to complete your selection.
 * If "Experimental UI" is enabled, initial card selection will let you choose more cards than required while you whittle down your choices.
