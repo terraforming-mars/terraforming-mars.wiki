@@ -1,3 +1,8 @@
+## 2022-08-29
+* [Colonies] Colony names are now clickable in the Log Panel, and show the colony.
+* [Colonies] Aridor is easier to select as a starting corporation because the app shows which colony tiles are selectable.
+* [Amazonis P.] Error was caused when placing on the space with the Animal bonus.
+
 ## 2022-08-28
 * Fixed regression regarding some corporation cards' starting production.
 * Don't include both versions of Valuable Gases when using Pathfinders.
