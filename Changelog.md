@@ -1,3 +1,11 @@
+## 2022-08-31
+* SQLite reliability improvements with help from @zespri! :pray::tada:
+* [Moon] Make Tempest Consultancy compatible with Vote of No Confidence.
+* [Promo] Fix issues with second corp played via Merger.
+* [Promo] CEO's Favorite Project may not be used on cards hosted by Self-Replicating Robots.
+* Download the game log after it is finished.
+* When placing tiles, provide a link to jump to the map.
+
 ## 2022-08-29
 * [Colonies] Colony names are now clickable in the Log Panel, and show the colony.
 * [Colonies] Aridor is easier to select as a starting corporation because the app shows which colony tiles are selectable.
