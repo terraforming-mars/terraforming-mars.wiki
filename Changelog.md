@@ -1,3 +1,8 @@
+## 2022-09-02
+* [PF] Minor logging changes
+* [Promo] Improved compatibility between Merger and both Polyphemos and Terralabs.
+* [Fan maps] added pins on the remaining fan maps, minor visual cues, added links from Create Game page to map images.
+
 ## 2022-08-31
 * SQLite reliability improvements with help from @zespri! :pray::tada:
 * [Moon] Make Tempest Consultancy compatible with Vote of No Confidence.
