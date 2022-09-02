@@ -5,6 +5,7 @@
 * **[[Changelog]]**
 * **[[Variants]]**
 * **[[Game Options]]**
+* **[[Maps]]**
 
 **Fan Expansions**
 * **[[Ares]]**
