@@ -12,8 +12,8 @@
 ## Arabia Terra
 ![arabia-terra](https://user-images.githubusercontent.com/413481/178087320-664245cb-c136-40b7-a608-056745558767.png)
 
-## Amazonis Plaitia
-![amazonis-planitia](https://user-images.githubusercontent.com/413481/178087319-523f283f-1940-482b-ba95-e94fa241ed1b.png)
+## Amazonis Planatia
+![amazonis-planatia](https://user-images.githubusercontent.com/413481/178087319-523f283f-1940-482b-ba95-e94fa241ed1b.png)
 
 ## Terra Cimmeria
 ![terra-cimmeria](https://user-images.githubusercontent.com/413481/178087323-3e7ec280-f64c-4eab-a098-c25b50b0f6e0.png)
