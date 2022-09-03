@@ -1,3 +1,7 @@
+## 2022-09-03
+* Minor viz and logging behavior changes.
+* [Promo] Restore CEO's Favorite Project behavior -- it MAY be used on cards hosted by Self-Replicating Robots.
+
 ## 2022-09-02
 * [PF] Minor logging changes
 * [Promo] Improved compatibility between Merger and both Polyphemos and Terralabs.
