@@ -1,3 +1,6 @@
+## 2022-09-04
+* [Promo] Add new prelude Corporate Archives
+
 ## 2022-09-03
 * Minor viz and logging behavior changes.
 * [Promo] Restore CEO's Favorite Project behavior -- it MAY be used on cards hosted by Self-Replicating Robots.
