@@ -1,3 +1,7 @@
+## 2022-09-05
+* Make Luna First :new_moon: compatible with Merger :exp_promo:
+* Add a card selection filter for Preludes :exp_prelude:
+
 ## 2022-09-04
 * [Promo] Add new prelude Corporate Archives
 
