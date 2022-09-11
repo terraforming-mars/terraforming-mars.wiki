@@ -1,3 +1,10 @@
+## 2022-09-11
+* [Merger] Make Helion compatible with Stormcraft Incorporated.
+* [Solo] Do not place final greeneries if solo conditions are not met.
+* [i18n] Fix i18n spacing, thanks to @yavus 🙏 🎉 
+* [i18n] French translation update, thanks to @nicobubulle 🙏 🎉
+* [Moon] Remove unintentional production bonus in Copernicus Tower.
+
 ## 2022-09-05
 * Make Luna First :new_moon: compatible with Merger :exp_promo:
 * Add a card selection filter for Preludes :exp_prelude:
