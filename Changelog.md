@@ -1,3 +1,8 @@
+## 2022-09-15
+* [Merger] When selecting a corporation card, if you cannot afford it, Merger will still include it in the list, unselectable.
+* Fix regression accidentally double-rewarding for Energy Market.
+* Updated fan text cards to match standard wording or to clarify intent.
+
 ## 2022-09-11
 * [Merger] Make Helion compatible with Stormcraft Incorporated.
 * [Solo] Do not place final greeneries if solo conditions are not met.
