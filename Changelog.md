@@ -1,4 +1,8 @@
 ## 2022-09-15
+* Fix regression with Local Heat Trapping that was removing (gasp) twice the heat.
+* Hi-Tech Lab will now automatically select one card if player spends 1 energy, thanks to @pauliimmonen 🙏 🎉 
+
+## 2022-09-15
 * [Merger] When selecting a corporation card, if you cannot afford it, Merger will still include it in the list, unselectable.
 * Fix regression accidentally double-rewarding for Energy Market.
 * Updated fan text cards to match standard wording or to clarify intent.
