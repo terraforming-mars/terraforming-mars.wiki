@@ -1,3 +1,9 @@
+## 2022-09-19
+* Fixed Corporation and Prelude card draw, fixing several bug reports for New Partner and Merger.
+* Minor visual card changes and text changes for fan cards
+* Visual enhancements for some global events.
+* [Ares] Don't let hazard tiles reserved via Land Claim, etc, count as "special tiles" or "brown tiles" for rewards. 
+
 ## 2022-09-15
 * Fix regression with Local Heat Trapping that was removing (gasp) twice the heat.
 * Hi-Tech Lab will now automatically select one card if player spends 1 energy, thanks to @pauliimmonen 🙏 🎉 
