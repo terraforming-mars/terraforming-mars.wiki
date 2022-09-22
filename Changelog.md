@@ -1,3 +1,6 @@
+## 2022-09-21
+* Fix regression when adding resources to cards with specific tags.
+
 ## 2022-09-19
 * Fixed Corporation and Prelude card draw, fixing several bug reports for New Partner and Merger.
 * Minor visual card changes and text changes for fan cards
