@@ -1,4 +1,6 @@
-# FAQ
+# FAQ specifically for this app.
+
+A richer unofficial FAQ can be found [here](https://github.com/kberg/terraforming-mars-faq/wiki)
 
 ## Solo
 
