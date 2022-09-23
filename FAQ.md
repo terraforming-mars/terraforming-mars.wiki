@@ -11,3 +11,5 @@ And so, the app behaves like so:
 1. If haven't completed your solo objectives by the final generation, you do not get to place greeneries. It serves no point.
 2. If you have completed your solo objectives by the final generation, you may place additional greeneries, which will increase your winning score.
 2a. When playing the TR63 variant, final greenery placement does not raise the oxygen.
+
+See #2055 for some discussion on the topic.
