@@ -1,3 +1,8 @@
+## 2022-09-22
+* [Preludes] Fixes choosing custom Prelude set via JSON import.
+* [PF] Make Odyssey compatible with Conscription, Indentured Servants, etc.
+* Fix game-play ordering between Sponsored Academies and Mars U
+
 ## 2022-09-21
 * Fix regression when adding resources to cards with specific tags.
 
