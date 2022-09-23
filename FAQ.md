@@ -2,7 +2,7 @@
 
 ## Solo
 
-### [Why can't I place greeneries after my last generation?](#solo-greeneries)
+### Why can't I place greeneries after my last generation?
 
 In solo mode, victory is decided immediately at the end of the last generation. So for instance, if you are playing the standard solo game, you will **only** win if you have maximized all three global parameters **before** placing final greeneries. In fact, placing final greeneries in solo mode **does not raise the oxygen**. And so, you cannot use final greenery placement to turn a loss into a win.
 
