@@ -1,3 +1,9 @@
+## 2022-09-23
+* [i18n] (experimental UI only) Language selection is now shown on the sidebar.
+* [Moon] Make Earth Embassy compatible with Martian Zoo.
+* [i18n] translation work thanks to @nicobubulle. 🙏 🎉 
+* [Merger] Make Viron's ability apply to any second corporation.
+
 ## 2022-09-22
 * [Preludes] Fixes choosing custom Prelude set via JSON import.
 * [PF] Make Odyssey compatible with Conscription, Indentured Servants, etc.
