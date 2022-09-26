@@ -1,3 +1,10 @@
+## 2022-09-25
+* [Moon] Rename colonies on The Moon to habitat
+* [i18n] *MORE* translation work thanks to @nicobubulle. 🙏 🎉 
+* Fix tag-counting regression that add resources to itself (e.g. Saturn Systems.)
+* [Moon] Tempest Consultancy action should only be available when player has available delegates.
+* Misc logging fixes, infrastructure.
+
 ## 2022-09-23
 * [i18n] (experimental UI only) Language selection is now shown on the sidebar.
 * [Moon] Make Earth Embassy compatible with Martian Zoo.
