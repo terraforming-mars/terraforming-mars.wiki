@@ -1,5 +1,5 @@
 ## 2022-09-29
-* [General] a lot of card text, removing unnecessary capitalization.
+* [General] a lot of card text, removing unnecessary capitalization. (e.g.; Plants -> plants)
 * [Community] Add corps Junk Ventures and United Nations Mission One, written by @memories90 🙏 🎉
 * Card UI has full card search
 * Card UI is i18n-aware now, will sort and filter on translated card text.
