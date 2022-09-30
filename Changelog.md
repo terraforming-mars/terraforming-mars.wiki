@@ -1,3 +1,10 @@
+## 2022-09-29
+* [General] a lot of card text, removing unnecessary capitalization.
+* [Community] Add corps Junk Ventures and United Nations Mission One, written by @memories90 🙏 🎉
+* Card UI has full card search
+* Card UI is i18n-aware now, will sort and filter on translated card text.
+* Fix regression with Robotic Workforce and cards that decrease any player's production.
+
 ## 2022-09-25
 * [Moon] Rename colonies on The Moon to habitat
 * [i18n] *MORE* translation work thanks to @nicobubulle. 🙏 🎉 
