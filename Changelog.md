@@ -1,3 +1,7 @@
+## 2022-10-01
+* [Moon] Added Moon corp Luna Trade Federation
+* Lots of text and card name clarifications / unnecessary capitalizations.
+
 ## 2022-09-29
 * [General] a lot of card text, removing unnecessary capitalization. (e.g.; Plants -> plants)
 * [Community] Add corps Junk Ventures and United Nations Mission One, written by @memories90 🙏 🎉
