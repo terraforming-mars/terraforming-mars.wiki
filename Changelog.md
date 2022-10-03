@@ -1,3 +1,7 @@
+## 2022-10-02
+* Fix regression with Luxury Foods, double-counting greeneries.
+* Fix regression with card drawing showing drawn cards in some circumstances.
+
 ## 2022-10-01
 * [Moon] Added Moon corp Luna Trade Federation
 * Lots of text and card name clarifications / unnecessary capitalizations.
