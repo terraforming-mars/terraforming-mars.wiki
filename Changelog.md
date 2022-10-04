@@ -1,3 +1,7 @@
+## 2022-10-03
+* Improved translation thanks to @nicobubulle 🙏 🎉
+* Fix Viron regression that created a stack overflow.
+
 ## 2022-10-02
 * Fix regression with Luxury Foods, double-counting greeneries.
 * Fix regression with card drawing showing drawn cards in some circumstances.
