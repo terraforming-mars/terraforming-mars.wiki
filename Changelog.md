@@ -1,3 +1,9 @@
+## 2022-10-14
+* Improved German translation thanks to @borbarad 🙏 🎉
+* Lots of text and card name clarifications / unnecessary capitalizations.
+* Minor logging improvements
+* [Community] Adjust behavior and visualziation of the Venus colony.
+
 ## 2022-10-03
 * Improved translation thanks to @nicobubulle 🙏 🎉
 * Fix Viron regression that created a stack overflow.
