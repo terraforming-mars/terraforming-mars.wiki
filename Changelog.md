@@ -1,5 +1,6 @@
 ## 2022-10-15
 * [PF] Introducing Iapetus II colony (grants data resources)
+* More German translation thanks to @borbarad 🙏 🎉
 
 ## 2022-10-14
 * Improved German translation thanks to @borbarad 🙏 🎉
