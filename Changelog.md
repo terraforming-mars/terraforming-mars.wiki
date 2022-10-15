@@ -1,3 +1,6 @@
+## 2022-10-15
+* [PF] Introducing Iapetus II colony (grants data resources)
+
 ## 2022-10-14
 * Improved German translation thanks to @borbarad 🙏 🎉
 * Lots of text and card name clarifications / unnecessary capitalizations.
