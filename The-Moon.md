@@ -9,7 +9,7 @@
 <li> ~90 new project cards
 <li> 9 new corporation cards
 <li> 5 new preludes
-<li> 3 types of moon-exclusive tiles (colony, mines, roads)
+<li> 3 types of moon-exclusive tiles (habitat, mines, roads)
 <li> Moon mini board
 <li> New tags (moon, data)
 <li> 3 new terraforming tracks
@@ -23,12 +23,12 @@
 </table>
 
 The Moon expansion introduces three different tracks which symbolize the colonization and
-establishment of the Moon colony. These tracks are associated with three different tiles,
+establishment of the Moon habitat. These tracks are associated with three different tiles,
 which you can place on the moon just like the tiles used for the base game.
 
 ![image](https://user-images.githubusercontent.com/413481/115101990-563f0680-9f16-11eb-96f6-d43649b4d723.png)
 
-In this game, colonies and the colony rate are 🔵 blue, mines and the mining rate are 🟤 brown, and roads and the logistics rate are ⚪ grey .
+In this game, habitats and the habitat rate are 🔵 blue, mines and the mining rate are 🟤 brown, and roads and the logistics rate are ⚪ grey .
 
 ## Term: alloy
 
@@ -49,8 +49,8 @@ This is in addition to any alloy spent when those project cards have building or
 a building tag and a steel payment requirement, or a space tag and a titanium payment requirement.)
 
 ## Track advancement
-The three tracks (Colonization Rate, Mining Rate, Logistics Rate) represent progress in
-developing a resource pipeline on The Moon. Placing a colony tile, mine tile or road tile
+The three tracks (Habitat Rate, Mining Rate, Logistics Rate) represent progress in
+developing a resource pipeline on The Moon. Placing a habitat tile, mine tile or road tile
 increase the corresponding track one step. Any time you increase one of these three rates
 you will gain one TR.
 
@@ -62,33 +62,33 @@ impacted by cards like Inventrix.
 
 ### World Government Terraforming
 If you are playing with World Government Terraforming, you will be given options to place mines,
-colonies and roads. These will raise their associated tracks but like any solar phase benefits, are
+habitats and roads. These will raise their associated tracks but like any solar phase benefits, are
 lost to the player directing the World Government.
 
 ## Tiles
 
-<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/minetile.png" width="100" />
-<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/colonytile.png" width="100" />
-<img src="https://github.com/bafolts/terraforming-mars/blob/main/assets/moon/roadtile.png" width="100" />
+<img src="https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/moon/minetile.png" width="100" />
+<img src="https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/moon/colonytile.png" width="100" />
+<img src="https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/moon/roadtile.png" width="100" />
 
-Mines, colonies and roads are placed either by playing project cards, or through the three new standard projects.
+Mines, habitats and roads are placed either by playing project cards, or through the three new standard projects.
 
-Every mine, colony and road has an owner (exception: World Government Terraforming) and so when you place one of these tiles, your player marker goes on top.
+Every mine, habitat and road has an owner (exception: World Government Terraforming) and so when you place one of these tiles, your player marker goes on top.
 
 ### Theme
 
 **Mines**: One of the major reasons to establish The Moon is to exploit its raw resources.
 
-**Colonies:** The colonies are the population centers where the moon colonists live.
+**Habitats:** The habitats are the population centers where the moon colonists live.
 
-**Roads**: As Moon colonization progresses, there will be a need for larger and safer pathways between colonies, mines and other facilities. Huge rovers, land haulers and other small vehicles traverse these pathways and create a land logistics system.
+**Roads**: As Moon colonization progresses, there will be a need for larger and safer pathways between habitats, mines and other facilities. Huge rovers, land haulers and other small vehicles traverse these pathways and create a land logistics system.
 **Other tiles**: Like the base game, this expansion has special tiles for the lunar surface, too.
 
 ### Placement
 
 **Mines**: Brown shaded areas of the map are reserved for mines. Some mine spaces are reserved for special cards, and will be indicated on the map.
 
-**Colonies:** Colonies can be placed anywhere on the Moon's surface.
+**Habitats:** Habitats can be placed anywhere on the Moon's surface.
 
 **Roads**: Roads can be placed on anywhere on the Moon's surface.
 
@@ -105,14 +105,14 @@ The three new Standard Projects are:
 <td><b>Lunar Mine</b>: Spend 20 M€ and 1 titanium to place a mine on the moon, raise the Mining Rate 1 step, and raise steel production 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796938-8c4fbf00-aaae-11eb-8b86-02506ba9cdec.png" width="60%"></td>
 </tr>
 <tr>
-<td><b>Lunar Habitat</b>: Spend 22 M€ and 1 titanium to place a colony on the moon and raise your M€ production 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796946-9671bd80-aaae-11eb-9302-e8c49ecffd40.png" width="60%"></td>
+<td><b>Lunar Habitat</b>: Spend 22 M€ and 1 titanium to place a habitat on the moon and raise your M€ production 1 step.</td><td><img src="https://user-images.githubusercontent.com/413481/116796946-9671bd80-aaae-11eb-9302-e8c49ecffd40.png" width="60%"></td>
 </tr>
 </table>
 
 ### End-game Scoring
 
 * **Mines**: score 1VP for each road touching them.
-* **Colonies**: score 1VP for each road touching them.
+* **Habitats**: score 1VP for each road touching them.
 * **Roads**: score 1VP.
 
 ## Milestones and awards
@@ -183,6 +183,6 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **54: Road Piracy**: _Steal up to 6 steel or 4 titanium from other players (resources can be stolen from more than 1 opponent.)_: Extra work to implement.
-* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **61: LunarIndependenceWar**: _Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to colony tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the colony tiles adjacent to those tiles._: Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **63: HostileTakeover**: _Add your player marker to a colony tile and mining tile owned by an opponent. These count as your tiles as well._ This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **61: LunarIndependenceWar**: _Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to habitat tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the habitat tiles adjacent to those tiles._: Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **63: HostileTakeover**: _Add your player marker to a habitat tile and mining tile owned by an opponent. These count as your tiles as well._ This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **67: HE3Propulsion**:  _You can trade for free once per 3 mining rate each generation_ This is doable, though the visualization of how many free trades you have could be funny.
