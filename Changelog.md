@@ -1,3 +1,11 @@
+## 2022-10-21
+* Update viz for checkbox on card thanks to @pauliimmonen 🙏 🎉
+* More German translation thanks to @borbarad 🙏 🎉
+* [PF, Moon] Make Lunar Mine Urbanization compatible with Odyssey
+* [Prelude, Moon] Make Point Luna compatible with Earth Embassy 
+* [PF] Make Chimera compatible with the Terran milestone.
+
+
 ## 2022-10-15
 * [PF] Introducing Iapetus II colony (grants data resources)
 * More German translation thanks to @borbarad 🙏 🎉
