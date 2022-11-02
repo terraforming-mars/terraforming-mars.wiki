@@ -1,3 +1,8 @@
+## 2022-11-02
+* [PF] Include Iapetus II colony when selecting custom colonies
+* More German translation thanks to @borbarad 🙏 🎉
+* [Fan] Milestone award randomizers include fan map Milestones and Awards upon request.
+
 ## 2022-10-21
 * Update viz for checkbox on card thanks to @pauliimmonen 🙏 🎉
 * More German translation thanks to @borbarad 🙏 🎉
