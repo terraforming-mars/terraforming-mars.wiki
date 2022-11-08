@@ -1,3 +1,9 @@
+## 2022-11-07
+* [PF] When Turmoil is not in play, Pathfinders track rewards 3MC for the Place a Delegate reward.
+* Remove superfluous logging with Point Luna
+* More German translation thanks to @borbarad 🙏 🎉
+* [Community] Fix obscure payment bug in Leavitt Station colony tile
+
 ## 2022-11-02
 * [PF] Include Iapetus II colony when selecting custom colonies
 * More German translation thanks to @borbarad 🙏 🎉
