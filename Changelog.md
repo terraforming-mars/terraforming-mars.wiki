@@ -1,3 +1,12 @@
+## 2022-11-15
+* Improved Polish translations, thanks to 
+* More German, translation thanks to @borbarad 🙏 🎉
+* More Polish, translation thanks to @pyzdra, @rafalszampera 🙏 🎉
+* More French, translation thanks to @nicobubulle 🙏 🎉
+* Add source code link to start screen
+* [MA] Remove Pioneer milestone from random selection when it is invalid.
+
+
 ## 2022-11-07
 * [PF] When Turmoil is not in play, Pathfinders track rewards 3MC for the Place a Delegate reward.
 * Remove superfluous logging with Point Luna
