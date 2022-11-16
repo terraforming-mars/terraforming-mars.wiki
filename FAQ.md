@@ -3,6 +3,14 @@
 ## You probably want this other FAQ
 A richer unofficial FAQ can be found [here](https://github.com/kberg/terraforming-mars-faq/wiki)
 
+## Why can't I play this card?
+
+Typically you can't play a card because:
+
+1. You aren't meeting the card's requirements.
+2. The card requires placing a tile in a way that you may not achieve.
+3. You're playing with Turmoil, and the card grants you a TR bonus, but you don't have the money for it.
+
 ## Solo
 
 ### Why can't I place greeneries after my last generation?
