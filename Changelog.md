@@ -1,5 +1,8 @@
+## 2022-11-19
+* [PF, Promo, Ares] Make Outdoor Sports compatible with upgraded oceans from Ares and Pathfinders
+* More German, translation thanks to @borbarad 🙏 🎉
+
 ## 2022-11-15
-* Improved Polish translations, thanks to 
 * More German, translation thanks to @borbarad 🙏 🎉
 * More Polish, translation thanks to @pyzdra, @rafalszampera 🙏 🎉
 * More French, translation thanks to @nicobubulle 🙏 🎉
