@@ -75,6 +75,8 @@ Cannot end turn after one action (either play 2 actions or pass for the current 
 Exclude all global events that decrease player resources, production or global parameters.
 ### Set Predefined Game
 Replay a previous game by selecting the game seed.
+### Merger
+In this variant, everybody gets a Merge prelude, which gives everybody two corporations.
 
 ### Venus Terraforming
 Require Venus track to be completed to trigger game end.
