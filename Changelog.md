@@ -1,3 +1,6 @@
+## 2022-11-21
+* Everybody gets a Merger variant thanks to @crime / @d-little
+
 ## 2022-11-19
 * [PF, Promo, Ares] Make Outdoor Sports compatible with upgraded oceans from Ares and Pathfinders
 * More German, translation thanks to @borbarad 🙏 🎉
