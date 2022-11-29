@@ -18,10 +18,10 @@ On Linux:
 ```bash
 docker build . -t terraforming-mars
 docker run -d \
---name terraforming-mars \
--p 8080:8080 \
--v tm-db:/usr/src/app/db \
-terraforming-mars
+  --name terraforming-mars \
+  -p 8080:8080 \
+  -v tm-db:/usr/src/app/db \
+  terraforming-mars
 ```
 
 On Windows:
@@ -29,13 +29,13 @@ On Windows:
 ```pwsh
 docker build . -t terraforming-mars
 docker run -d `
---name terraforming-mars `
--p 8080:8080 `
--v tm-db:/usr/src/app/db `
-terraforming-mars
+  --name terraforming-mars `
+  -p 8080:8080 `
+  -v tm-db:/usr/src/app/db `
+  terraforming-mars
 ```
 
-This will start the game server listening on the default port of `8080`. If you then point a web browser to <http://localhost:8080> you will be on the game homepage.
+This will start the game server listening on port `8080`. If you then point a web browser to <http://localhost:8080> you will be on the game homepage.
 
 ## Simple docker-compose service
 
