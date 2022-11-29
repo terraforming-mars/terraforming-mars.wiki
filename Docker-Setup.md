@@ -9,6 +9,20 @@ _Please note, that like the project itself the images are maintained by voluntee
 
 When you run the image with `docker run -p 8080:8080 -d <image-name>`. It will start the game server listening on the Host port of `8080`. 
 
+## Local set-up
+
+On Ubuntu:
+
+```
+sudo snap install docker
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+
+You might need to log out of your account, believe it or not, and then log back in.
+
+(source: https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket)
+
 ## Build a docker image from source and run it
 
 Be sure to navigate to the directory you cloned terraforming-mars to from GitHub.
