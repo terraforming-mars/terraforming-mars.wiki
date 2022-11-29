@@ -3,7 +3,7 @@
 ## Pre-built images
 
 - [ltdstudio/terraforming-mars](https://hub.docker.com/r/ltdstudio/terraforming-mars) - as of the time of writing (Jan 2022) an older more stable release, but does not have the latest features and fixes
-- [andrewsav/terraforming-mars](https://hub.docker.com/r/andrewsav/terraforming-mars) - bleeding edge image, that is, as of the time of writing is re-built from master several times a day. All new bugs included.
+- [andrewsav/terraforming-mars](https://hub.docker.com/r/andrewsav/terraforming-mars) - bleeding edge image, that is, as of the time of writing is re-built from the `main` branch several times a day. All new bugs included.
 
 _Please note, that like the project itself the images are maintained by volunteers, which keeps happening while they remain interested. Because of this, the images can disappear or stop being updated without warning._
 
