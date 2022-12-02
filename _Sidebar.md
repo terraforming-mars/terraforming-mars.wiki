@@ -6,6 +6,7 @@
 * **[[Variants]]**
 * **[[Game Options]]**
 * **[[Maps]]**
+* **[[FAQ]]**
 
 **Fan Expansions**
 * **[[Ares]]**
