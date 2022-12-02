@@ -1,3 +1,7 @@
+## 2022-12-02
+* [Promo, Prelude] Add new promo prelude Double Down.
+* [Fan] Random fan milestones and awards are a little less random, preventing swingy combos.
+
 ## 2022-11-21
 * Everybody gets a Merger variant thanks to @crime / @d-little
 
