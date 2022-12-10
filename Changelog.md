@@ -1,3 +1,10 @@
+## 2022-12-10
+* Fix incompatibility between Biologist and Chimera
+* [i18n] Fix translations for cards with duplicate names thanks to @emittmann 🙏 🎉
+* More German translation thanks to @borbarad 🙏 🎉
+* [prelude] Unplayable preludes are added to the log.
+* Fix regression with Bactoviral Research.
+
 ## 2022-12-02
 * [Promo, Prelude] Add new promo prelude Double Down.
 * [Fan] Random fan milestones and awards are a little less random, preventing swingy combos.
