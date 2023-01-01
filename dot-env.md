@@ -11,9 +11,9 @@ A [.env](https://www.npmjs.com/package/dotenv) file allows you to store environm
 * `ASSET_CACHE_MAX_AGE`: (default 0) How many seconds should assets (fonts, stylesheets, images) be cached by browsers
 * `SERVER_ID`: (default random) Static pass phrase to restrict access to /games-overview and /api/games endpoints
 * `LOCAL_FS_DB`: When non-empty, stores game states in JSON files. Good for local development and debugging, bad for hosting lots of games.
+* `GAME_CACHE`: Specifies how the server removes games from memory after they're completed. This is a complicated string which is described in `.env.sample`.
 
-A `.env.sample` file can be used as a template. You can rename it to `.env` and it will take effect in your environment. Note that `.env` is ignored in source control.
-
+The `.env.sample` file can be used as a template. You can rename it to `.env` and it will take effect in your environment. Note that `.env` is ignored in source control.
 
 #### HTTPS
 
