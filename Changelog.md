@@ -1,3 +1,10 @@
+## 2023-01-06
+* More German translation thanks to @borbarad 🙏 🎉
+* [PF] Fix Public Sponsored Grants
+* [Prelude] Make Merger compatible with Aridor
+* [Moon] Nerf Luna First Incorporated
+* [Moon] Nerf Luna Trade Federation
+
 ## 2022-12-10
 * Fix incompatibility between Biologist and Chimera
 * [i18n] Fix translations for cards with duplicate names thanks to @emittmann 🙏 🎉
