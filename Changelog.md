@@ -1,3 +1,10 @@
+## 2023-01-08
+* Fixed game purging regression.
+* Fixed player order regression.
+* More German translation thanks to @borbarad 🙏 🎉
+* Minor fix to Restricted Area
+* Changed text for Playwrights and Odyssey clarifying that special tiles can be played twice.
+
 ## 2023-01-06
 * More German translation thanks to @borbarad 🙏 🎉
 * [PF] Fix Public Sponsored Grants
