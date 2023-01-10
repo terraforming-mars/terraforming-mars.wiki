@@ -1,3 +1,9 @@
+## 2023-01-10
+* Documentation updates thanks to @jansepke 🙏 🎉
+* Russian translation thanks to @alrusdi 🙏 🎉
+* More German translation thanks to @borbarad 🙏 🎉
+* [Moon] Nerf Darkside of the Moon Syndicate
+
 ## 2023-01-08
 * Fixed game purging regression.
 * Fixed player order regression.
