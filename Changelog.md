@@ -1,4 +1,8 @@
 ## 2023-01-10
+* More German translation thanks to @borbarad 🙏 🎉
+* [Moon] Nerf Ancient Shipyards
+
+## 2023-01-10
 * Documentation updates thanks to @jansepke 🙏 🎉
 * Russian translation thanks to @alrusdi 🙏 🎉
 * More German translation thanks to @borbarad 🙏 🎉
