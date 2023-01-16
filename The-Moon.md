@@ -158,7 +158,7 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 
 This expansion has its variants out on the web. The designer started with a much smaller map and only 50 cards. There are some minor changes on the project cards, and some of the milestones were tweaked (because we're using a larger Moon map and more project cards.)
 
-Also, the cards `Luna First Incorporated` and `Luna Trade Federation` have been nerfed after many games showing them to be generally OP.
+The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of the Moon Syndicate` and `Ancient Shipyards` have been nerfed after many games have shown them to be generally OP and game-breaking.
 
 <section id="status">
 
