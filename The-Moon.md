@@ -168,7 +168,7 @@ The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of t
 
 *   **Standard Project Variant:** The three Moon standard projects can be gained without steel or titanium, at a slightly increased cost.
 
-*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two additional generations to complete the game.
+*   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two additional generations to complete the game. This does not apply when using the TR63 variant.
 
 </section>
 
