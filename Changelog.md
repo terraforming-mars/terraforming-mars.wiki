@@ -1,3 +1,9 @@
+## 2023-01-21
+* [Moon] Cards placing moon tiles are no longer playable if no spaces are on The Moon.
+* Make SpecializedSettlement compatible with Terra Cimmeria
+* Don't count colony tiles for Terra Pioneer.
+* Make Electrician compatible with Chimera
+
 ## 2023-01-10
 * More German translation thanks to @borbarad 🙏 🎉
 * [Moon] Nerf Ancient Shipyards
