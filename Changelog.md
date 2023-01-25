@@ -1,5 +1,6 @@
 ## 2023-01-25
 * Fixed draft order regression.
+* Pay Merger cost _after_ new corporation is played. Fixes bug where Merger costs are paid too soon.
 
 ## 2023-01-21
 * [Moon] Cards placing moon tiles are no longer playable if no spaces are on The Moon.
