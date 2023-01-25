@@ -1,3 +1,6 @@
+## 2023-01-25
+* Fixed draft order regression.
+
 ## 2023-01-21
 * [Moon] Cards placing moon tiles are no longer playable if no spaces are on The Moon.
 * Make SpecializedSettlement compatible with Terra Cimmeria
