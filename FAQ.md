@@ -24,4 +24,6 @@ And so, the app behaves like so:
 
    a. When playing the TR63 variant, final greenery placement does not raise the oxygen.
 
-See https://github.com/terraforming-mars/terraforming-mars/issues/2055 for some discussion on the topic.
+Other references:
+https://github.com/terraforming-mars/terraforming-mars/issues/2055
+https://boardgamegeek.com/thread/1705209/official-faq-rules-clarifications (see 'Solo endgame')
