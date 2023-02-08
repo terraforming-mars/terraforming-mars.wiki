@@ -1,3 +1,8 @@
+## 2023-02-01
+* Give better warning in log about why a player does not get to place final greeneries.
+* Add warning about game lengths.
+* [PF] Update descriptions of cards with clone tags.
+* [Merger] Put discarded corporations into the corporation discard pile.
 ## 2023-01-25
 * Fixed draft order regression.
 * Pay Merger cost _after_ new corporation is played. Fixes bug where Merger costs are paid too soon.
