@@ -1,3 +1,10 @@
+## 2023-02-11
+* Fix SQLite game purges.
+* Card UI filters on colonies, milestones, and awards.
+* Thanks to @aloisdg for a code optimization! 🙏 🎉
+* Thanks to @Santtu who made it possible to host this server in a URL subpath!  🙏 🎉
+* New promo Psyche is available thanks to @d-little!  🙏 🎉
+
 ## 2023-02-01
 * Give better warning in log about why a player does not get to place final greeneries.
 * Add warning about game lengths.
