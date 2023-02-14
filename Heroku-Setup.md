@@ -1,3 +1,5 @@
+**NOTE** As of 2022-11-28, Heroku no longer has a free tier. However, it is still our recommended way to deploy, as those are our clearest instructions.
+
 # To install and run
 1. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on Terminal
 2. [Sign up](https://signup.heroku.com) for a free Heroku account
