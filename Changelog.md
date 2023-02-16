@@ -1,3 +1,7 @@
+## 2023-02-16
+* CEOs in beta thanks to @crime! 🙏 🎉
+* Language selection now an icon on the sidebar.
+
 ## 2023-02-11
 * Fix SQLite game purges.
 * Card UI filters on colonies, milestones, and awards.
