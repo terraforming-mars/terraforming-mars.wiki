@@ -2,9 +2,21 @@
 
 [Rules](url) | [TFM Community Source](https://tfm-community.herokuapp.com) 
 
+## Beta Notice
+
+This expansion is under active construction. We are testing thoroughly as we go, but it is anticipated that issues will occur; please don't enable this variant if you _need_ to finish your game!
+
+Unimplemented Features
+* CEO Starting Count
+* CEO Drafting
+* A number of CEOs are yet to be implemented
+
+Known Issues:
+* ?
+
 ## What is it?
 
-Ares is a fan-made expansion to Terraforming Mars which introduces the concept of "once per game" actions, which are often situationally strong. This fan expansion adds a number of unique CEO cards, each of which have a unique OPG action or effect.  The expansion is themed around internal politics, with various candidates jostling to become the CEO of your chosen corporation. 
+CEOs is a fan-made expansion to Terraforming Mars which introduces the concept of "once per game" actions, which are often situationally strong. This fan expansion adds a number of unique CEO cards, each of which have a unique OPG action or effect.  The expansion is themed around internal politics, with various candidates jostling to become the CEO of your chosen corporation. 
 
 # Rules
 
@@ -36,13 +48,13 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 
 ## FAQ
 
-Q: Foo?
-A: Bar. Longer form of answer Bar.
+Q: Does **Duncan **trigger **Vitor**?
+A: No. Duncan merely grants VP upon activation, the card itself does not have a VP Icon.
 
 Q: Foo2?
 A: Bar2. Longer form of answer Bar2.
 
 ## Comments on rules
 
-TBD
+### 
 
