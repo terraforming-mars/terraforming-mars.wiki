@@ -48,7 +48,7 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 
 ## FAQ
 
-Q: Does **Duncan **trigger **Vitor**?
+Q: Does **Duncan** trigger **Vitor**?
 A: No. Duncan merely grants VP upon activation, the card itself does not have a VP Icon.
 
 Q: Foo2?
