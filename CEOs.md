@@ -6,7 +6,7 @@
 
 This expansion is under active construction. We are testing thoroughly as we go, but it is anticipated that issues will occur; please don't enable this variant if you _need_ to finish your game!
 
-Unimplemented Features
+Unimplemented Features:
 * CEO Starting Count
 * CEO Drafting
 * A number of CEOs are yet to be implemented
@@ -47,12 +47,13 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 </table>
 
 ## FAQ
+**Q: Does *Duncan* trigger *Vitor*?**
 
-Q: Does **Duncan** trigger **Vitor**?
 A: No. Duncan merely grants VP upon activation, the card itself does not have a VP Icon.
 
-Q: Foo2?
-A: Bar2. Longer form of answer Bar2.
+**Q: Foo2?**
+
+A: Bar2. Longer form of answer Bar2
 
 ## Comments on rules
 
