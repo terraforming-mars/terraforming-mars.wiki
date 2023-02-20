@@ -1,3 +1,10 @@
+## 2023-02-19
+* [CEOs] Added Caesar, Jansson, Ingrid. (thanks to @crime! 🙏 🎉)
+* [CEOs] Fixed Van Allen. Fixed deserialization.
+* [CEOs] Added starting draw count for CEOs.
+* Fixed compatibility between Odyssey, Viron, and Project Inspection.
+* Link at game end takes player to "new game" form thanks to @aloisdg! 🙏 🎉
+
 ## 2023-02-16
 * CEOs in beta thanks to @crime! 🙏 🎉
 * Language selection now an icon on the sidebar.
