@@ -7,7 +7,6 @@
 This expansion is under active construction. We are testing thoroughly as we go, but it is anticipated that issues will occur; please don't enable this variant if you _need_ to finish your game!
 
 Unimplemented Features:
-* CEO Starting Count
 * CEO Drafting
 * A number of CEOs are yet to be implemented
 
