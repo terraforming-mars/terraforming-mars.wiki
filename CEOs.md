@@ -63,6 +63,9 @@ delegates the chairman, so you gain 1 TR upon activation.
 
 A: Yes, currently. This may change.
 
+**Q: If an opponent plays a milestone on their first turn, before my turn, will *Van Allen* get the bonus MC?**
+
+A: No. CEOs are put into play at the beginning of your first turn.  If you have not yet had your first turn before an opponent claims a Milestone unfortunately Van Allen is not in play and no bonus MC is awarded.
 
 ### 
 
