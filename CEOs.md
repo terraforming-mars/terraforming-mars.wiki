@@ -46,16 +46,24 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 </tr>
 </table>
 
-## FAQ
+## Rules Clarifications
 **Q: Does *Duncan* trigger *Vitor*?**
 
 A: No. Duncan merely grants VP upon activation, the card itself does not have a VP Icon.
 
-**Q: Foo2?**
+**Q: Does Oscar's OPG grant a TR?**
 
-A: Bar2. Longer form of answer Bar2
+A: No. TR for becoming Chairman is granted during the Solar phase.
 
-## Comments on rules
+**Q: Does Oscar's OPG grant TR when using Tempest Consultancy?**
+
+A: Yes, 1TR. Tempest Consultancy reads that you gain `When your delegate becomes the chairman, increase your TR 1 step.` Oscar makes one of your 
+delegates the chairman, so you gain 1 TR upon activation.
+
+**Q: Does Oscar's OPG count for the POLITICAN Award?**
+
+A: Yes, currently. This may change.
+
 
 ### 
 
