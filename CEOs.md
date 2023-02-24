@@ -28,9 +28,9 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 <tr><td valign="top">
 <ul>
 <li> Once Per Game (OPG) Actions
-<li> 35 new 'CEO' cards
+<li> 36 new 'CEO' cards
 <ul>
-<li> 18 Base
+<li> 19 Base
 <li> 3 Venus
 <li> 3 Prelude
 <li> 3 Turmoil
