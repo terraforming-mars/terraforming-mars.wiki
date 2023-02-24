@@ -57,7 +57,7 @@ A: No. TR for becoming Chairman is granted during the Solar phase.
 
 **Q: Does Oscar's OPG grant TR when using Tempest Consultancy?**
 
-A: Yes, 1TR. Tempest Consultancy reads that you gain `When your delegate becomes the chairman, increase your TR 1 step.` Oscar makes one of your 
+A: Yes, 1TR. Tempest Consultancy reads `When your delegate becomes the chairman, increase your TR 1 step.` Oscar makes one of your 
 delegates the chairman, so you gain 1 TR upon activation.
 
 **Q: Does Oscar's OPG count for the POLITICAN Award?**
