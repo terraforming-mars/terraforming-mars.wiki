@@ -1,3 +1,8 @@
+## 2023-03-03
+* Fixed regression in show/hide buttons
+* [CEO] added Gordon, Oscar, Petra  (thanks to @crime! 🙏 🎉)
+* [Promo] added Robotic Pollinators (thanks to @crime! 🙏 🎉)
+
 ## 2023-02-19
 * [CEOs] Added Caesar, Jansson, Ingrid. (thanks to @crime! 🙏 🎉)
 * [CEOs] Fixed Van Allen. Fixed deserialization.
