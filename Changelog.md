@@ -1,3 +1,9 @@
+## 2023-03-05
+* Minor text updates.
+* [CEO] Fixed serialization. Should prevent undo re-executing.
+* [CEO] added Greta  (thanks to @crime! 🙏 🎉)
+* [Promo] Make Special Design compatible with Playwrights.
+
 ## 2023-03-03
 * Fixed regression in show/hide buttons
 * [CEO] added Gordon, Oscar, Petra  (thanks to @crime! 🙏 🎉)
