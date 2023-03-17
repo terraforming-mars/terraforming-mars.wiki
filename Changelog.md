@@ -1,3 +1,7 @@
+## 2023-03-17
+* [CEO] Added Maria (thanks to @crime! 🙏 🎉)
+* [i18n] Chinese translations for Pathfinders (thanks to @Ender-Wiggin! 🙏 🎉)
+
 ## 2023-03-05
 * Minor text updates.
 * [CEO] Fixed serialization. Should prevent undo re-executing.
