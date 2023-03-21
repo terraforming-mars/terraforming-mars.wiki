@@ -11,7 +11,7 @@ Unimplemented Features:
 * A number of CEOs are yet to be implemented
 
 Known Issues:
-* ?
+* [CEO Issues List](https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+label%3Aceo)
 
 ## What is it?
 
