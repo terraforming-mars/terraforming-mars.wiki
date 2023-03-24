@@ -1,3 +1,8 @@
+## 2023-03-24
+* [Ares] Great Dam now has adjacency bonuses with Great Dam (thanks to @crime! 🙏 🎉)
+* [Moon] Fix Copernicus Tower
+* Disable corporate draft from all new games
+
 ## 2023-03-17
 * [CEO] Added Maria (thanks to @crime! 🙏 🎉)
 * [i18n] Chinese translations for Pathfinders (thanks to @Ender-Wiggin! 🙏 🎉)
