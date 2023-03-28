@@ -1,3 +1,9 @@
+## 2023-03-28
+* Make Minority Refuge compatible with Luna
+* [Fan] Make Urbanist compatible with Capital and Red City
+* [PF] Fix Economic Help when some tracks have reached maximum
+* [PF] Make Solar Storm compatible with Botanical Experience
+
 ## 2023-03-24
 * [Ares] Great Dam now has adjacency bonuses with Great Dam (thanks to @crime! 🙏 🎉)
 * [Moon] Fix Copernicus Tower
