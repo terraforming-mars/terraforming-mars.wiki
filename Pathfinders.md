@@ -111,7 +111,6 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 
 ### Corp cards:
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: Card viz might be tricky, but it's doable.
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
