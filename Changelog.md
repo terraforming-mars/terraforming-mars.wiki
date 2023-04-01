@@ -1,3 +1,10 @@
+## 2023-03-31
+* [CEOs] Game creator may now exclude CEOs. (thanks to @crime! 🙏 🎉)
+* [Moon] Fix Copernicus Tower, again.
+* [Promo] Make Final Greenery Placement compatible with Philares.
+* Game creation UI is now stricter about bad JSON.
+* [Pathfinders] Add corporation Mars Maths (thanks to @crime! 🙏 🎉)
+
 ## 2023-03-28
 * Make Minority Refuge compatible with Luna
 * [Fan] Make Urbanist compatible with Capital and Red City
