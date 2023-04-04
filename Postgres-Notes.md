@@ -34,6 +34,9 @@ Some notes:
 
 * https://dba.stackexchange.com/questions/35814/how-to-view-the-current-settings-of-autovacuum-in-postgres shows great information about autovacuum settings.
 
-https://dba.stackexchange.com/questions/35814/how-to-view-the-current-settings-of-autovacuum-in-postgres#:~:text=If%20you%20want%20to%20see,can%20be%20seen%20in%20postgresql.
+* https://devcenter.heroku.com/articles/managing-vacuum-on-heroku-postgres
 
-##
+## More on Row Counts
+
+* https://stackoverflow.com/questions/7943233/fast-way-to-discover-the-row-count-of-a-table-in-postgresql
+* https://wiki.postgresql.org/wiki/Count_estimate
