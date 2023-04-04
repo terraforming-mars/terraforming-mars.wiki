@@ -26,7 +26,7 @@
 * **[[Changing-game-data-for-local-testing]]**
 * **[[Adding New Cards]]**
 * **[[Working with VSCode]]**
-* **[[Postgres Notes]]
+* **[[Postgres Notes]]**
 
 **Other**
 * **[[About game correctness]]**
