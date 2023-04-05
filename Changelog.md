@@ -1,3 +1,8 @@
+## 2023-04-05
+* [Ares] Clarify the card "Butterfly Effect"
+* [Promo] Add Ares version of Deimos Down.
+* Fix visualization compatibility between Cultivation of Venus and Venera Base.
+
 ## 2023-03-31
 * [CEOs] Game creator may now exclude CEOs. (thanks to @crime! 🙏 🎉)
 * [Moon] Fix Copernicus Tower, again.
