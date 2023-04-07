@@ -1,3 +1,7 @@
+## 2023-04-07
+* [CEO] Many CEO card tweaks and fixes.
+* [CEO] New CEO Gaia
+
 ## 2023-04-05
 * [Ares] Clarify the card "Butterfly Effect"
 * [Promo] Add Ares version of Deimos Down.
