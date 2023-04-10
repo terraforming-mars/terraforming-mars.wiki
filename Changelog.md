@@ -1,3 +1,7 @@
+## 2023-04-10
+* [CEO] New CEOs Xu and Shara
+* [PF, Fan] Make Engineer compatible with Pathfinders cards.
+
 ## 2023-04-07
 * [CEO] Many CEO card tweaks and fixes.
 * [CEO] New CEO Gaia
