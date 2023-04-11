@@ -1,3 +1,7 @@
+## 2023-04-11
+* Extra defense against doubly-claimed milestones
+* [PF] Update and clarify An Offer You Can't Refuse
+
 ## 2023-04-10
 * [CEO] New CEOs Xu and Shara
 * [PF, Fan] Make Engineer compatible with Pathfinders cards.
