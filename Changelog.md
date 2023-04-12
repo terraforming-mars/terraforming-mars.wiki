@@ -1,3 +1,7 @@
+## 2023-04-12
+* [PF] Make Odyssey compatible with Diversifier Global Event.
+* [CEO] Fix how Maria works with unactivated colonies.
+
 ## 2023-04-11
 * Extra defense against doubly-claimed milestones
 * [PF] Update and clarify An Offer You Can't Refuse
