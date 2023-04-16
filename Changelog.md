@@ -1,3 +1,6 @@
+## 2023-04-16
+* Milestone and award toggles persist thanks to @tappi! 🙏 🎉
+
 ## 2023-04-12
 * [PF] Make Odyssey compatible with Diversifier Global Event.
 * [CEO] Fix how Maria works with unactivated colonies.
