@@ -1,3 +1,9 @@
+## 2023-04-26
+* [CEO] New Prelude Co-Leadership thanks to @d-little! 🙏 🎉
+* [Merger] fix super weird edge cases, mostly around fan cards and how they interact with Luna Trade Federation and Manutech
+* [Ares] Repair Networker
+* Minor visualization and behavior fixes
+
 ## 2023-04-16
 * Milestone and award toggles persist thanks to @tappi! 🙏 🎉
 
