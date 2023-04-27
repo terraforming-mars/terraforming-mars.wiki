@@ -1,3 +1,7 @@
+## 2023-04-27
+* Buff Agricola Inc. to match community server (start with 1 heat production)
+* [Pathfinders] don't offer to place a delegate when none are available.
+
 ## 2023-04-26
 * [CEO] New Prelude Co-Leadership thanks to @d-little! 🙏 🎉
 * [Merger] fix super weird edge cases, mostly around fan cards and how they interact with Luna Trade Federation and Manutech
