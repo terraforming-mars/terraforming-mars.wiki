@@ -1,3 +1,9 @@
+## 2023-04-29
+* Minor visual improvements
+* Log Standard Technology bonus
+* Improve game end log.
+* Fix Ares bonus regression.
+
 ## 2023-04-27
 * Buff Agricola Inc. to match community server (start with 1 heat production)
 * [Pathfinders] don't offer to place a delegate when none are available.
