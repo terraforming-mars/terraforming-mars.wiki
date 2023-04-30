@@ -1,3 +1,10 @@
+## 2023-04-30
+
+* [PF] Make Valuable Gases more flexible.
+* [i18-n] Большое обновление русского перевода, спасибо @tltneon! 🙏 🎉
+* Hiding cards in display is much simpler, thanks to @velit! 🙏 🎉
+* Minor visual improvements
+
 ## 2023-04-29
 * Minor visual improvements
 * Log Standard Technology bonus
