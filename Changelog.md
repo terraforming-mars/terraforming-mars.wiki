@@ -1,5 +1,10 @@
-## 2023-04-30
+## 2023-05-08
+* [i18-n] Cards with huge descriptions now have scroll bars thanks to @tltneon! 🙏 🎉
+* Minor visualization and game enhancements
+* Milestones now have standard language.
+* [Cloning] Fixed minor bug in cloning.
 
+## 2023-04-30
 * [PF] Make Valuable Gases more flexible.
 * [i18-n] Большое обновление русского перевода, спасибо @tltneon! 🙏 🎉
 * Hiding cards in display is much simpler, thanks to @velit! 🙏 🎉
