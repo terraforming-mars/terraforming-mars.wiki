@@ -1,3 +1,7 @@
+## 2023-05-09
+* [CEO] Fix Duncan scoring
+* [i18n] 🇳🇱 Dutch language translationsnow available thanks to @Josojo! 🙏 🎉
+
 ## 2023-05-08
 * [i18-n] Cards with huge descriptions now have scroll bars thanks to @tltneon! 🙏 🎉
 * Minor visualization and game enhancements
