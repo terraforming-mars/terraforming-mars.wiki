@@ -1,3 +1,9 @@
+## 2023-05-12
+* [CEO] Fix CEOs and Politician award interaction
+* [Fan] Fix Coordinator award
+* [Awards] Standardize text on Awards
+* [Fan Milestone/Awards] Update fan milestone-award synergies thanks to @Borbarad! 🙏 🎉
+
 ## 2023-05-09
 * [CEO] Fix Duncan scoring
 * [i18n] 🇳🇱 Dutch language translationsnow available thanks to @Josojo! 🙏 🎉
