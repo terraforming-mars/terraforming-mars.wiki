@@ -103,7 +103,6 @@ Many rules in the game are not clear, and so we had to make some decisions, such
 from this card to change its heat, Venus, oxygen or ocean requirement by 1 step for every 1 data removed._ Introduces complicated requirements rules.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
 this card._ Making the app support one card with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **48 Crashlanding:** Has particularly complicated adjacency rules.
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **13 Martian Transhipment Station:** _For every Mars or space tag you play
 (including these), add 1 data to this card. You can use
 any data on this card as steel or plant or energy or heat._ That might be doable, but what a mess. I think it's too much work.
