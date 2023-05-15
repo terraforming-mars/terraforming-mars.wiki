@@ -1,3 +1,7 @@
+## 2023-05-15
+* [i18-n] Better support for Polish and Russian characters thanks to @tltneon! 🙏 🎉
+* [Ares, Promo] Magnetic Field Generators has an ares version thanks to @crime! 🙏 🎉
+
 ## 2023-05-13
 * [PF] Add project card Crashlanding
 
