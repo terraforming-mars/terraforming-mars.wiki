@@ -1,3 +1,10 @@
+## 2023-05-21
+* [i18-n] More Russian translations thanks to @tltneon! 🙏 🎉
+* [i18-n] More German translations thanks to @borbarad! 🙏 🎉
+* Various visualization improvements thanks to @tltneon! 🙏 🎉
+* Show tags in player bar when player has tag discount, but no tags of that type.
+* Database storage improvements.
+
 ## 2023-05-15
 * [i18-n] Better support for Polish and Russian characters thanks to @tltneon! 🙏 🎉
 * [Ares, Promo] Magnetic Field Generators has an ares version thanks to @crime! 🙏 🎉
