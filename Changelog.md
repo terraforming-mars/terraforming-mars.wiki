@@ -1,3 +1,6 @@
+## 2023-05-22
+* Fix regression with oxygen requirements and Adaptation Technology.
+
 ## 2023-05-21
 * [i18-n] More Russian translations thanks to @tltneon! 🙏 🎉
 * [i18-n] More German translations thanks to @borbarad! 🙏 🎉
