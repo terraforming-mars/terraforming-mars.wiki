@@ -1,3 +1,10 @@
+## 2023-05-30
+* [PF] Add card Think Tank.
+* [PF] Fix visual regression with the planetary tracks.
+* Translations from @tltneon! 🙏 🎉
+* Translations from @borbarad! 🙏 🎉
+* Fixed Promo/Ares regression thanks to @crime! 🙏 🎉
+
 ## 2023-05-22
 * Fix regression with oxygen requirements and Adaptation Technology.
 
