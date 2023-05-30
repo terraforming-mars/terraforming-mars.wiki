@@ -98,9 +98,6 @@ Many rules in the game are not clear, and so we had to make some decisions, such
 ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) `Maybe`
 ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 ### Project cards:
-
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **49 Think Tank:** _When playing a card, you can remove data
-from this card to change its heat, Venus, oxygen or ocean requirement by 1 step for every 1 data removed._ Introduces complicated requirements rules.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **59 Curiosity Labs:** _You can gather microbes or data on
 this card._ Making the app support one card with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **13 Martian Transhipment Station:** _For every Mars or space tag you play
