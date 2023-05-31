@@ -1,3 +1,8 @@
+## 2023-05-31
+* [PF, Moon]: Lots of minor regression repairs.
+* [PF] ACTUALLY Fix visual regression with the planetary tracks.
+* Update bug report dialog
+
 ## 2023-05-30
 * [PF] Add card Think Tank.
 * [PF] Fix visual regression with the planetary tracks.
