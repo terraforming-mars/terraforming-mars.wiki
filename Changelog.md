@@ -1,3 +1,9 @@
+## 2023-06-01
+* [CEO]: CEO is now out of beta thanks to @crime! 🙏 🎉
+* Minor viz work thanks to @borbarad! 🙏 🎉
+* [Moon]: Add card Darkside Smugglers' Union
+* [Promo]: New promo card Supercapacitors
+
 ## 2023-05-31
 * [PF, Moon]: Lots of minor regression repairs.
 * [PF] ACTUALLY Fix visual regression with the planetary tracks.
