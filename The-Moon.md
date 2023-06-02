@@ -184,8 +184,6 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) `Maybe`
 ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+) `Probably`
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **54: Road Piracy**: _Steal up to 6 steel or 4 titanium from other players (resources can be stolen from more than 1 opponent.)_: Extra work to implement.
-
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **61: LunarIndependenceWar**: _Add your player marker to a city tile and greenery tile owned by an opponent. These count as your tiles as well. Place 3 Destruction Tiles adjacent to habitat tiles on The Moon. They give bonuses of 1MC production immediately and -1VP to owners of the habitat tiles adjacent to those tiles._: Having two player markers on one tile breaks the code in a lot of places, and so makes it very unlikely to get implemented. The second half, about the destruction tiles is pretty simple, actually.
 
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **63: HostileTakeover**: _Add your player marker to a habitat tile and mining tile owned by an opponent. These count as your tiles as well._ This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
