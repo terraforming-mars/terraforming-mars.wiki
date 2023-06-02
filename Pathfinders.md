@@ -105,14 +105,15 @@ this card._ Making the app support one card with two resource types is nearly im
 any data on this card as steel or plant or energy or heat._ That might be doable, but what a mess. I think it's too much work.
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **T4 Gateway Station:** _Place a city tile on the orbit of Mars (adjacent to but outside of its areas)._ Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
 
-### Corp cards:
+### Corporation cards:
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) SolBank: Spending resources like this isn't that easily centralized.
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: Card viz might be tricky, but it's doable.
-* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
-* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
-* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
-* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) SolBank: _Effect: Whenever you spend M€ (or steel or titanium) add 1 data to this card. Effect: During production phase convert each data from this card into 1M€ each._ Spending resources like this isn't that easily centralized.
+* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: _When you reveal this card, select any remaining political program tile (you may use its effect as a passive effect of your corporation or as ruling party this generation). Effect: After new ruling party is chosen, place the political program tile of the second most popular party on this card (you may use its effect as a  passive effect of your corporation or as ruling party this generation)._
+Card viz might be tricky, but it's doable.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: _Each time you play 2 of the same planetary tags in a row (including this), raise the planetary influence track by 1 extra level and get 2M€._ Looks neat, but tricky, and also a weak card.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: _You can use energy and heat (and production of energy and heat) interchangeably as one resource._ Having this card work as both heat and energy seems not possible.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Spire: _Effect: When you play a given tag put a corresponding resource on this card. OR When you play a given tag, take a corresponding resource from this card and put it on a card you play or on the production board. If you cannot, put it on any other eligible card._ This is a visualization nightmare.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: _Action: move the Gagarin Mobile Base marker to any (even reserved) nearest empty area. Collect the bonus from this area. Mark the previous area with a bronze cube. When another player places a tile on the station's location, move it to any nearest area and collect the bonus from that area. Gagarin can only move to areas where it havent been before._ I wish this was easy to add. I love the idea of driving a vehicle across the surface.
 
 ### Preludes
 * ![#1589F0](http://via.placeholder.com/15/1589F0/000000?text=+)  Consolidation: Once Merger is complete, this is a quick follow. Of course, it means that a player could have three corporations, wow.
