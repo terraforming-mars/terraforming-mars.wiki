@@ -1,3 +1,7 @@
+## 2023-06-02
+* [Moon]: Add card Road Piracy
+* Update Mining Guild to reflect 3ed text.
+
 ## 2023-06-01
 * [CEO]: CEO is now out of beta thanks to @crime! 🙏 🎉
 * Minor viz work thanks to @borbarad! 🙏 🎉
