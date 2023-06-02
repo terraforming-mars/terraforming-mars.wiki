@@ -174,9 +174,7 @@ The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of t
 
 ## Issues and AIs
 
-In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+moon+in%3Atitle
-
-* Merge addTiles. It won't be that bad.
+See https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+moon+in%3Atitle
 
 ## Unimplemented Features / Cards
 
@@ -188,4 +186,4 @@ In addition to https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+
 
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **63: HostileTakeover**: _Add your player marker to a habitat tile and mining tile owned by an opponent. These count as your tiles as well._ This is actually less complicated than Lunar Independence War because moon tiles are pretty localized in a game-sense. But the visualization will be interesting. Probably doable, though.
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) **67: HE3Propulsion**:  _You can trade for free once per 3 mining rate each generation_ This is doable, though the visualization of how many free trades you have could be funny.
+* ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) **67: HE3Propulsion**:  _You can trade for free once per 3 mining rate each generation_ This is doable, though tracking will be difficult.
