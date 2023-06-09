@@ -1,3 +1,8 @@
+## 2023-06-08
+* [Promo] Once again, here's the promo card Head Start
+* [PF] Add Pathfinders corp Sol Bank
+* [Colonies] Colony description available on hover.
+
 ## 2023-06-06
 * [Promo] Add promo card Head Start
 
