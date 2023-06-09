@@ -107,7 +107,6 @@ any data on this card as steel or plant or energy or heat._ That might be doable
 
 ### Corporation cards:
 
-* ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) SolBank: _Effect: Whenever you spend M€ (or steel or titanium) add 1 data to this card. Effect: During production phase convert each data from this card into 1M€ each._ Spending resources like this isn't that easily centralized.
 * ![#c5f015](http://via.placeholder.com/15/c5f015/000000?text=+) MarsFrontierAlliance: _When you reveal this card, select any remaining political program tile (you may use its effect as a passive effect of your corporation or as ruling party this generation). Effect: After new ruling party is chosen, place the political program tile of the second most popular party on this card (you may use its effect as a  passive effect of your corporation or as ruling party this generation)._
 Card viz might be tricky, but it's doable.
 * ![#f03c15](http://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: _Each time you play 2 of the same planetary tags in a row (including this), raise the planetary influence track by 1 extra level and get 2M€._ Looks neat, but tricky, and also a weak card.
