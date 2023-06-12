@@ -1,3 +1,7 @@
+## 2023-06-11
+* [PF] Add Pathfinders corp Gagarin Mobile Base
+* Timer UI patch thanks to first-time contributor @jbm 🙏 🎉
+
 ## 2023-06-08
 * [Promo] Once again, here's the promo card Head Start
 * [PF] Add Pathfinders corp Sol Bank
