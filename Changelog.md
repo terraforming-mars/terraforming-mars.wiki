@@ -1,3 +1,10 @@
+## 2023-06-16
+* [PF] Fixed Gagarin Mobile Base
+* [PF] Minor fixes to Sol Bank
+* [PF] Fix Specialized Settlement compatibility with Robotic Workforce.
+* [Prelude] Implement Prelude fizzle, but only when Merger fizzles.
+* Stronger webhash function thanks to contributor @cjwatson! 🙏 🎉
+
 ## 2023-06-11
 * [PF] Add Pathfinders corp Gagarin Mobile Base
 * Timer UI patch thanks to first-time contributor @jbm 🙏 🎉
