@@ -1,3 +1,7 @@
+## 2023-06-17
+* Bug fixes
+* Implement fizzle for cards that draw preludes (e.g. Valley Trust.)
+
 ## 2023-06-16
 * [PF] Fixed Gagarin Mobile Base
 * [PF] Minor fixes to Sol Bank
