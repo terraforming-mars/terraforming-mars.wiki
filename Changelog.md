@@ -1,3 +1,8 @@
+## 2023-06-21
+* [PF] Make Gagarin Mobile Base compatible with Amazonis Planatia.
+* Fix compatibility between Merger, Local Heat Trapping, Stormcraft, and Helion.
+* [Prelude] Add fizzle to normal prelude play, and Double Down.
+
 ## 2023-06-17
 * Bug fixes
 * Implement fizzle for cards that draw preludes (e.g. Valley Trust.)
