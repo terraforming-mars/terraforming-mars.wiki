@@ -1,3 +1,8 @@
+## 2023-06-24
+* [Prelude] Fix Double Down fizzle, and make Eccentric Sponsor work with fizzle.
+* [PF] Update other areas where Sol Bank should be triggered.
+* Updated milestone / award descriptions.
+
 ## 2023-06-21
 * [PF] Make Gagarin Mobile Base compatible with Amazonis Planatia.
 * Fix compatibility between Merger, Local Heat Trapping, Stormcraft, and Helion.
