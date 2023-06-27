@@ -1,3 +1,8 @@
+## 2023-06-27
+* Some minor visual and code regressions
+* [PF] Update Sol Bank so its reward occurs after card play.
+* [Moon] Update the moon board.
+
 ## 2023-06-24
 * [Prelude] Fix Double Down fizzle, and make Eccentric Sponsor work with fizzle.
 * [PF] Update other areas where Sol Bank should be triggered.
