@@ -1,5 +1,5 @@
 ## 2023-07-02
-[Moon] Make Archaic Foundation Institute more resilient with Turmoil.
+* [Moon] Make Archaic Foundation Institute more resilient with Turmoil.
 
 ## 2023-06-27
 * Some minor visual and code regressions
