@@ -1,3 +1,8 @@
+## 2023-07-18
+* A few minor changes and bugfixes
+* [i18n] :hungary: Hungarian language translations now available thanks to @ligvigfui! 🙏 🎉
+* [EV] Escape Velocity now configures bonus seconds per action thanks to @ejao1! 🙏 🎉
+
 ## 2023-07-02
 * [Moon] Make Archaic Foundation Institute more resilient with Turmoil.
 
