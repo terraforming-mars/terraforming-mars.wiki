@@ -1,3 +1,7 @@
+## 2023-07-30
+* [Pathfinders] Update Pathfinders track layout thanks to @simon4114! 🙏 🎉
+* Minor language tweaks.
+
 ## 2023-07-18
 * A few minor changes and bugfixes
 * [i18n] :hungary: Hungarian language translations now available thanks to @ligvigfui! 🙏 🎉
