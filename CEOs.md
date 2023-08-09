@@ -2,9 +2,7 @@
 
 [Rules](url) | [TFM Community Source](https://tfm-community.herokuapp.com) 
 
-## Beta Notice
-
-This expansion is under active construction. We are testing thoroughly as we go, but it is anticipated that issues will occur; please don't enable this variant if you _need_ to finish your game!
+## Notices
 
 Unimplemented Features:
 * CEO Drafting
