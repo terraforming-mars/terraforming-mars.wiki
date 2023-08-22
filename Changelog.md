@@ -1,3 +1,8 @@
+## 2023-08-22
+* [PF] Fix Secret Labs to work when Oceans are maximized thanks to @alrusdi! 🙏 🎉
+* Remove Head Start from new games. It's too buggy.
+* [i18-n] More Hungarian translations thanks to  @ligvigfui! 🙏 🎉
+
 ## 2023-07-30
 * [Pathfinders] Update Pathfinders track layout thanks to @simon4114! 🙏 🎉
 * Minor language tweaks.
