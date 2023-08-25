@@ -160,6 +160,8 @@ This expansion has its variants out on the web. The designer started with a much
 
 The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of the Moon Syndicate` and `Ancient Shipyards` have been nerfed after many games have shown them to be generally OP and game-breaking.
 
+`The Archaic Foundation Institute` has an extra action for turning 3 resource cubes into a TR. The reason for this seemingly obvious action is to account for the outside case that a player can't accord to raise their TR when playing Turmoil because the Reds are in power.
+
 <section id="status">
 
 ## Game options:
