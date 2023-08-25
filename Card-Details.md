@@ -35,3 +35,8 @@ The decision is to go with 2 - the effect is reduced by half.
 ## Luna Ecumenopolis
 
 This is a tricky card to understand, but it goes like this: you'll wind up placing two colony tiles. The first one has to be next to two colony tiles _already on The Moon._ The second one has to be next to two colony tiles, one of which could be the one you already placed.
+
+## The Archaic Foundation Institute
+
+This card has an extra action for turning 3 resource cubes into a TR. The reason for this seemingly obvious action is to account for the outside case that a player can't accord to raise their TR when playing Turmoil because the Reds are in power.
+
