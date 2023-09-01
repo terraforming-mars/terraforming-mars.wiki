@@ -1,3 +1,8 @@
+## 2023-09-01
+* [Promo] New promo card Directed Heat Usage
+* Fix stealing regression when nobody has production
+* [PF] Prevent frozen games with Gagarin Mobile Base.
+
 ## 2023-08-22
 * [PF] Fix Secret Labs to work when Oceans are maximized thanks to @alrusdi! 🙏 🎉
 * Remove Head Start from new games. It's too buggy.
