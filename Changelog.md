@@ -1,3 +1,6 @@
+## 2023-09-03
+* [Ares] Ares tile placement issues vastly improved.
+
 ## 2023-09-01
 * [Promo] New promo card Directed Heat Usage
 * Fix stealing regression when nobody has production
