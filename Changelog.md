@@ -1,3 +1,10 @@
+## 2023-09-06
+* [Ares, Promo] Fixed viz for Magnetic Field Generators tile
+* [Ares] Improved placement cost checks for Hellas and V. Borealis
+* [Promo] New corp Tycho Magnetics, new card Aqueduct Systems
+* [Prelude 2] Add prelude Applied Science (lives in the Promo collection for now.)
+* [Pathfinders] Move Anti-desertification Techniques to Promo collection.
+
 ## 2023-09-03
 * [Ares] Ares tile placement issues vastly improved.
 
