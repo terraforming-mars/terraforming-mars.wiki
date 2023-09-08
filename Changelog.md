@@ -1,4 +1,8 @@
 ## 2023-09-08
+* [Promo] Add St. Joseph's of Cupertino Mission
+* [Promo] Add Carbon Nanosystems.
+
+## 2023-09-08
 * [Promo] Promo card Astra Mechanica
 
 ## 2023-09-06
