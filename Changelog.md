@@ -1,3 +1,6 @@
+## 2023-09-08
+* [Promo] Promo card Astra Mechanica
+
 ## 2023-09-06
 * [Ares, Promo] Fixed viz for Magnetic Field Generators tile
 * [Ares] Improved placement cost checks for Hellas and V. Borealis
