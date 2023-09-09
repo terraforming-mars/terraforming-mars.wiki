@@ -1,3 +1,7 @@
+## 2023-09-09
+* [Promo] Add Cyberia Systems.
+* Lots of bug fixes for the new promos. (Thanks for all the reports!)
+
 ## 2023-09-08
 * [Promo] Add St. Joseph's of Cupertino Mission
 * [Promo] Add Carbon Nanosystems.
