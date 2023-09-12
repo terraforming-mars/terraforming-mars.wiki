@@ -1,7 +1,7 @@
 ## 2023-09-11
 * [PF] Fix Secret Labs regression
 * [Promo] Fix Tycho Magnetics regression thanks to @puuj!🙏 🎉
-* [Promo] Giant Solar Collector promo card.
+* [Promo] Giant Solar Collector promo card
 * [i18-n] More German translations thanks to @borbarad!🙏 🎉
 
 ## 2023-09-09
