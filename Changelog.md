@@ -1,3 +1,7 @@
+## 2023-09-12
+* [Promo] Hermetic Order of Mars
+* General purpose viz improvements.
+
 ## 2023-09-11
 * [PF] Fix Secret Labs regression
 * [Promo] Fix Tycho Magnetics regression thanks to @puuj!🙏 🎉
