@@ -1,3 +1,8 @@
+## 2023-09-14
+* [Promo] New card Homestostasis Bureau
+* [Prelude 2] New card Ishtar Expedition
+* [Prelude 2] New corporation Nigral Enterprises
+
 ## 2023-09-12
 * [Promo] Hermetic Order of Mars
 * General purpose viz improvements.
