@@ -1,3 +1,7 @@
+## 2023-09-16
+* [Promo] Corp Kuiper Cooperative
+* [Prelude 2] Corp Palladin Shipping
+
 ## 2023-09-14
 * [Promo] New card Homestostasis Bureau
 * [Prelude 2] New card Ishtar Expedition
