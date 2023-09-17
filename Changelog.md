@@ -1,3 +1,7 @@
+## 2023-09-17
+* [Prelude 2] bug fixes
+* [Prelude 2] Prelude 2 is now its own separate expansion
+
 ## 2023-09-16
 * [Prelude 2] Project cards Ceres Tech Market, L1 Trade Terminal, Summit Logistics, Red Appeasement.
 * [Prelude 2] Preludes Nobel Prize, Old Mining Colony, Colony Trade Hub.
