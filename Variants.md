@@ -18,6 +18,10 @@ Adds all official promo cards to the game. Includes:
 * [BGG User-created Corporations](https://boardgamegeek.com/boardgame/241497/terraforming-mars-bgg-user-created-corporation-pac)
 * [Turmoil promos](https://boardgamegeek.com/boardgame/279345/terraforming-mars-turmoil-promos)
 * [Big Box promos](https://boardgamegeek.com/boardgame/312319/terraforming-mars-big-box-promo-pack)
+* Prelude 2 promos
+* Seasonal promos
+
+**NOTE: There's historically a new promo at least once a quarter. Sometimes several come out at once. The set of promos is always growing.**
 
 ## Official Variants
 ### Beginner Corporation
