@@ -1,4 +1,9 @@
 ## 2023-09-16
+* [Prelude 2] Project cards Ceres Tech Market, L1 Trade Terminal, Summit Logistics, Red Appeasement.
+* [Prelude 2] Preludes Nobel Prize, Old Mining Colony, Colony Trade Hub.
+* [Prelude 2] Corps Ecotec and Sagitta.
+
+## 2023-09-16
 * [Promo] Corp Kuiper Cooperative
 * [Prelude 2] Corp Palladin Shipping
 
