@@ -1,3 +1,7 @@
+## 2023-09-18
+* Fix bugs with new cards
+* [Promo] Add new cards which probably have exciting new bugs: Kaguya Tech, Mars Nomads, Neptunian Power Consultants.
+
 ## 2023-09-17
 * [Prelude 2] bug fixes
 * [Prelude 2] Prelude 2 is now its own separate expansion
