@@ -1,8 +1,10 @@
+* [Promo] Add card Red Ships
+* More bug fixes
+
 ## 2023-09-19
 * [Prelude 2] Add prelude Focused Organization
 * [Prelude 2] Add corp Spire
 * [Prelude 2] Update/fix Sagitta, Kaguya Tech, Mars Nomads
-
 ## 2023-09-18
 * Fix bugs with new cards
 * [Promo] Add new cards which probably have exciting new bugs: Kaguya Tech, Mars Nomads, Neptunian Power Consultants.
