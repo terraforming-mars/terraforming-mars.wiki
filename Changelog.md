@@ -1,10 +1,17 @@
-* [Promo] Add card Red Ships
-* More bug fixes
+## 2023-09-20
+* [Promo] Add Solar Logistics
+* [Promo] Add Tesalaract
+* [Prelude 2] Fix Spire's card action
+* [Promo] Fixed Focused Organization's discard behavior
+* Promoted the experimental UI feature "go to map" to general availability.
 
 ## 2023-09-19
 * [Prelude 2] Add prelude Focused Organization
 * [Prelude 2] Add corp Spire
 * [Prelude 2] Update/fix Sagitta, Kaguya Tech, Mars Nomads
+* [Promo] Add card Red Ships
+* More bug fixes
+
 ## 2023-09-18
 * Fix bugs with new cards
 * [Promo] Add new cards which probably have exciting new bugs: Kaguya Tech, Mars Nomads, Neptunian Power Consultants.
