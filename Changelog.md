@@ -1,3 +1,7 @@
+## 2023-09-22
+* [Promo] Mars Nomads gets no bonus when it is first placed.
+* [SW] Added the Star Wars 9-card fan expansion
+
 ## 2023-09-21
 * [Venus] Add logging for Venusian Animals thanks to @bobertstark! 🙏 🎉
 * [Pathfinders] Communication Center, Designed Organisms, Nobel Labs, and Survey Mission corrected  thanks to @msr! 🙏 🎉
