@@ -1,6 +1,7 @@
 ## 2023-09-22
 * [Promo] Mars Nomads gets no bonus when it is first placed.
 * [SW] Added the Star Wars 9-card fan expansion
+* [CEO] Fix Xavier viz thanks to @crime!🙏 🎉
 
 ## 2023-09-21
 * [Venus] Add logging for Venusian Animals thanks to @bobertstark! 🙏 🎉
