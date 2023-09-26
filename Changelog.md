@@ -1,3 +1,8 @@
+## 2023-09-26
+* [CEO] Make Xavier work with Milestones
+* [Promo] Revert to the prior Nomads behavior.
+* Restore using Helion to pay for non-card things.
+
 ## 2023-09-22
 * [Promo] Mars Nomads gets no bonus when it is first placed.
 * [SW] Added the Star Wars 9-card fan expansion
