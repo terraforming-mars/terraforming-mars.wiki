@@ -1,3 +1,7 @@
+## 2032-09-27
+* [CEO] Fix Xavier requirements bug
+* Fixed regression with learner mode and blue action cards.
+
 ## 2023-09-27
 * [Promo] Third attempt at Nomads behavior. I think this is good.
 * Further revision for heat and titanium payments
