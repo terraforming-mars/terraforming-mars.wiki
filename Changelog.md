@@ -1,3 +1,8 @@
+## 2023-09-27
+* [Promo] Third attempt at Nomads behavior. I think this is good.
+* Further revision for heat and titanium payments
+* [Promo] Tweak viz for Kuiper asteroids.
+
 ## 2023-09-26
 * [CEO] Make Xavier work with Milestones
 * [Promo] Revert to the prior Nomads behavior.
