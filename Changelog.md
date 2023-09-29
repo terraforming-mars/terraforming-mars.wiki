@@ -1,4 +1,7 @@
-## 2032-09-27
+## 2023-09-29
+* [Promo] Promo card Martian Lumber Corp
+* 
+## 2023-09-27
 * [CEO] Fix Xavier requirements bug
 * Fixed regression with learner mode and blue action cards.
 
