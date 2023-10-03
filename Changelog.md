@@ -1,6 +1,14 @@
+## 2023-10-03
+* Various bug fixes
+* Geological Expedition and Polaris should not apply to the solar phase
+* Head Start is removed from the game until time can be spent to make it right
+* Add an end-game global parameter graph
+* Resolve the Sagitta bonus after Mons Insurance
+
+
 ## 2023-09-29
 * [Promo] Promo card Martian Lumber Corp
-* 
+
 ## 2023-09-27
 * [CEO] Fix Xavier requirements bug
 * Fixed regression with learner mode and blue action cards.
