@@ -25,8 +25,4 @@ You can either set a value by settimg the environment variable `SERVER_ID`, or i
 
 ### Additional Instructions via Operating System
 
-* Windows
-  * [Short version](https://docs.google.com/document/d/1r4GlqA6DkrSAtR6MMYmX_nmh6o4igVTqDUUETiJYGt8/edit?usp=sharing).
-  * [Detailed version](https://docs.google.com/document/d/1y-QnffzkQtpasBkDAFQwBoqhLmUpVTzRPybtvmbktDQ/edit?usp=sharing).
-
 * Chromebook: Instructions are [here](https://docs.google.com/document/d/1OGyg7i7mmSDfh7pXAwTKskMHrhKtJobnuWt7_NMdn6I/edit)
