@@ -1,3 +1,9 @@
+## 2023-10-05
+* [Turmoil] fix operation order when resolving a global event.
+* Provide useful error message when the browser needs to refresh
+* [i18-n] Templatizing messages, reducing the amount of translation work.
+* Show icons in the player log for tags and M€ when tactically appropriate.
+
 ## 2023-10-03
 * Various bug fixes
 * Geological Expedition and Polaris should not apply to the solar phase
