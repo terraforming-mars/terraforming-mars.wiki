@@ -1,6 +1,6 @@
 # The Moon, by [Yaman YILMAZ](https://boardgamegeek.com/user/Myzrym), Art by [David J](https://boardgamegeek.com/user/dd333)
 
-[BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) | [Source](https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA)
+[BGG source](https://boardgamegeek.com/thread/2273194/fan-made-expansion-moon) | [Reference implementation](https://mega.nz/folder/dkY1gITC#VpjykkDlNdzaOoLX6S-iAA)
 
 ## Rules
 <table>
