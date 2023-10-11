@@ -2,7 +2,7 @@ We're building fan expansions, and we'll probably build some more before we're d
 
 1. **We endeavor to preserve behavior of all official cards and expansions, and between each other.** We will fix bugs that arise due to discovered compatibility issues, unless they're just demonstrably too much work given our infrastructure. This includes the base game, Corporate Era, Venus, Colonies, Prelude, Prelude 2, Turmoil and the Promo cards.
 
-2. **There are many fan and community expansions, and these may grow.** Our goal is to maintain compatibility between a single fan expansion and all the the components listed above, but with less urgency than above. That means fan expansion bugs may linger for some time. This includes (to date) Community cards, Ares, The Moon and Political Agendas.
+2. **There are many fan and community expansions, and these may grow.** Our goal is to maintain compatibility between a single fan expansion and all the the components listed above, but with less urgency than above. That means fan expansion bugs may linger for some time. This includes (to date) Community cards, Ares, The Moon, Political Agendas, Pathfinders, and CEOs.
 
 3. **Compatibility issues may arise between fan expansions.** We'll do our best to make sure things remain compatible between fan expansions, but will leave compatibility gaps, or even change behavior over time to accommodate key changes. That doesn't mean we'll ignore differences between these expansions, but it does mean that we will not endeavor to provide the perfect Every Expansion Experience.
 
