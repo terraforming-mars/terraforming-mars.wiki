@@ -1,8 +1,7 @@
 # Pathfinders
 
-**Status: Available**
-
-**Bugs:** [link](https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D)
+Status: Available | [Reference implementation](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0) |
+[Bugs](https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D)
 
 ## Rules
 
