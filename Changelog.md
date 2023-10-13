@@ -1,3 +1,10 @@
+## 2023-10-13
+* [Fan awards]: Fix Urbanist
+* [Promo]: Fix Summit Logistics
+* [i18-n]: Russian update thanks to @alrusdi 🙏 🎉
+* [i18-n]: German update thanks to @borbarad 🙏 🎉
+* [Moon]: Fix some cards thanks to @maserion🙏 🎉
+
 ## 2023-10-05
 * [Turmoil] fix operation order when resolving a global event.
 * Provide useful error message when the browser needs to refresh
