@@ -1,3 +1,8 @@
+## 2023-10-14
+* [Promo]: Add card Floyd Continuum from the 4th annual Dutch Open
+* [Prelude 2]: Remove Moon restriction from Summit Logistics
+* [Ares]: Fix issue placing hazards when the map is almost full
+
 ## 2023-10-13
 * [Fan awards]: Fix Urbanist
 * [Promo]: Fix Summit Logistics
