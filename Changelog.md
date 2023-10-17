@@ -1,3 +1,10 @@
+## 2023-10-17
+* [EV]: Added per-action timer rebate
+* [Turnoil]: Removed the text descriptions from parties
+* [i18-n]: German update thanks to @borbarad 🙏 🎉
+* [Promo]: Fix Floyed Continunum thanks to @maserion🙏 🎉
+* [Pathfinders]: Make CEO's Favorite Project compatible with Communication Center
+
 ## 2023-10-14
 * [Promo]: Add card Floyd Continuum from the 4th annual Dutch Open
 * [Prelude 2]: Remove Moon restriction from Summit Logistics
