@@ -1,4 +1,4 @@
-# FAQ specifically for this app.
+# FAQ specifically for this app
 
 ## You probably want this other FAQ
 A richer unofficial FAQ can be found [here](https://github.com/kberg/terraforming-mars-faq/wiki)
