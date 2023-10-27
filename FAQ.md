@@ -37,3 +37,5 @@ Games are purged in order to prevent the server from running out of storage. The
 Is it possible to extend the game by a day or two? Short answer is no.
 
 Longer answer? Well, anything is possible, but it's manual, difficult, and can put the server at risk. And that's intentional because then everybody would ask for an extension.
+
+Every once in a while we can look at storage and predict whether it's reasonable to add on a day. But we really don't want December 2022 all over again.
