@@ -27,3 +27,13 @@ And so, the app behaves like so:
 Other references:
 https://github.com/terraforming-mars/terraforming-mars/issues/2055
 https://boardgamegeek.com/thread/1705209/official-faq-rules-clarifications (see 'Solo endgame')
+
+## Why does the server purge games? Can I get an extension? [](#purge)
+
+On the main server, games are automatically purged after 17 days. Different servers may have different purge rates (which they can do with the `MAX_GAME_DAYS` environment variable.)
+
+Games are purged in order to prevent the server from running out of storage. There was a bug in game purging during December 2022, and we ran out of database space, and nobody could do anything.
+
+Is it possible to extend the game by a day or two? Short answer is no.
+
+Longer answer? Well, anything is possible, but it's manual, difficult, and can put the server at risk. And that's intentional because then everybody would ask for an extension.
