@@ -28,7 +28,7 @@ Other references:
 https://github.com/terraforming-mars/terraforming-mars/issues/2055
 https://boardgamegeek.com/thread/1705209/official-faq-rules-clarifications (see 'Solo endgame')
 
-## Why does the server purge games? Can I get an extension? [](#purge)
+## <a name="purge">Why does the server purge games? Can I get an extension?</a>
 
 On the main server, games are automatically purged after 17 days. Different servers may have different purge rates (which they can do with the `MAX_GAME_DAYS` environment variable.)
 
