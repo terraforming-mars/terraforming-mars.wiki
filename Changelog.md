@@ -1,8 +1,11 @@
 ## 2023-10-28
 * Update purge warning
 * [Ares] Fix case where Ares adjacencies incorrectly prevents playing tiles.
-* [i18-n]: German update thanks to @borbarad 🙏 🎉
+* [i18-n] German update thanks to @borbarad 🙏 🎉
 * [Ares] Fix Ares UI components thanks to first-time contributor @cshenanigans 🙏 🎉
+* [SW] Fix Rey Skywalker
+* [Turmoil] Minor fix to Banned Delegate
+* [Turmoil] Minor fix to Red Tourism Wave
 
 ## 2023-10-17
 * [EV]: Added per-action timer rebate
