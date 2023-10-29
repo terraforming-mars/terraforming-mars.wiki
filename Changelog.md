@@ -1,3 +1,9 @@
+## 2023-10-28
+* Update purge warning
+* [Ares] Fix case where Ares adjacencies incorrectly prevents playing tiles.
+* [i18-n]: German update thanks to @borbarad 🙏 🎉
+* [Ares] Fix Ares UI components thanks to first-time contributor @cshenanigans 🙏 🎉
+
 ## 2023-10-17
 * [EV]: Added per-action timer rebate
 * [Turnoil]: Removed the text descriptions from parties
