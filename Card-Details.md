@@ -42,6 +42,6 @@ This card has an extra action for turning 3 resource cubes into a TR. The reason
 
 ## Sagitta Frontier Services
 
-Event tags count as tags for Sagitta Frontier Services (ref)[https://boardgamegeek.com/thread/3154781/article/42964845#42964845]
+Event tags count as tags for Sagitta Frontier Services [ref](https://boardgamegeek.com/thread/3154781/article/42964845#42964845)
 
-Wild tags do not count for Sagitta Frontier Services. (ref)[https://boardgamegeek.com/thread/2031069/article/43202892#43202892]
+Wild tags do not count for Sagitta Frontier Services. [ref](https://boardgamegeek.com/thread/2031069/article/43202892#43202892)
