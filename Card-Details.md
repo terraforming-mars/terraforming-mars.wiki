@@ -40,3 +40,8 @@ This is a tricky card to understand, but it goes like this: you'll wind up placi
 
 This card has an extra action for turning 3 resource cubes into a TR. The reason for this seemingly obvious action is to account for the outside case that a player can't accord to raise their TR when playing Turmoil because the Reds are in power.
 
+## Sagitta Frontier Services
+
+Event tags count as tags for Sagitta Frontier Services (ref)[https://boardgamegeek.com/thread/3154781/article/42964845#42964845]
+
+Wild tags do not count for Sagitta Frontier Services. (ref)[https://boardgamegeek.com/thread/2031069/article/43202892#43202892]
