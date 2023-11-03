@@ -4,12 +4,14 @@ Designer: https://boardgamegeek.com/user/Eps01
 
 Status: [ _**In Development**_ | α | β | Available] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
 
-## Theme
-
 Terraforming Mars: Underworld is a fan-expansion that re-focuses the game on the main Mars
 board, by introducing a second layer of resources on it, buried deep beneath the surface. It also
 introduces a new resource: Corruption, which adds depth to corporate warfare, as well as to cards with
 negative score.
+
+## Theme
+
+This new expansion focuses on the Mars board and all of the riches hidden beneath its surface. Identify spaces on the board to find valuable underground resources, then Excavate them in your bid for victory. As a side benefit, the network of tunnels you’ll create is an ideal place for various shady activities, outside of UNMI’s prying sight. Use your connections with the criminal world to stave off assaults and act with impunity. But watch out! Get too corrupt too quickly, and you’ll find yourself on the receiving end of a Class-Action Lawsuit.
 
 # Details about status
 
