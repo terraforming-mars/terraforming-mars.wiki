@@ -1,3 +1,8 @@
+## 2023-10-07
+* Fix Nobel Prize prelude
+* Fix minor visualizations
+* Move Hellas steel bonus one space to the right.
+
 ## 2023-10-28
 * Update purge warning
 * [Ares] Fix case where Ares adjacencies incorrectly prevents playing tiles.
