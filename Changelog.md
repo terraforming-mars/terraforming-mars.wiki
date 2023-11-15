@@ -1,3 +1,9 @@
+## 2023-11-14
+* Japanese translation thanks to @fujiken0201 🙏 🎉
+* Text repair thanks to @JTBringe 🙏 🎉
+* New Global Event card rendering thanks to @ssimeonoff 🙏 🎉
+* Bonus time shown on settings page thanks to @ssimeonoff 🙏 🎉
+
 ## 2023-10-07
 * Fix Nobel Prize prelude
 * Fix minor visualizations
