@@ -1,6 +1,6 @@
 ## 2023-11-17
 * Make Astra Mechanica compatible with The Moon
-* Five more Underworld cards
+* Fix external reference to Sagitta
 
 ## 2023-11-14
 * Japanese translation thanks to @fujiken0201 🙏 🎉
