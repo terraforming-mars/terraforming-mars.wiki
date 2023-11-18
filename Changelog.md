@@ -1,3 +1,7 @@
+## 2023-11-17
+* Make Astra Mechanica compatible with The Moon
+* Five more Underworld cards
+
 ## 2023-11-14
 * Japanese translation thanks to @fujiken0201 🙏 🎉
 * Text repair thanks to @JTBringe 🙏 🎉
