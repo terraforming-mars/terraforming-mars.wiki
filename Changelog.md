@@ -1,3 +1,8 @@
+## 2023-11-21
+* [Prelude 2] Added logos for Prelude 2 cards.
+* [Turmoil] Visualization fixes for global events thanks to @Chemical! 🙏 🎉
+* [PF] Fix The New Space Race prelude
+
 ## 2023-11-17
 * Make Astra Mechanica compatible with The Moon
 * Fix external reference to Sagitta
