@@ -2,7 +2,7 @@
 
 Designer: https://boardgamegeek.com/user/Eps01
 
-Status: [ _**In Development**_ | α | β | Available] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
+Status: [ In Development | _**α - Alpha**_ | β | Available] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
 
 Terraforming Mars: Underworld is a fan-expansion that re-focuses the game on the main Mars
 board, by introducing a second layer of resources on it, buried deep beneath the surface. It also
@@ -18,5 +18,26 @@ This new expansion focuses on the Mars board and all of the riches hidden beneat
 The basic functionality is available, including
 * Identifying and excavating underground resources
 * Collecting corruption, using it to block damage, engage in Turmoil collusion, and end-game score bribing
-* About 1/3 of the project cards and most preludes.
-* No corporations, colonies, milestones, awards, or global events, or anything not mentioned.
+* 56 (of 90) Project cards, 6 (of 12) Corporations, 11 (of 15) Preludes.
+* No colonies, milestones, awards, global events, or anything not mentioned.
+
+## Cards unlikely to be implemented:
+
+### Project Cards
+* Corporate Theft
+* Friends in High Places
+* Mercenary Assault
+* Neutrinograph
+* Social Engineering
+* Thiolava Vents
+* Underground Research Center
+* Whales
+
+### Corporations
+* Ares Media. It's doable, but it's another "event cards are face up" corporation, and we don't need another one.
+
+### Preludes
+* Intellectual Property Theft
+
+### Colonies
+* Amalthea, Phobos, Oberon
