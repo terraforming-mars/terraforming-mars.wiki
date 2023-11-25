@@ -1,3 +1,6 @@
+## 2023-11-25
+* [Prelude 2]: Fix Summit Logistics
+
 ## 2023-11-21
 * [Prelude 2] Added logos for Prelude 2 cards.
 * [Turmoil] Visualization fixes for global events thanks to @Chemical! 🙏 🎉
