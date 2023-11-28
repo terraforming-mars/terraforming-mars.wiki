@@ -1,3 +1,6 @@
+## 2023-11-28
+* [Underworld]: Underworld now considered in alpha. Added 4 global events
+
 ## 2023-11-25
 * [Prelude 2]: Fix Summit Logistics
 
