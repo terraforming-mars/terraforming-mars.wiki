@@ -1,3 +1,9 @@
+## 2023-11-29
+* [Underworld]: Add 2 milestones, 2 awards, and the 5th global event.
+* [fan]: Make Urbanist compatible with Wetlands
+* [fan]: Make Red City and Hermetic Order of Mars compatible with the Amazonis Planitia blank space
+* Make Noctis City edge case work on maps without a Noctis City space.
+
 ## 2023-11-28
 * [Underworld]: Underworld now considered in alpha. Added 4 global events
 
