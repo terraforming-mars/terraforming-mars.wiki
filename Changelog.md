@@ -1,3 +1,7 @@
+## 2023-12-03
+* [Underworld] Four more cards, fixed Hired Raiders
+* i18-n and minor visual improvements thanks to @jtbinge 🙏 🎉
+
 ## 2023-11-29
 * [Underworld]: Add 2 milestones, 2 awards, and the 5th global event.
 * [fan]: Make Urbanist compatible with Wetlands
