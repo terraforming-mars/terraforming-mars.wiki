@@ -1,4 +1,7 @@
 ## 2023-12-03
+* [Promo] Winter promo Icy Impactors
+
+## 2023-12-03
 * [Underworld] Four more cards, fixed Hired Raiders
 * i18-n and minor visual improvements thanks to @jtbinge 🙏 🎉
 
