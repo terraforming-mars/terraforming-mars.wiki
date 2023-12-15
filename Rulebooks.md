@@ -1,5 +1,5 @@
 # Rulebooks
-* [Base game](https://www.fryxgames.se/TerraformingMars/TMRULESFINAL.pdf)
+* [Base game](https://fryxgames.se/wp-content/uploads/2023/04/TM_Rules_SWE.pdf)
 * [Hellas & Elysium](https://www.fryxgames.se/TerraformingMars/TM_HE_Rules.pdf)
 * [Venus Next](https://www.fryxgames.se/TerraformingMars/RulesExpansions/TM_VENUS_ENG_RULESi.pdf)
 * [Colonies](https://www.fryxgames.se/TerraformingMars/RulesExpansions/TM_COLONIES_ENG_RULESi.pdf)
