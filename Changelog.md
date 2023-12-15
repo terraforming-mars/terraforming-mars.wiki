@@ -1,3 +1,8 @@
+## 2023-12-15
+* Fix Icy Impactors
+* [Pathfinders] Correct granting bonus for Gagarin Mobile Base
+* CSS changes thanks to @ssimeonoff 🙏 🎉
+
 ## 2023-12-05
 * [Underworld] Four more project cards
 
