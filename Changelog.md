@@ -1,3 +1,10 @@
+## 2023-12-17
+* Minor fixes
+* [Underworld]: Make Expedition Vehicles compatible with The Moon.
+* [Prelude 2]: Make Spire Corp compatible with Merger.
+* [i18-n] German update thanks to @borbarad 🙏 🎉
+* Restore legacy behavior for UNMI and Pristar
+
 ## 2023-12-15
 * Fix Icy Impactors
 * [Pathfinders] Correct granting bonus for Gagarin Mobile Base
