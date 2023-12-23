@@ -1,3 +1,10 @@
+## 2023-12-23
+* [Underworld] Fix Earthquake Machine
+* [Promo] Fix what kind of card Henkei Genetics draws
+* [Underworld] Make Law Suit compatible wit Underworld Corruption
+* [Underworld] Fix viz with Mining Market Insider
+
+
 ## 2023-12-17
 * Minor fixes
 * [Underworld]: Make Expedition Vehicles compatible with The Moon.
