@@ -1,10 +1,10 @@
 # Rulebooks
 * [Base game](https://fryxgames.se/wp-content/uploads/2023/04/TM_Rules_SWE.pdf)
 * [Hellas & Elysium](https://www.fryxgames.se/TerraformingMars/TM_HE_Rules.pdf) [Currently broken]
-* [Venus Next](https://www.fryxgames.se/TerraformingMars/RulesExpansions/TM_VENUS_ENG_RULESi.pdf) [Currently broken]
-* [Colonies](https://www.fryxgames.se/TerraformingMars/RulesExpansions/TM_COLONIES_ENG_RULESi.pdf) [Currently broken]
-* [Turmoil](https://www.fryxgames.se/TerraformingMars/RulesExpansions/TM_TURMOIL_ENG_RULESi.pdf) [Currently broken]
-* [Prelude](https://cdn.1j1ju.com/medias/6e/a5/22-terraforming-mars-prelude-rulebook.pdf) [Currently broken]
+* [Venus Next](https://cdn.1j1ju.com/medias/6f/8f/c8-terraforming-mars-venus-next-rulebook.pdf)
+* [Colonies](https://cdn.1j1ju.com/medias/55/6a/42-terraforming-mars-colonies-rulebook.pdf)
+* [Turmoil](https://cdn.1j1ju.com/medias/45/35/b4-terraforming-mars-turmoil-rulebook.pdf)
+* [Prelude](https://cdn.1j1ju.com/medias/6e/a5/22-terraforming-mars-prelude-rulebook.pdf)
 
 # How to play the web app
 
