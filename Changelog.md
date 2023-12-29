@@ -1,3 +1,9 @@
+## 2023-12-29
+* [i18-n]: Bulgarian translation thanks to @SashoSpaiyski 🙏 🎉
+* [Promo]: Reorder Icy Impactors
+* [Underworld]: Further adjustments with Law Suit and Underworld.
+* [Pathfinders]: Make Survey Mission work with Hellas
+
 ## 2023-12-23
 * [Underworld] Fix Earthquake Machine
 * [Promo] Fix what kind of card Henkei Genetics draws
