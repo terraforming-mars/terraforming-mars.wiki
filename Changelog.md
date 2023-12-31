@@ -1,3 +1,6 @@
+## 2023-12-31
+* [Underworld] Underworld cards Investigative Journalism and Research & Development Hub
+
 ## 2023-12-29
 * [i18-n]: Bulgarian translation thanks to @SashoSpaiyski 🙏 🎉
 * [Promo]: Reorder Icy Impactors
