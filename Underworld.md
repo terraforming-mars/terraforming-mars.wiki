@@ -62,6 +62,5 @@ The basic functionality is available, including
 * Labor Trafficking
 * Monopoly
 * Patent Manipulation
-* Prospecting
 * Server Sabotage
 2. Clean up visualization of existing cards.
