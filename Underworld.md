@@ -46,3 +46,22 @@ The basic functionality is available, including
 
 ### Colonies
 * Amalthea, Phobos, Oberon
+
+## Work left until Beta
+1. Add (most of) these cards:
+* Aeron Genomics
+* Anubis Securities
+* Class Action Lawsuit
+* Cloud Vortex Outpost
+* Deepmining
+* Deepwater Dome
+* Demetron labs
+* Hectate Speditions
+* Induced Tremor
+* Keplertec
+* Labor Trafficking
+* Monopoly
+* Patent Manipulation
+* Prospecting
+* Server Sabotage
+2. Clean up visualization of existing cards.
