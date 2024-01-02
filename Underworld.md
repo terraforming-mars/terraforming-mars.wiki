@@ -51,7 +51,6 @@ The basic functionality is available, including
 1. Add (most of) these cards:
 * Anubis Securities
 * Class Action Lawsuit
-* Cloud Vortex Outpost
 * Deepmining
 * Deepwater Dome
 * Demetron labs
