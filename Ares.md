@@ -131,7 +131,9 @@ step for placing that tile.
 * `Mars First` from `Turmoil` has a ruling policy: When you place any tile on Mars, receive 1 steel. This applies to `Geological Survey`.
 * `Arctic Algae` says "When anyone places an ocean tile, gain 2 Plants." This applies to `Ecological Survey`.
 
-Both of these were confirmed by the expansion designer. But if someone else places an ocean, you only gain two points.
+Both of these were confirmed by the expansion designer. But if someone else places an ocean, you only gain two plants.
+
+* When cards describe 'tiles', hazards count. However, when cards describe an _empty area_, like `Hermetic Order of Mars`, hazards do not count.
 
 ## For UI designers
 
