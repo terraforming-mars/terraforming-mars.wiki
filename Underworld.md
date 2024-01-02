@@ -49,7 +49,6 @@ The basic functionality is available, including
 
 ## Work left until Beta
 1. Add (most of) these cards:
-* Aeron Genomics
 * Anubis Securities
 * Class Action Lawsuit
 * Cloud Vortex Outpost
