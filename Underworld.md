@@ -56,7 +56,6 @@ The basic functionality is available, including
 * Deepmining
 * Deepwater Dome
 * Demetron labs
-* Hectate Speditions
 * Induced Tremor
 * Keplertec
 * Labor Trafficking
