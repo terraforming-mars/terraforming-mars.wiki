@@ -1,3 +1,6 @@
+## 2024-01-02
+* [Underworld] Underworld corporations 1) Aeron Genomics and 2) Hectate Speditions, and 3) project card Prospecting.
+
 ## 2023-12-31
 * [Underworld] Underworld cards Investigative Journalism and Research & Development Hub
 
