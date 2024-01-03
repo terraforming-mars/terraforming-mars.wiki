@@ -52,7 +52,6 @@ The basic functionality is available, including
 * Anubis Securities
 * Class Action Lawsuit
 * Deepmining
-* Deepwater Dome
 * Demetron labs
 * Induced Tremor
 * Keplertec
