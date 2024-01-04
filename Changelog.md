@@ -1,3 +1,8 @@
+## 2024-01-03
+* [Underworld] New prelude Cloud Vortex Outpost
+* [Underworld] New prelude Deepwater Dome
+* [Promo / Fan] Fix compatibility between Amazonis Planitia and Hermetic Order of Mars
+
 ## 2024-01-02
 * [Underworld] Underworld corporations 1) Aeron Genomics and 2) Hectate Speditions, and 3) project card Prospecting.
 
