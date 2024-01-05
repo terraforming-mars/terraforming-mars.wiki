@@ -11,6 +11,18 @@ Typically you can't play a card because:
 2. The card requires placing a tile in a way that you may not achieve.
 3. You're playing with Turmoil, and the card grants you a TR bonus, but you don't have the money for it.
 
+## Why doesn't the log say that I got resources from an action?
+
+You probably did get the resources. The app doesn't log _everything_ that happens.
+
+Isn't that annoying? Yeah, it is.
+
+If we logged _everything_ a) the log would get harder to read and b) the app would be at higher risk of crashing. So for now some things just don't get logged.
+
+It's a bit awkward. We used to only log things that were special (e.g. we know that you got 1 heat production, you just played Micro Mills.) But we don't often know that your effect got you steel instead of titanium. Partly because code was different back then, and partly because we could run out of disk space of we logged everything.
+
+Redoing how we log might work. /shrug.
+
 ## Solo
 
 ### Why can't I place greeneries after my last generation?
