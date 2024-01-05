@@ -23,6 +23,14 @@ It's a bit awkward. We used to only log things that were special (e.g. we know t
 
 Redoing how we log might work. /shrug.
 
+## Why aren't tags on my event card taken into consideration?
+
+https://github.com/terraforming-mars/faq/wiki#do-tags-on-event-cards-have-any-effects
+
+In the physical game, event cards, once turned over, are out of play until the end of the game. The tags on those cards are used almost exclusively for discounts (e.g. the building tag for steel) or effects (e.g. earth tag discounts.) So event cards are almost exclusively ignored after they're played. Space events don't count for Toll Station, for instance. They don't count for milestones, and they don't count for awards, and their tags don't count for cards with VP per tag (e.g. Jovian events.)
+
+The only way they count after play is that their VP icons are counted.
+
 ## Solo
 
 ### Why can't I place greeneries after my last generation?
