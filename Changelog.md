@@ -1,3 +1,9 @@
+## 2024-01-06
+* [Underworld]: Clean up a lot of card viz
+* Make Comet for Venus compatible with Underworld
+* [Moon] Update Nanotech Industries and Darkside Observatory to work with newer cards.
+* [i18-n] German update thanks to @borbarad 🙏 🎉
+
 ## 2024-01-03
 * [Underworld] New prelude Cloud Vortex Outpost
 * [Underworld] New prelude Deepwater Dome
