@@ -1,3 +1,9 @@
+## 2024-01-08
+* [Starwars] Make Trade Embargo compatible with Titan Floating Launch Pad
+* [Prelude2/Pathfinders] Make Focused Organization compatible with Sol Bank
+* [i18-n] German update thanks to @borbarad 🙏 🎉
+* [Underworld] Correct erroneous text for Underground Shelters
+
 ## 2024-01-06
 * [Underworld]: Clean up a lot of card viz
 * Make Comet for Venus compatible with Underworld
