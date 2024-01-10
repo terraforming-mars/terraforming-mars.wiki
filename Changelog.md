@@ -1,3 +1,8 @@
+## 2024-01-09
+* [Underworld]: Fix Jenson Boyle text
+* [Prelude 2]: Add dedicated Prelude 2 icons
+* [Underworld]: Fix Earthquake Machine behavior
+
 ## 2024-01-08
 * [Starwars] Make Trade Embargo compatible with Titan Floating Launch Pad
 * [Prelude2/Pathfinders] Make Focused Organization compatible with Sol Bank
