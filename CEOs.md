@@ -13,7 +13,7 @@ Known Issues:
 
 ## What is it?
 
-CEOs is a fan-made expansion to Terraforming Mars which introduces the concept of "once per game" actions, which are often situationally strong. This fan expansion adds a number of unique CEO cards, each of which have a unique OPG action or effect.  The expansion is themed around internal politics, with various candidates jostling to become the CEO of your chosen corporation. 
+**CEOs** is a fan-made expansion to Terraforming Mars that introduces the concept of "Once Per Game" (OPG) actions, which are often situationally strong. This fan expansion adds several unique CEO cards, each with a unique OPG action or effect.  The expansion is themed around internal politics, with various candidates jostling to become the CEO of your chosen corporation. 
 
 # Rules
 
@@ -29,16 +29,20 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 <li> 36 new 'CEO' cards
 <ul>
 <li> 19 Base
-<li> 3 Venus
-<li> 3 Prelude
+<li> 4 Venus
+<li> 2 Prelude
 <li> 3 Turmoil
-<li> 4 Colonies
+<li> 3 Colonies
 <li> 2 Ares
 <li> 2 Moon
+<li> 1 Pathfinders
 </ul>
+<li> 1 new Prelude card
 </td>
 <td>
-<img src="ceo_example" width="225" height="300">
+[image](https://github.com/terraforming-mars/terraforming-mars/assets/2050250/0ca36637-6078-4692-9927-b50371a0e93e)
+![image](https://github.com/terraforming-mars/terraforming-mars/assets/2050250/798d34dd-a37a-4a22-9a4f-39801612864e)
+
 </td>
 </tr>
 </table>
