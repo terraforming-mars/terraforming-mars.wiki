@@ -40,9 +40,7 @@ At the start of each game, each player is dealt 3 CEO cards and chooses 1 to pla
 <li> 1 new Prelude card
 </td>
 <td>
-[image](https://github.com/terraforming-mars/terraforming-mars/assets/2050250/0ca36637-6078-4692-9927-b50371a0e93e)
-![image](https://github.com/terraforming-mars/terraforming-mars/assets/2050250/798d34dd-a37a-4a22-9a4f-39801612864e)
-
+<img src="https://github.com/terraforming-mars/terraforming-mars/assets/2050250/0ca36637-6078-4692-9927-b50371a0e93e" width="225" height="300">
 </td>
 </tr>
 </table>
