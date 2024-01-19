@@ -4,7 +4,7 @@
 - Instance type t2.medium. It might work with t2.small, I didn't try it, t2.micro too small to build TM successfully
 - As part of the creation process either configure keys for ssh so you can login and use the command line, or select one you already have
 - Add Inbound rule for port 8080 to the security group so players can access it
-- Install git, rvm, postgres client
+- Install git, rvm, node, postgres client
 - Clone the TM repo and follow the Local Setup instructions
 - Get the game running on the default database, troubleshoot any mistakes from above
 - Create RDS/Postgres instance
