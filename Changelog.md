@@ -1,3 +1,8 @@
+## 2024-01-21
+* Enable standard actions and standard projects as stall actions.
+* Don't allow Businessperson and Terran to be in the same set of milestones.
+* [Ares] Make Mars Nomads compatible with the Networker milestone
+
 ## 2024-01-09
 * [Underworld]: Fix Jenson Boyle text
 * [Prelude 2]: Add dedicated Prelude 2 icons
