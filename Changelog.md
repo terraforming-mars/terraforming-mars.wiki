@@ -1,5 +1,5 @@
 ## 2024-01-23
-* Warm the user when an action raises a global parameter that is already at its goal.
+* Warn the user when an action raises a global parameter that is already at its goal.
 * Warn the user when the only target of a production heist is themself.
 
 
