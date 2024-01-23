@@ -1,3 +1,8 @@
+## 2024-01-23
+* Warm the user when an action raises a global parameter that is already at its goal.
+* Warn the user when the only target of a production heist is themself.
+
+
 ## 2024-01-21
 * Enable standard actions and standard projects as stall actions.
 * Don't allow Businessperson and Terran to be in the same set of milestones.
