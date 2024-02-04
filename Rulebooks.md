@@ -1,6 +1,6 @@
 # Rulebooks
 * [Base game](https://fryxgames.se/wp-content/uploads/2023/04/TMRULESFINAL.pdf)
-* [Hellas & Elysium](https://www.fryxgames.se/TerraformingMars/TM_HE_Rules.pdf) [Currently broken]
+* [Hellas & Elysium](https://www.richardahart.com/wp-content/uploads/games/TerraformingMars/TerraformingMars-HellasAndElysium-Rules.pdf)
 * [Venus Next](https://cdn.1j1ju.com/medias/6f/8f/c8-terraforming-mars-venus-next-rulebook.pdf)
 * [Colonies](https://cdn.1j1ju.com/medias/55/6a/42-terraforming-mars-colonies-rulebook.pdf)
 * [Turmoil](https://cdn.1j1ju.com/medias/45/35/b4-terraforming-mars-turmoil-rulebook.pdf)
