@@ -31,9 +31,7 @@ In the physical game, event cards, once turned over, are out of play until the e
 
 The only way they count after play is that their VP icons are counted.
 
-## Solo
-
-### Why can't I place greeneries after my last generation?
+## Why can't I place greeneries after my last generation?
 
 In solo mode, victory is decided immediately at the end of the last generation. So for instance, if you are playing the standard solo game, you will **only** win if you have maximized all three global parameters **before** placing final greeneries. In fact, placing final greeneries in solo mode **does not raise the oxygen**. And so, you cannot use final greenery placement to turn a loss into a win.
 
@@ -59,3 +57,13 @@ Is it possible to extend the game by a day or two? Short answer is no.
 Longer answer? Well, anything is possible, but it's manual, difficult, and can put the server at risk. And that's intentional because then everybody would ask for an extension.
 
 Every once in a while we can look at storage and predict whether it's reasonable to add on a day. But we really don't want December 2022 all over again.
+
+## Why can I spend resources or money to raise global parameters that are already at their goal?
+
+Spending resources that would raise a global parameter are legal even after it's reached it's goal. From the rulebook:
+![image](https://github.com/terraforming-mars/terraforming-mars/assets/413481/14b11c58-9585-4f5a-a2bc-20168572da73)
+
+> When a global parameter has reached its goal, it can’t be raised any further, and so does not increase your
+TR. You may still play cards and actions that increase the parameter - just ignore that part of the effect.
+
+As to why, it's useful in hotly contested games when a player wants to take several actions in order undisturbed. If a player has spare heat (or gasp, spare money) raising the global parameter as an action lets them keep playing without having to pass. This is generally referred to as a "stall action."
