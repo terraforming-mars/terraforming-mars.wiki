@@ -61,6 +61,7 @@ Every once in a while we can look at storage and predict whether it's reasonable
 ## Why can I spend resources or money to raise global parameters that are already at their goal?
 
 Spending resources that would raise a global parameter are legal even after it's reached it's goal. From the rulebook:
+
 ![image](https://github.com/terraforming-mars/terraforming-mars/assets/413481/14b11c58-9585-4f5a-a2bc-20168572da73)
 
 > When a global parameter has reached its goal, it can’t be raised any further, and so does not increase your
