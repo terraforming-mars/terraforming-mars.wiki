@@ -59,11 +59,3 @@ Is it possible to extend the game by a day or two? Short answer is no.
 Longer answer? Well, anything is possible, but it's manual, difficult, and can put the server at risk. And that's intentional because then everybody would ask for an extension.
 
 Every once in a while we can look at storage and predict whether it's reasonable to add on a day. But we really don't want December 2022 all over again.
-
-## Why can I spend heat or take standard projects to raise global parameters after Mars is Terraformed?
-
-![image](https://github.com/terraforming-mars/terraforming-mars/assets/413481/50956185-9f75-463d-88f1-5fe2dec5883c)
-
-The rulebook says that you can take actions that raise global parameters even if they have no effect.
-
-So now that we understand that it's legal, why would anyone bother to do it? In a hotly contested game, sometimes you want to take actions just to delay your need to pass, allowing you to play a combination of actions undisturbed. If you have heat or money lying around doing nothing, players will use them for what is known as "stall actions." That's how you'll hear people describe them.
