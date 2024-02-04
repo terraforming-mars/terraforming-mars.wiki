@@ -1,3 +1,12 @@
+## 2024-02-04
+* [Community] Remove Venus First from new games. Pathfinders has an equivalent Venus First. Thank you, Community.
+* [Pathfinders] Make The New Space Race playable mid-game
+* [Underworld] Fix Aeron Genomics starting steel
+* [Underworld] Show Mars tags in player overview when Underworld is included but Pathfinders is not
+* [CEO, Underworld] Filter Underworld awards correctly in Asimov.
+* [Prelude 2] Fix icon in Nirgal Enterprises
+
+
 ## 2024-01-23
 * Warn the user when an action raises a global parameter that is already at its goal.
 * Warn the user when the only target of a production heist is themself.
