@@ -1,3 +1,7 @@
+## 2024-02-06
+* Minor bug fixes
+* [Underworld, Moon] Make Revolting Colonists compatible with Underworld.
+
 ## 2024-02-04
 * [Community] Remove Venus First from new games. Pathfinders has an equivalent Venus First. Thank you, Community.
 * [Pathfinders] Make The New Space Race playable mid-game
