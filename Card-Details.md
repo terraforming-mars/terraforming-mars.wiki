@@ -44,3 +44,9 @@ This card has an extra action for turning 3 resource cubes into a TR. The reason
 
 *  Event tags count as tags for Sagitta Frontier Services [ref](https://boardgamegeek.com/thread/3154781/article/42964845#42964845)
 *  Wild tags do not count for Sagitta Frontier Services. [ref](https://boardgamegeek.com/thread/2031069/article/43202892#43202892)
+
+## Price Wars
+
+Price Wars cannot be replayed by Odyssey or Playwrights. Once it is discarded, the effect ongoing effect is also removed from play. It is strange for an event to have a generational effect.
+
+That makes this card's interaction with Odyssey and Playwrights different from cards like Indentured Servants and Conscription, which have an additional effect after it is discarded. For the moment, rather than have bad effects, it's being considered not playable.
