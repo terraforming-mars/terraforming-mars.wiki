@@ -1,4 +1,9 @@
 ## 2024-02-06
+* [Promo] Fix icon for Kuiper Cooperative
+* [Underworld] Fix Price Wars. No more permanent steel/titanium bonuses for you.
+* [Underworld] Fix Plant Tax, which asks the wrong person to block.
+
+## 2024-02-06
 * Minor bug fixes
 * [Underworld, Moon] Make Revolting Colonists compatible with Underworld.
 
