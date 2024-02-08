@@ -40,6 +40,7 @@ The basic functionality is available, including
 
 ### Corporations
 * Ares Media. It's doable, but it's another "event cards are face up" corporation, and we don't need another one.
+* Demetron Labs. Complicated. Maybe it could be done.
 
 ### Preludes
 * Intellectual Property Theft
@@ -49,14 +50,13 @@ The basic functionality is available, including
 
 ## Work left until Beta
 1. Add (most of) these cards:
-* Anubis Securities
-* Class Action Lawsuit
-* Deepmining
-* Demetron labs
-* Induced Tremor
-* Keplertec
-* Labor Trafficking
-* Monopoly
-* Patent Manipulation
-* Server Sabotage
-2. Clean up visualization of existing cards.
+* Deepmining - #29 has behavior like mining area
+* Induced Tremor - # 70. Not so hard, really.
+* Class Action Lawsuit - #82 weird post-production phase behavior
+* Labor Trafficking - #14 tricky behavior for first standard project this gen
+* Monopoly - #65 - steal one unit of production from all players.
+* Patent Manipulation #26 - I guess it's doable.
+* Server Sabotage #47 - not so hard
+
+* Anubis Securities - corp with weird post-production phase behavior
+* Keplertec - Corp - it's doable.
