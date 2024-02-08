@@ -57,6 +57,5 @@ The basic functionality is available, including
 * Monopoly - #65 - steal one unit of production from all players.
 * Patent Manipulation #26 - I guess it's doable.
 * Server Sabotage #47 - not so hard
-
 * Anubis Securities - corp with weird post-production phase behavior
 * Keplertec - Corp - it's doable.
