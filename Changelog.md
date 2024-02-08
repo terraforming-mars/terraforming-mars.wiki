@@ -1,3 +1,8 @@
+## 2024-02-07
+* [Underworld] Make Price Wars work with Astra Mechanica (and not with Playwrights & Odyssey)
+* Add a warning when a prelude will fizzle.
+* [Moon] Make Road Piracy compatible with Pathfinders.
+
 ## 2024-02-06
 * [Promo] Fix icon for Kuiper Cooperative
 * [Underworld] Fix Price Wars. No more permanent steel/titanium bonuses for you.
