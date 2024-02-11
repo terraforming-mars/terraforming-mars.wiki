@@ -1,3 +1,10 @@
+## 2024-02-11
+* Add and remove some logging
+* [Moon] Fix moon global parameter warnings
+* [Pathfinders] Fix available tags for Public Sponsored Grant
+* [Turmoil] Show warnings when paying for projects when Reds are in power.
+* [Promo] Make Recyclon compatible with Merger
+
 ## 2024-02-07
 * [Underworld] Make Price Wars work with Astra Mechanica (and not with Playwrights & Odyssey)
 * Add a warning when a prelude will fizzle.
