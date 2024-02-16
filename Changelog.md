@@ -1,3 +1,7 @@
+## 2024-02-16
+* Show fewer out-of-place warnings with preludes and production removal
+* Improve how Self-Replicating Robots cards are seen.
+
 ## 2024-02-15
 * [Underworld] Fix name and behavior for Hecate Speditions
 * [Underworld] Fix corruption management when removing resources
