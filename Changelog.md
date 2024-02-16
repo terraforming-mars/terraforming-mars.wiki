@@ -1,3 +1,8 @@
+## 2024-02-15
+* [Underworld] Fix name and behavior for Hecate Speditions
+* [Underworld] Fix corruption management when removing resources
+* Skip the 'spend heat' action if the heat is already at its goal
+
 ## 2024-02-11
 * Add and remove some logging
 * [Moon] Fix moon global parameter warnings
