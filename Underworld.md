@@ -55,7 +55,6 @@ The basic functionality is available, including
 * Class Action Lawsuit - #82 weird post-production phase behavior
 * Labor Trafficking - #14 tricky behavior for first standard project this gen
 * Monopoly - #65 - steal one unit of production from all players.
-* Patent Manipulation #26 - I guess it's doable.
 * Server Sabotage #47 - not so hard
 * Anubis Securities - corp with weird post-production phase behavior
 * Keplertec - Corp - it's doable.
