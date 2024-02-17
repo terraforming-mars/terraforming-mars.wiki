@@ -1,3 +1,8 @@
+## 2024-02-17
+* [Promo] Fix Astra Mechanica
+* [Underworld] Add card Patent Manipulation
+
+
 ## 2024-02-16
 * Show fewer out-of-place warnings with preludes and production removal
 * Improve how Self-Replicating Robots cards are seen.
