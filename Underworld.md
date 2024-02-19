@@ -54,4 +54,3 @@ The basic functionality is available, including
 * Class Action Lawsuit - #82 weird post-production phase behavior
 * Labor Trafficking - #14 tricky behavior for first standard project this gen
 * Monopoly - #65 - steal one unit of production from all players.
-* Anubis Securities - corp with weird post-production phase behavior
