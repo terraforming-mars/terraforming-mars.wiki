@@ -50,7 +50,6 @@ The basic functionality is available, including
 
 ## Work left until Beta
 1. Add (most of) these cards:
-* Deepmining - #29 has behavior like mining area
 * Class Action Lawsuit - #82 weird post-production phase behavior
 * Labor Trafficking - #14 tricky behavior for first standard project this gen
 * Monopoly - #65 - steal one unit of production from all players.
