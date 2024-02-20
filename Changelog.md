@@ -1,3 +1,13 @@
+## 2024-02-19
+* Make Aridor compatible with Merger
+* Fix Merger UI regression; don't allow unplayable cards to be selected
+* Show the two-corp Merger variant in the game settings
+* [i18-n] More Russian translations thanks to @alrusdi! 🙏 🎉
+* [Underworld] Underworld corp Keplertec
+* [Underworld] Underworld corp Anubis Securities
+* [Underworld] Nerf Patent Manipulation when used with Astra Mechanica
+* [Underworld, Moon] Make Road Piracy compatible with Underworld blocking
+
 ## 2024-02-17
 * [Promo] Fix Astra Mechanica
 * [Underworld] Add cards Patent Manipulation, Induced Tremors, Server Sabotage
