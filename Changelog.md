@@ -1,3 +1,7 @@
+## 2024-02-20
+* Minor log cleanup
+* [Underworld]: Underworld card Deepmining
+
 ## 2024-02-19
 * Make Aridor compatible with Merger
 * Fix Merger UI regression; don't allow unplayable cards to be selected
