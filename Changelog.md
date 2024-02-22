@@ -1,3 +1,10 @@
+## 2024-02-21
+* Minor viz and logging updates
+* Tighten up Astra Mechanica and Patent Manipulation to prevent some breaking behaviors.
+* [Underworld] New cards, Monopoly, Labor Trafficking, and Underworld-custom Standard Technology.
+* [Underworld] Underworld is now in Beta.
+* [i18-n] More German translations thanks to @borbarad! 🙏 🎉
+
 ## 2024-02-20
 * Minor log cleanup
 * [Underworld]: Underworld card Deepmining
