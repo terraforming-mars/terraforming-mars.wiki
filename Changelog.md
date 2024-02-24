@@ -1,3 +1,8 @@
+## 2024-02-23
+* [Underworld] Fix viz for Deepmining, Anubis Securities, Keplertec
+* [Underworld] Fix big bug in Keplertec
+* [Underworld] Add card Corporate Theft
+
 ## 2024-02-21
 * Minor viz and logging updates
 * Tighten up Astra Mechanica and Patent Manipulation to prevent some breaking behaviors.
