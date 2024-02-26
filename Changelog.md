@@ -1,3 +1,7 @@
+## 2024-02-25
+* [Underworld] Fix Deepmining behavior
+* [Underworld] Make Ants and Predators compatible with Underworld
+
 ## 2024-02-23
 * [Underworld] Fix viz for Deepmining, Anubis Securities, Keplertec
 * [Underworld] Fix big bug in Keplertec
