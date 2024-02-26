@@ -1,3 +1,9 @@
+## 2024-02-26
+* [Underworld] Remove updated Standard Technology AGAIN, sorry.
+* [Underworld] New card Reckless Detonation
+* [Venus] Forced Precipitation's action may also be activated after the Venus scale has reached its goal
+* [Underworld] Lots of card viz updates, and minor card updates
+
 ## 2024-02-25
 * [Underworld] Fix Deepmining behavior
 * [Underworld] Make Ants and Predators compatible with Underworld
