@@ -1,3 +1,9 @@
+## 2024-02-27
+* [Underworld] new card Friends in High Places
+* [Underworld] new card Friends in Neutrinograph
+* [Underworld] new card Friends in Whales
+* [Underworld] conform to the rule that a player can spend corruption to block their own attacks
+
 ## 2024-02-26
 * [Underworld] Remove updated Standard Technology AGAIN, sorry.
 * [Underworld] New card Reckless Detonation
