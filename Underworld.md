@@ -30,17 +30,13 @@ The basic functionality is available, including
 
 ### Project Cards
 * Corporate Theft
-* Friends in High Places
 * Mercenary Assault
-* Neutrinograph
 * Social Engineering
 * Thiolava Vents
 * Underground Research Center
-* Whales
 
 ### Corporations
 * Ares Media. It's doable, but it's another "event cards are face up" corporation, and we don't need another one.
-* Demetron Labs. Complicated. Maybe it could be done.
 
 ### Preludes
 * Intellectual Property Theft
