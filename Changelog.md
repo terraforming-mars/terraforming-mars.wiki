@@ -1,3 +1,9 @@
+## 2024-02-28
+* [Underworld] Fixed log messages, with help from @borbarad! 🙏 🎉
+* [Pathfinders] Make Public Sponsored Grants compatible with Underworld
+* [Underworld] Resolve card typos and visualizations
+* [Underworld] new card Star Vegas
+
 ## 2024-02-27
 * [Underworld] new card Friends in High Places
 * [Underworld] new card Neutrinograph
