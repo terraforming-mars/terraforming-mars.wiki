@@ -18,9 +18,9 @@ This new expansion focuses on the Mars board and all of the riches hidden beneat
 The basic functionality is available, including
 * Identifying and excavating underground resources
 * Collecting corruption, using it to block damage, engage in Turmoil collusion, and end-game score bribing
-* 60 project cards (of 90)
-* 6 corporations (of 12)
-* 11 preludes (of 15)
+* 82 project cards (of 90)
+* 10 corporations (of 12)
+* 14 preludes (of 15)
 * 5 global events
 * 2 awards
 * 2 milestones
