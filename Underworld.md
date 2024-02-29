@@ -27,19 +27,14 @@ The basic functionality is available, including
 * No colonies or anything not mentioned.
 
 ## Cards unlikely to be implemented:
+* **U12: Social Engineering** - Using another player's action crosses too many issues.
+* **[Corp] Ares Media.** It's doable, but it's another "event cards are face up" corporation, but we don't need another one.
+* [**Prelude] Intellectual Property Theft** - Copying another player's face-up Prelude might clash with Prelude 2. _Maybe_ it can be literally duplicated in an online format, but that also leads to issues not worth chasing down for one card.
+* **[Colonies] Amalthea, Phobos, Oberon** They all seem kinda OP, don't they?
 
-### Project Cards
-* Corporate Theft
-* Mercenary Assault
-* Social Engineering
-* Thiolava Vents
-* Underground Research Center
-
-### Corporations
-* Ares Media. It's doable, but it's another "event cards are face up" corporation, and we don't need another one.
-
-### Preludes
-* Intellectual Property Theft
-
-### Colonies
-* Amalthea, Phobos, Oberon
+### Pending
+* U05 Gaia City
+* U82 Class Action Lawsuit
+* U83 Mercenary Assault
+* U86 Media Frenzy - though the only person so far that seems to think this card makes sense is the designer.
+* Replacement Standard Technology
