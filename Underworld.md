@@ -38,3 +38,4 @@ The basic functionality is available, including
 * U83 Mercenary Assault
 * U86 Media Frenzy - though the only person so far that seems to think this card makes sense is the designer.
 * Replacement Standard Technology
+* Corp Demetron Labs
