@@ -1,3 +1,9 @@
+## 2024-02-29
+* [Underworld] new card Thiolava Vents
+* [Underworld] new card Guerilla Ecologists
+* [Underworld] new card Underground Research Center
+* [Underworld] Fix payment regression with Friends in High Places
+
 ## 2024-02-28
 * [Underworld] Fixed log messages, with help from @borbarad! 🙏 🎉
 * [Pathfinders] Make Public Sponsored Grants compatible with Underworld
