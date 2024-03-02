@@ -1,3 +1,7 @@
+## 2024-03-02
+* [Underworld] new card Gaia City
+* [Community] removed Venus First prelude (which is replaced by the same one in Pathfinders)
+
 ## 2024-03-01
 * [Underworld] New corp Demetron Labs
 
