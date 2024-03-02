@@ -33,7 +33,6 @@ The basic functionality is available, including
 * **[Colonies] Amalthea, Phobos, Oberon** They all seem kinda OP, don't they?
 
 ### Pending
-* U05 Gaia City
 * U82 Class Action Lawsuit
 * U83 Mercenary Assault
 * U86 Media Frenzy - though the only person so far that seems to think this card makes sense is the designer.
