@@ -19,7 +19,7 @@ The basic functionality is available, including
 * Identifying and excavating underground resources
 * Collecting corruption, using it to block damage, engage in Turmoil collusion, and end-game score bribing
 * 85 project cards (of 90)
-* 10 corporations (of 12)
+* 11 corporations (of 12)
 * 14 preludes (of 15)
 * 5 global events
 * 2 awards
@@ -38,4 +38,3 @@ The basic functionality is available, including
 * U83 Mercenary Assault
 * U86 Media Frenzy - though the only person so far that seems to think this card makes sense is the designer.
 * Replacement Standard Technology
-* Corp Demetron Labs
