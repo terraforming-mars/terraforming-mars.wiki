@@ -1,3 +1,6 @@
+## 2024-03-04
+* Make Soil Enrichment compatible with Psychophriles
+
 ## 2024-03-02
 * [Underworld] new card Gaia City
 * [Community] removed Venus First prelude (which is replaced by the same one in Pathfinders)
