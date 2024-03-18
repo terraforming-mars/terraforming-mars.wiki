@@ -48,7 +48,7 @@ Replace `de` with your new locale.
 
 UI changes are also necessary: Change [`src/common/constants.ts`]() including references to the new languages in `ALL_LANGUAGES` and `LANGUAGES`
 
-Finally, add an entry to [`src/styles/language_icon.less`](https://github.com/terraforming-mars/terraforming-mars/blob/main/src/styles/language_icon.less). The trick is to find a value for `background-position` that references the correct flag. This is a pain.
+Finally, add an entry to [`src/styles/language_icon.less`](https://github.com/terraforming-mars/terraforming-mars/blob/main/src/styles/language_icon.less). The trick is to find a value for `background-position` that references the correct flag. This is a pain. If you don't know what you're doing, ask for help.
 
 ## Language Hacks CSS
 
