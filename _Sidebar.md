@@ -28,7 +28,7 @@
 * **[[Adding New Cards]]**
 * **[[Working with VSCode]]**
 * **[[Postgres Notes]]**
-* **[[Translating]]**
+* **[[Translations]]**
 
 **Other**
 * **[[About game correctness]]**
