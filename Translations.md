@@ -53,3 +53,7 @@ Finally, add an entry to [`src/styles/language_icon.less`](https://github.com/te
 ## Language Hacks CSS
 
 There's a file called [`src/styles/language_hacks.less`](https://github.com/terraforming-mars/terraforming-mars/blob/main/src/styles/language_hacks.less) that includes language-specific CSS changes. I don't know much about how that works, but have at it. There's a risk these are brittle changes.
+
+![image](https://github.com/terraforming-mars/terraforming-mars/assets/413481/d5e48ae6-cf5e-4b8f-9f83-0e8f2d9e496d)
+
+For example, somebody did some nice work lining up Birds to appear on the next to the VP count. Updates to how we render cards changed how visible they are.
