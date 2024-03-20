@@ -1,3 +1,10 @@
+## 2024-03-20
+* Remove extraneous logging in Spire
+* Make Mars Nomads compatible with Hellas and Vastitas Borealis
+* Remove events from Warmonger award.
+* [Star Wars, Moon] Make Huygens Observatory and Darkside Smugglers Union compatible with Trade Embargo
+* [Underworld] Visualization updates, and minor bug fixes with Star Vegas, Private Investigator, Neutrinograph
+
 ## 2024-03-04
 * Make Soil Enrichment compatible with Psychophriles
 
