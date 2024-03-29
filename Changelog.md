@@ -1,3 +1,8 @@
+## 2024-03-28
+* Draw missing guideline in Terra Cimmeria
+* Fixed JP translation, thanks to @unihedro! 🙏 🎉
+* [Pathfinders] Fix Huygens, Terraforming Robots, Public Sponsored Grants, Space Debris Cleaning Operation, Dust Storm.
+
 ## 2024-03-20
 * Remove extraneous logging in Spire
 * Make Mars Nomads compatible with Hellas and Vastitas Borealis
