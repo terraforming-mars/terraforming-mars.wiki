@@ -1,4 +1,4 @@
-## 2024-04-1
+## 2024-04-01
 * [Moon] Add project card Hostile Takeover
 * [Moon] Make Lunar Mine Urbanization compatible with Small Duty Rovers
 * [Moon] Make Luna Ecumenopolis compatible with Subterranean Habitats
