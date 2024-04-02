@@ -1,3 +1,11 @@
+## 2024-04-1
+* [Moon] Add project card Hostile Takeover
+* [Moon] Make Lunar Mine Urbanization compatible with Small Duty Rovers
+* [Moon] Make Luna Ecumenopolis compatible with Subterranean Habitats
+* [Turmoil] Fix areas where reds costs were inconsistent.
+* [Underworld] Make Whales compatible with the Underworld ocean bonus.
+* [Pathfinders] Make Public Sponsored Grant work with event tags.
+
 ## 2024-03-28
 * Draw missing guideline in Terra Cimmeria
 * Fixed JP translation, thanks to @unihedro! 🙏 🎉
