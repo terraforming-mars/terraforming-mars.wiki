@@ -58,3 +58,12 @@ Philares's effect does not trigger when tiles are placed on The Moon. This is an
 ## Mining Guild
 
 Mining Guild's effect does not trigger when tiles are placed on The Moon. This is an intentional decision to prevent it from being overpowered.
+
+## Astra Mechanica
+
+Fan expansion note: You may not choose cards that return cards to your hand.
+
+## Floyd Continuum
+
+Fan expansion note: This will apply to Venus but not The Moon.
+
