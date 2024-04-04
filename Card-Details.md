@@ -50,3 +50,11 @@ This card has an extra action for turning 3 resource cubes into a TR. The reason
 Price Wars cannot be replayed by Odyssey or Playwrights. Once it is discarded, the effect ongoing effect is also removed from play. It is strange for an event to have a generational effect.
 
 That makes this card's interaction with Odyssey and Playwrights different from cards like Indentured Servants and Conscription, which have an additional effect after it is discarded. For the moment, rather than have bad effects, it's being considered not playable.
+
+## Philares
+
+Philares's effect does not trigger when tiles are placed on The Moon. This is an intentional decision to prevent it from being overpowered.
+
+## Mining Guild
+
+Mining Guild's effect does not trigger when tiles are placed on The Moon. This is an intentional decision to prevent it from being overpowered.
