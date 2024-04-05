@@ -23,4 +23,4 @@
 ![vastitas-borealis](https://user-images.githubusercontent.com/413481/178087325-160e06f4-4cc7-41be-9177-0d6494c04e23.png)
 
 ## Utopia Planitia[](utopia%20planitia)
-![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/8af4d166-a183-4caa-82d4-729cd03b980d)
+![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/3b602736-436f-470f-bcf2-53b5dbbb362c)
