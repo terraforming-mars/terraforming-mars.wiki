@@ -1,3 +1,11 @@
+## 2024-04-6
+* Official "Fan" maps Utopia Planitia and Vastitas Borealis (referred here as Vastitas Borealis Novus)
+* New visual indicator for cards with special notes
+* Update Mars Nomads compatibility with Philares, Land Claim, and Mining Guild.
+* Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
+* Additional German translation thanks to @borbarad! 🙏 🎉
+* New feature! Include specific project cards thanks to @rvangrinsven! 🙏 🎉
+
 ## 2024-04-01
 * [Moon] Add project card Hostile Takeover
 * [Moon] Make Lunar Mine Urbanization compatible with Small Duty Rovers
