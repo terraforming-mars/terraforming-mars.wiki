@@ -1,4 +1,4 @@
-## 2024-04-6
+## 2024-04-06
 * Official "Fan" maps Utopia Planitia and Vastitas Borealis (referred here as Vastitas Borealis Novus)
 * New visual indicator for cards with special notes
 * Update Mars Nomads compatibility with Philares, Land Claim, and Mining Guild.
