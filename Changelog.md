@@ -2,7 +2,7 @@
 * Fix Vastitas Borealis Novus placement rules
 * Fix Warmonger
 * Aeron Genomics is supposed to pay for its action
-* Don't log user errors from palyer input.
+* Don't log user errors from player input.
 
 ## 2024-04-06
 * Official "Fan" maps Utopia Planitia and Vastitas Borealis (referred here as Vastitas Borealis Novus)
