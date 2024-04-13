@@ -1,3 +1,11 @@
+## 2024-04-13
+* Temporarily disable "include new cards" feature.
+* Fix issue where standard projects were over-discounted
+* (Experimental UI only) change how to render used action cards.
+* Fix how boards are randomized.
+* Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
+* New promo City Park
+
 ## 2024-04-07
 * Fix Vastitas Borealis Novus placement rules
 * Fix Warmonger
