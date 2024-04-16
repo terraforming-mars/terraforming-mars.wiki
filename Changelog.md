@@ -1,3 +1,10 @@
+## 2024-04-16
+* Additional Italian translations thanks to @RiccardoIanniello! 🙏 🎉
+* [Moon] Subterranean Habitats does not apply to Momentum Vitrium.
+* New fan board Terra Cimmeria Novus.
+* Clean up board visualization a bit
+* Fix minor regression when shuffling on Terra Cimmeria
+
 ## 2024-04-13
 * Temporarily disable "include new cards" feature.
 * Fix issue where standard projects were over-discounted
