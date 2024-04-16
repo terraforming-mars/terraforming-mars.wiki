@@ -42,7 +42,7 @@ with
 
 `find src/locales/de -type f | xargs sed -i "s/: *\".*\",/: \"\",/"`
 
-Replace `de` with your new locale. (**NOTE** choose a locale from the [ISO 639 standard](https://www.iso.org/iso-639-language-code)
+Replace `de` with your new locale. (NOTE choose a locale from the [ISO 639 standard](https://www.iso.org/iso-639-language-code)
 
 ### Code changes
 
