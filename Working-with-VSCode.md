@@ -23,7 +23,7 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   "cwd":"${workspaceRoot}",
   "runtimeExecutable":"${workspaceRoot}/node_modules/.bin/ts-node-dev",
   "args":[
-      "${workspaceRoot}/src/server.ts"
+      "${workspaceRoot}/src/server/server.ts"
   ],
   "restart":true,
   "sourceMaps": true,
@@ -73,7 +73,7 @@ This assumes you already have VSCode set up.
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "program": "${workspaceFolder}/build/src/server.js",
+            "program": "${workspaceFolder}/build/src/server/server.js",
         },
         {
             "type": "node",
