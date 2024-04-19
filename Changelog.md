@@ -1,3 +1,12 @@
+## 2024-04-18
+* Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
+* [Underworld] Make Secret Labs compatible with Whales
+* [Pathfinders] Make Ambient compatible with Helion and Reds
+* Restore the "include new cards" feature
+* New language: Norwegian, thanks to  @jtbringe! 🙏 🎉
+* [Underworld] Fix Anubis Securities
+* [Colonies] Make Pluto compatible with Research Colony and Space Port Colony.
+
 ## 2024-04-16
 * Additional Italian translations thanks to @RiccardoIanniello! 🙏 🎉
 * [Moon] Subterranean Habitats does not apply to Momentum Vitrium.
