@@ -1,3 +1,13 @@
+## 2024-04-23
+* Additional Polish translation thanks to @ololuki! 🙏 🎉
+* Additional Norwegian translation thanks to @jtbringe! 🙏 🎉
+* Update Ecology Experts text to match official card
+* Fix some minor card visualization issues.
+* [fan] Fixed how Odyssey interacts with Milestones thanks to @ryyoku! 🙏 🎉 and @riccardolanniello! 🙏 🎉
+* Change action priorities to make Robotic Workforce and Mars University make sensible decisions in edge cases
+* Fix documentation thanks to @ololuki! 🙏 🎉
+* [fan] Fix how Seismic Productions counts tiles
+
 ## 2024-04-18
 * Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
 * [Underworld] Make Secret Labs compatible with Whales
