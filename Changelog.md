@@ -1,3 +1,8 @@
+## 2024-04-24
+* [Prelude2] 3 new Prelude 2 cards
+* Minor bug fixes
+* Bug fixes thanks to @riccardolanniello! 🙏 🎉
+
 ## 2024-04-23
 * Additional Polish translation thanks to @ololuki! 🙏 🎉
 * Additional Norwegian translation thanks to @jtbringe! 🙏 🎉
