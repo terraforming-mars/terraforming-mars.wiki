@@ -1,3 +1,9 @@
+## 2024-04-25
+* [Prelude 2] Fix Corridors of Power
+* [Prelude 2] New card Atmostpheric Enhancers
+* Clean up text for City Park
+* Additional German translation thanks to @borbarad! 🙏 🎉
+
 ## 2024-04-24
 * [Prelude2] 3 new Prelude 2 cards
 * Minor bug fixes
