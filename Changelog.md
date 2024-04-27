@@ -1,3 +1,8 @@
+## 2024-04-27 (b)
+* [Underworld] Mark Underworld as GA
+* [Prelude 2] Fix Atmospheric Enhancers
+* Minor viz
+
 ## 2024-04-27
 * [Prelude 2]: 2 more cards, GHG Shipment and Sponsoring Nation.
 * [Moon] Moon board spaces can now be randomized thanks to @riccardolanniello! 🙏 🎉
