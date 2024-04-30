@@ -1,3 +1,9 @@
+## 2024-04-30
+* Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
+* Additional German translation thanks to @borbarad! 🙏 🎉
+* Update some viz and images thanks to @borbarad! 🙏 🎉
+* Make Kaguya Tech compatible with Hellas' ocean bonus.
+
 ## 2024-04-27 (b)
 * [Underworld] Mark Underworld as GA
 * [Prelude 2] Fix Atmospheric Enhancers
