@@ -1,3 +1,7 @@
+##  2024-05-03
+* Initial draft can now exclude the prelude draft
+* Fix embarrassing issue with SRR cards with resources. Thanks, @ryoku! 🙏 🎉
+
 ## 2024-04-30
 * Additional Japanese translation thanks to @nasubi-land! 🙏 🎉
 * Additional German translation thanks to @borbarad! 🙏 🎉
