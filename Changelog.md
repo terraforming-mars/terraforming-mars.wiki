@@ -1,3 +1,6 @@
+## 2024-05-07
+* [Underworld] Friends in High Places has been repaired, thanks to @RiccardoIanniello!
+
 ##  2024-05-03
 * Initial draft can now exclude the prelude draft
 * Fix embarrassing issue with SRR cards with resources. Thanks, @ryoku! 🙏 🎉
