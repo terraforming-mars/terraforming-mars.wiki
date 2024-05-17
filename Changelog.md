@@ -1,3 +1,11 @@
+## 2024-05-17
+* Fix Arcadian Communities regression
+* [Moon] Make Hostile Takeover work with habitats in space
+* Make New Partner compatible with Double Down
+* Fix milestone award selection when selecting the new fan maps
+* [Underworld] Fix bug with Cloud Vortex Outpost
+* Update card visualizations, superscript resources.
+
 ## 2024-05-07
 * [Underworld] Friends in High Places has been repaired, thanks to @RiccardoIanniello!
 
