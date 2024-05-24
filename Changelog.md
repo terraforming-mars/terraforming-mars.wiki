@@ -1,3 +1,6 @@
+## 2024-05-24
+* New language: Ukranian :ukraine: thanks to Waldemar148! 🙏 🎉
+
 ## 2024-05-17
 * Fix Arcadian Communities regression
 * [Moon] Make Hostile Takeover work with habitats in space
