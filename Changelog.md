@@ -1,3 +1,11 @@
+## 2024-06-02
+* Fix Mars Maths drafting regression
+* Additional Korean translations thanks to @derornos! 🙏 🎉
+* Fix temperature cost for Vastitas Borealis
+* Fix temperature cost for Vastitas Borealis Novus
+* New promo card Supermarkets
+* First implementation of automatically passing.
+
 ## 2024-05-24
 * New language: Ukranian :ukraine: thanks to Waldemar148! 🙏 🎉
 
