@@ -1,3 +1,8 @@
+## 2024-06-03
+* Pathfinders corporation Mars Frontier Alliance thanks to @ryoku!
+* Minor fix to Prelude 2 card Cloud Tourism.
+* Fix draft ordering. I think this is the last one.
+
 ## 2024-06-02
 * Fix Mars Maths drafting regression
 * Additional Korean translations thanks to @derornos! 🙏 🎉
