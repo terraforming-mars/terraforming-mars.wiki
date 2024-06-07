@@ -1,3 +1,9 @@
+## 2024-06-06
+* Additional Korean translations thanks to @derornos! 🙏 🎉
+* Additional Japanese translations thanks to @nasubi-land! 🙏 🎉
+* Fix resource rendering for payments
+* Automatically select Prelude when selecting Prelude 2
+
 ## 2024-06-03
 * Pathfinders corporation Mars Frontier Alliance thanks to @ryoku!
 * Minor fix to Prelude 2 card Cloud Tourism.
