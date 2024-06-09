@@ -9,6 +9,8 @@
 * Prelude
 * Colonies
 * Turmoil
+* Prelude 2
+
 ### Promo Cards
 Adds all official promo cards to the game. Includes:
 * [Small Asteroid](https://boardgamegeek.com/boardgame/202825/terraforming-mars-small-asteroid-promo-card)
@@ -89,5 +91,12 @@ Provides a new Air Scrapping standard project and resource bounses on the higher
 
 ### Moon Terraforming
 Require Moon track to be completed to trigger game end.
+
 ### Moon Standard Project Variant
-Moon standard projects are now also available without steel and titanium, at a slightly raised cost.
+
+![image](https://github.com/terraforming-mars/terraforming-mars/assets/413481/9f964ac0-6581-45f1-bab3-15a93ce148aa)
+
+There are two Moon standard project variants. Each raise the cost by 1 MC.
+
+Variant 1 lets you spend more steel and titanium at its normal rate. This favors players who have more steel and titanium than they can use.
+Variant 2 lets you pay for the standard project without alloys. This favors players who have a lack of steel or titanium.
