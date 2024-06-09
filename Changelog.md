@@ -1,3 +1,8 @@
+## 2024-06-09
+* Fix small bug with HE3 Production Quotas
+* Minor visualization improvement for the translation widgets
+* Add Ares-compatible corps Eris and Athena from tfm-community
+
 ## 2024-06-06
 * Additional Korean translations thanks to @derornos! 🙏 🎉
 * Additional Japanese translations thanks to @nasubi-land! 🙏 🎉
