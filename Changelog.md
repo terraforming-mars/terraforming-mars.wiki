@@ -1,3 +1,7 @@
+## 2024-06-12
+* Add the additional Moon Standard Project Variant
+* Add Deimos, the Fan Ares colony
+
 ## 2024-06-09
 * Fix small bug with HE3 Production Quotas
 * Minor visualization improvement for the translation widgets
