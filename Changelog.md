@@ -1,3 +1,8 @@
+## 2024-06-20
+* Make autopass experimental
+* Reorder actions on some of the newer cards
+* Fix bug in Neil CEO
+
 ## 2024-06-12
 * Add the additional Moon Standard Project Variant
 * Add Deimos, the Fan Ares colony
