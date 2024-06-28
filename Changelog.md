@@ -1,3 +1,9 @@
+## 2024-06-27
+* Make Reckless Detonation effects blockable
+* Make Rey Skywalker compatible with Ares hazards
+* Nerf Luna Senate
+* Make Lava Tub settlement compatible with Utopia Planitia
+
 ## 2024-06-20
 * Make autopass experimental
 * Reorder actions on some of the newer cards
