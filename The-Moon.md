@@ -154,6 +154,8 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 *  Philares and Mining Guild do not trigger when tiles are placed on the moon.
    This is an intentional decision to prevent them from being overpowered.
 
+* Most places where an effect is triggered by a global parameter also applies to The Moon, in the same way it applies to Venus. If you see a case where the text does not match this statement, please [open an issue](https://github.com/terraforming-mars/terraforming-mars/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=) .
+
 ## Differences from the designer's original intent
 
 This expansion has its variants out on the web. The designer started with a much smaller map and only 50 cards. There are some minor changes on the project cards, and some of the milestones were tweaked (because we're using a larger Moon map and more project cards.)
@@ -161,6 +163,8 @@ This expansion has its variants out on the web. The designer started with a much
 The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of the Moon Syndicate` and `Ancient Shipyards` have been nerfed after many games have shown them to be generally OP and game-breaking.
 
 `The Archaic Foundation Institute` has an extra action for turning 3 resource cubes into a TR. The reason for this seemingly obvious action is to account for the outside case that a player can't accord to raise their TR when playing Turmoil because the Reds are in power.
+
+`Luna Senate` is considered very OP, and was nerfed.
 
 <section id="status">
 
