@@ -1,3 +1,7 @@
+## 2024-06-29
+* Merger: All of a players' first corporate actions now count as only one action.
+* Fix map layout of Utopia Planitia Nova
+
 ## 2024-06-27
 * Make Reckless Detonation effects blockable
 * Make Rey Skywalker compatible with Ares hazards
