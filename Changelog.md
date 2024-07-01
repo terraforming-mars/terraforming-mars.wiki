@@ -1,3 +1,7 @@
+## 2024-07-01
+* Fix Public Spaceline
+* Add new UI for selecting a single resource
+
 ## 2024-06-29
 * Merger: All of a players' first corporate actions now count as only one action.
 * Fix map layout of Utopia Planitia Novus
