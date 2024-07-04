@@ -1,3 +1,8 @@
+## 2024-07-04
+* Add new UI for selecting multiple resources
+* [Community] Make Leavitt Colony work with cards that process science tags
+* Let the resource icon for payment also represent "plus"
+
 ## 2024-07-01
 * Fix Public Spaceline
 * Add new UI for selecting a single resource
