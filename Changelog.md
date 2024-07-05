@@ -1,3 +1,7 @@
+## 2024-07-05
+* Show card discounts when using Philares' action
+* Provide visual cues to which players have actions to complete.
+
 ## 2024-07-04
 * Add new UI for selecting multiple resources
 * [Community] Make Leavitt Colony work with cards that process science tags
