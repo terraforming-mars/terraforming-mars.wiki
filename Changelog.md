@@ -1,3 +1,7 @@
+## 2024-07-06
+* Fix Pharmacy Union interactions with Splice
+* Fix Pharmacy Union interactions with Reds, microbes and science tags. And Splice.
+
 ## 2024-07-05
 * Show card discounts when using Philares' action
 * Provide visual cues to which players have actions to complete.
