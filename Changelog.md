@@ -1,4 +1,4 @@
-* :community: :promo: Fix Pharmacy Union interactions with Reds and Leavitt
+* Fix Pharmacy Union interactions with Reds and Leavitt :community: :promo:
 
 ## 2024-07-06
 * Fix Pharmacy Union interactions with Splice
