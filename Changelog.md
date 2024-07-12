@@ -1,4 +1,8 @@
-* Fix Pharmacy Union interactions with Reds and Leavitt :community: :promo:
+
+## 2024-07-12
+* [Community, Promo]: Fix Pharmacy Union interactions with Reds and Leavitt
+* Improved UX for choosing colonies, preludes and corporations when creating a game.
+* [Prelude 2]: Board of Directors
 
 ## 2024-07-06
 * Fix Pharmacy Union interactions with Splice
