@@ -10,17 +10,20 @@ how hard some cards will be to implement.
 
 https://imgur.com/a/prelude-2-automa-components-xec2aTh
 
-## Project Cards:
-
-* **Colonial Representation**: Easy
-* **Colonial Envoys**: Easy
+##
+Under development or in review:
 * **Envoys From Venus**: Easy
-* **Floating Refinery**: Easy
-* **Frontier Town**: Tricky. Doubling placement bonuses is tricky, let's
-  not forget about Reds.
+* **Colonial Representation**: Easy
 * **Jovian Envoys**: Easy
 * **Microgravity Nutrition**: Easy
 * **Soil Studies**: Easy
+
+## Project Cards:
+
+* **Colonial Envoys**: Easy
+* **Floating Refinery**: Easy
+* **Frontier Town**: Tricky. Doubling placement bonuses is tricky, let's
+  not forget about Reds.
 * **Special Permit**: Easy
 * **Stratospheric Expedition**: Easy
 * **Unexpected Application**: Easy
@@ -51,6 +54,3 @@ https://imgur.com/a/prelude-2-automa-components-xec2aTh
 * **World Government Advisor**: Tricky. This is effectively World Government Terraforming,
   but performed outside the scope of the Solar phase. It would be simple if everything
   was duplicated, but even then, it's not entirely simple. Too bad.
-
-## Promo Cards
-* **Strategic Base Planning**: This is almost exactly the same as the Pathfinders prelude, slightly adjusted. So it's just a matter of moving it over.
