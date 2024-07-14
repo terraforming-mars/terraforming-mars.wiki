@@ -1,3 +1,7 @@
+## 2024-07-14
+* Show all expansion icons, like modern cards, thanks to @chemical!  🙏 🎉
+* Fix drafting bug when the server restarts part way through a draft.
+* Prelude 2: Move Strategic Base Planning (modified) from Pathfinders
 
 ## 2024-07-12
 * [Community, Promo]: Fix Pharmacy Union interactions with Reds and Leavitt
