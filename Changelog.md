@@ -1,3 +1,8 @@
+## 2024-07-15
+* [Prelude 2] Added Venus Orbital Survey and Planetary Alliance
+* [Prelude 2] Add warnings and logging when someone cannot act on Board of Directors
+* Some cards no longer can be used for stall actions with empty decks.
+
 ## 2024-07-14
 * Show all expansion icons, like modern cards, thanks to @chemical!  🙏 🎉
 * Fix drafting bug when the server restarts part way through a draft.
