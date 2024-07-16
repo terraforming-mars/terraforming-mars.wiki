@@ -1,5 +1,5 @@
 ## 2024-07-15
-* [Prelude 2] Added Venus Orbital Survey and Planetary Alliance
+* [Prelude 2] Added Venus Orbital Survey and Planetary Alliance thanks to @eratchia!  🙏 🎉
 * [Prelude 2] Add warnings and logging when someone cannot act on Board of Directors
 * Some cards no longer can be used for stall actions with empty decks.
 
