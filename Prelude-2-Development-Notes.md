@@ -12,11 +12,6 @@ https://imgur.com/a/prelude-2-automa-components-xec2aTh
 
 ##
 Under development or in review:
-* **Envoys From Venus**: Easy
-* **Colonial Representation**: Easy
-* **Jovian Envoys**: Easy
-* **Microgravity Nutrition**: Easy
-* **Soil Studies**: Easy
 
 ## Project Cards:
 
@@ -24,11 +19,7 @@ Under development or in review:
 * **Floating Refinery**: Easy
 * **Frontier Town**: Tricky. Doubling placement bonuses is tricky, let's
   not forget about Reds.
-* **Special Permit**: Easy
-* **Stratospheric Expedition**: Easy
-* **Unexpected Application**: Easy
 * **Venus Allies**: Unclear. Be reds compatible
-* **Venus Orbital Survey**: Easy
 * **Venus Shuttles**: Easy
 * **Venus Trade Hub**: Unclear. It's mostly easy, but it Impacts Reds, Leavitt, Pharmacy Union.
   I just spent a bunch of time on those cards, so let's see how much these
@@ -40,8 +31,6 @@ Under development or in review:
 * **Floating Trade Hub**: Easy. The new SelectResource stuff makes this a little nicer.
 * **High Circles**: Easy.
 * **Industrial Complex**: Easy.
-* **Main Belt Asteroids**: Easy.
-* **Planetary Alliance**: Easy.
 * **Preservation Program**: Unclear. Most code following standard paths should be straightforward, but no promises. 
 * **Project Eden**: Tricky with Reds compatibility, and requires careful ordering.
 * **Recession**: Medium.
