@@ -1,3 +1,9 @@
+## 2024-07-19
+* [Underworld] Make Deimos Down promo compatible with Kingdom of Tauraro
+* [Prelude 2] Fix Unexpected Application
+* [Awards] Update Engineer award to use Prelude 2 bespoke cards thanks to @poofytoo!  🙏 🎉
+* [CEO, Prelude 2] Make Co-leadership compatible with Board of Directors.
+
 ## 2024-07-16
 * [Prelude 2] Added Main Belt Asteroids thanks to @eratchia!  🙏 🎉
 * [Promo] Remove building tag from Cyberia Systems
