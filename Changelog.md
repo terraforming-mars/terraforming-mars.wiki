@@ -1,3 +1,8 @@
+## 2024-07-21
+* [Prelude 2] Add Floating Trade Hub
+* Fix expansion icon rendering for corporations, thanks to @poofytoo! 🙏 🎉
+* Properly discard unchosen preludes and CEOs during initial card selection, making them available to redraw.
+
 ## 2024-07-19
 * [Underworld] Make Deimos Down promo compatible with Kingdom of Tauraro
 * [Prelude 2] Fix Unexpected Application
