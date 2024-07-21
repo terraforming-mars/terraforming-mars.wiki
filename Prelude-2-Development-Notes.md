@@ -28,7 +28,6 @@ Under development or in review:
 
 ## Preludes
 
-* **Floating Trade Hub**: Easy. The new SelectResource stuff makes this a little nicer.
 * **High Circles**: Easy.
 * **Industrial Complex**: Easy.
 * **Preservation Program**: Unclear. Most code following standard paths should be straightforward, but no promises. 
