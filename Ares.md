@@ -78,7 +78,7 @@ one or two TR for making Mars more hospitable.
 
 ## Global Parameters and Hazards
 
-Global parameter changes during the game will cause changes in the hazards on the moon.
+Global parameter changes during the game will cause changes in the hazards on Mars.
 
 * 5% oxygen, the dust storms become severe. *(Denser atmosphere greately increases the impact of the storms.)
 
