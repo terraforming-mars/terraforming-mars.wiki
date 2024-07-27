@@ -1,3 +1,6 @@
+## 2024-07-26
+* [Prelude 2] Added Early Colonization, Soil Bacteria, Venus L1 Shade thanks to @msr! 🙏 🎉
+
 ## 2024-07-21
 * [Prelude 2] Add Floating Trade Hub
 * Fix expansion icon rendering for corporations, thanks to @poofytoo! 🙏 🎉
