@@ -19,7 +19,7 @@ Under development or in review:
 * **Floating Refinery**: Easy
 * **Frontier Town**: Tricky. Doubling placement bonuses is tricky, let's
   not forget about Reds.
-* **Venus Allies**: Unclear. Be reds compatible
+* **Venus Allies**: Easy
 * **Venus Shuttles**: Easy
 
 ## Preludes
