@@ -25,7 +25,6 @@ Under development or in review:
 ## Preludes
 
 * **Industrial Complex**: Easy.
-* **Preservation Program**: Unclear. Most code following standard paths should be straightforward, but no promises. 
 * **Project Eden**: Tricky with Reds compatibility, and requires careful ordering.
 * **Suitable Infrastructure**: Tricky. This is going to impact timing, and it will be important to consider Reds.
 * **Terraforming Deal**: Unclear. Impacts Reds?
