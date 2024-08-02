@@ -1,3 +1,9 @@
+## 2024-08-02
+* [Moon] Make Lunar Magnate compatible with Hostile Takeover
+* [Prelude 2] Fix Soil Bacteria thanks to @msr! 🙏 🎉
+* [Prelude 2] Added Rise to Power, High Circles, and WG Project thanks to @msr! 🙏 🎉
+* [Prelude 2] Added Venus Trade Hub
+
 ## 2024-07-26
 * [Prelude 2] Added Early Colonization, Soil Bacteria, Venus L1 Shade thanks to @msr! 🙏 🎉
 
