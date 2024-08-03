@@ -1,3 +1,10 @@
+## 2024-08-03
+* Prelude2 card Recession
+* Prelude2 card Preservation Program
+* Prelude2 card Terraforming Deal
+* Prelude2 card Venus Contract
+* Prelude2 card Venus Allies thanks to @msr! 🙏 🎉
+
 ## 2024-08-02
 * [Moon] Make Lunar Magnate compatible with Hostile Takeover
 * [Prelude 2] Fix Soil Bacteria thanks to @msr! 🙏 🎉
