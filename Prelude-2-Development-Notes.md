@@ -10,18 +10,15 @@ how hard some cards will be to implement.
 
 https://imgur.com/a/prelude-2-automa-components-xec2aTh
 
-##
-Under development or in review:
+## Not implemented, or under development:
 
-## Project Cards:
+### Project Cards:
 
 * **Colonial Envoys**: Easy
 * **Floating Refinery**: Easy
-* **Frontier Town**: Tricky. Doubling placement bonuses is tricky, let's
-  not forget about Reds.
 * **Venus Shuttles**: Easy
 
-## Preludes
+### Preludes
 
 * **Industrial Complex**: Easy.
 * **Project Eden**: Tricky with Reds compatibility, and requires careful ordering.
