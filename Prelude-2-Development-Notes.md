@@ -27,7 +27,6 @@ Under development or in review:
 * **Industrial Complex**: Easy.
 * **Project Eden**: Tricky with Reds compatibility, and requires careful ordering.
 * **Suitable Infrastructure**: Tricky. This is going to impact timing, and it will be important to consider Reds.
-* **Terraforming Deal**: Unclear. Impacts Reds?
 * **Venus Contract**: Unclear. Impacts Reds?
 * **World Government Advisor**: Tricky. This is effectively World Government Terraforming,
   but performed outside the scope of the Solar phase. It would be simple if everything
