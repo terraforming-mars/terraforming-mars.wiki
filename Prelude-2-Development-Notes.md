@@ -16,7 +16,6 @@ https://imgur.com/a/prelude-2-automa-components-xec2aTh
 
 * **Colonial Envoys**: Easy
 * **Floating Refinery**: Easy
-* **Venus Shuttles**: Easy
 
 ### Preludes
 
