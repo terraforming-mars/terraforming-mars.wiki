@@ -1,3 +1,8 @@
+## 2024-08-04
+* Prelude2 card Suitable Infrastructure
+* Prelude2 card Frontier Town
+* Prelude2 card Venus Shuttles thanks to @msr! 🙏 🎉
+
 ## 2024-08-03
 * Prelude2 card Recession
 * Prelude2 card Preservation Program
