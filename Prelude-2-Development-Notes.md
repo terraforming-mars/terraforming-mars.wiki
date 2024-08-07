@@ -12,15 +12,9 @@ https://imgur.com/a/prelude-2-automa-components-xec2aTh
 
 ## Not implemented, or under development:
 
-### Project Cards:
-
-* **Colonial Envoys**: Easy
-* **Floating Refinery**: Easy
-
-### Preludes
-
+* **Colonial Envoys**: Easy. - Probably under development
 * **Industrial Complex**: Easy.
-* **Project Eden**: Tricky with Reds compatibility, and requires careful ordering.
+* **Project Eden**: Tricky with Reds compatibility, and requires careful ordering. - Under development
 * **World Government Advisor**: Tricky. This is effectively World Government Terraforming,
   but performed outside the scope of the Solar phase. It would be simple if everything
   was duplicated, but even then, it's not entirely simple. Too bad.
