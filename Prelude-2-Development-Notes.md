@@ -13,7 +13,6 @@ https://imgur.com/a/prelude-2-automa-components-xec2aTh
 ## Not implemented, or under development:
 
 * **Colonial Envoys**: Easy. - Probably under development
-* **Industrial Complex**: Easy.
 * **Project Eden**: Tricky with Reds compatibility, and requires careful ordering. - Under development
 * **World Government Advisor**: Tricky. This is effectively World Government Terraforming,
   but performed outside the scope of the Solar phase. It would be simple if everything
