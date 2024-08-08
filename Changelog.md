@@ -1,3 +1,7 @@
+## 2024-08-07
+* Prelude2 card Floating Refinery
+* Prelude2 card Industrial Complex
+
 ## 2024-08-04
 * Prelude2 card Suitable Infrastructure
 * Prelude2 card Frontier Town
