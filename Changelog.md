@@ -1,3 +1,6 @@
+## 2024-08-09
+* Prelude 2 card World Government Advisor
+
 ## 2024-08-07
 * Prelude2 card Floating Refinery
 * Prelude2 card Industrial Complex
