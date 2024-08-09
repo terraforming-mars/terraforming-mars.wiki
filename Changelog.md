@@ -1,5 +1,8 @@
 ## 2024-08-09
 * Prelude 2 card World Government Advisor
+* Prelude 2 card Project Eden
+* Prelude 2 card Colonial Envoys thanks to @msr! 🙏 🎉
+* Improved Polish translation thanks to @yhnavein! 🙏 🎉
 
 ## 2024-08-07
 * Prelude2 card Floating Refinery
