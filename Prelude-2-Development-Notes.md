@@ -1,16 +1,1 @@
-# Prelude 2 Development Notes
-
-Prelude 2 is being delivered, and all the cards are available for people to see.
-The cards we knew about during the campaign are mostly done. So now it's time to
-look at the rest of them and see how hard they might be to implement.
-
-It's expected a reader here will have access to the cards, so these notes won't
-have context for the casual reader. Personally, it serves as notes to reflect on
-how hard some cards will be to implement.
-
-https://imgur.com/a/prelude-2-automa-components-xec2aTh
-
-## Not implemented, or under development:
-
-* **Colonial Envoys**: Easy. - Probably under development
-* **Project Eden**: Tricky with Reds compatibility, and requires careful ordering. - Under development
+## Prelude 2 is now available. There will still be bugs but all cards should be fundamentally usable.
