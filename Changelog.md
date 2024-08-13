@@ -1,3 +1,9 @@
+## 2024-08-12
+* More Polish translation thanks to @yhnavein! 🙏 🎉
+* Fixed Industrial Complex
+* Fixed viz on Venus Contract
+* Made World Government Advisor worked after Mars is terraformed.
+
 ## 2024-08-09
 * Prelude 2 card World Government Advisor
 * Prelude 2 card Project Eden
