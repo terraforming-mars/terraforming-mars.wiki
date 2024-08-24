@@ -1,3 +1,7 @@
+## 2024-08-24
+* Bug fixes: Industrial Complex, Focused Organization, Patent Manipulation..
+* Fix Floating Refinery thanks to @maserion! 🙏 🎉
+
 ## 2024-08-12
 * More Polish translation thanks to @yhnavein! 🙏 🎉
 * Fixed Industrial Complex
