@@ -1,6 +1,6 @@
 # Terraforming Mars: Ares	
 
-[Rules](https://www.dropbox.com/s/3akc8e6lt3vqrdf/TM%20-%20Ares%20Expansion%20v1-0.pdf?dl=0) | [Tutorial Video](https://www.youtube.com/watch?v=o-QapI2YtX0) | [BGG source](https://boardgamegeek.com/thread/2218211/tm-ares-fan-expansion-more-interaction-map-mars) 
+[Rules](https://drive.google.com/file/d/1oHS2MEqCASMlA9ZX0ICffVW9H5sOimRl/view) | [Tutorial Video](https://www.youtube.com/watch?v=o-QapI2YtX0) | [BGG source](https://boardgamegeek.com/thread/2218211/tm-ares-fan-expansion-more-interaction-map-mars) 
 
 ## What is it?
 
