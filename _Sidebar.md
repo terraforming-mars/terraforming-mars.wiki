@@ -18,7 +18,6 @@
 * **[[Underworld]]**
 
 **Development**
-* **[[Prelude-2-Development-Notes]]**
 * **[[Databases]]**
 * **[[Development tips]]**
 * **[[Docker Setup]]**
