@@ -1,3 +1,15 @@
+## 2024-10-01
+* Migrate Postgres database to new structure, reducing disk space.
+* Improved German translation thanks to @borbarad! 🙏 🎉
+* Improved Polish translation thanks to @yhnavein! 🙏 🎉
+* Update autopass message thanks to @nyddogghr! 🙏 🎉
+* [Underworld] Don't ask players to block Road Piracy when it is not necessary.
+* [Moon] Make Lunar Mine Urbanization compatible with Hostile Takeover
+* Make Private Security work when added to games without the Pathfinders expansion
+* New promo card Casinos
+* Fix priority order for Neptunian Power Consultants
+* Add log messages for Turmoil
+
 ## 2024-09-03
 * New Promo Card Hospitals thanks to @maserion! 🙏 🎉
 * Update autopass message thanks to @nyddogghr! 🙏 🎉
