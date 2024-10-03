@@ -1,3 +1,6 @@
+## 2024-10-03
+* Fix incompatibility between Mars Nomads and Land Claim / Arcadian Communities
+
 ## 2024-10-01
 * Migrate Postgres database to new structure, reducing disk space.
 * Improved German translation thanks to @borbarad! 🙏 🎉
