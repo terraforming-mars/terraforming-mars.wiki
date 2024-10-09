@@ -48,6 +48,8 @@ https://boardgamegeek.com/thread/1705209/official-faq-rules-clarifications (see 
 
 ## <a name="purge"></a><a href="#purge">Why does the server purge games? Can I get an extension?</a>
 
+**NOTE:** Games are temporarily being purged after only 9 days, due to a change in database plan. Hopefully we can get back to 17 days, but not for a while.
+
 On the main server, games are automatically purged after 17 days. Different servers may have different purge rates (which they can do with the `MAX_GAME_DAYS` environment variable.)
 
 Games are purged in order to prevent the server from running out of storage. There was a bug in game purging during December 2022, and we ran out of database space, and nobody could do anything.
