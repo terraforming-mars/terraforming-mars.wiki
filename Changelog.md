@@ -1,3 +1,13 @@
+## 2024-10-11
+* Make CEO Gordon compatible with Ocean City
+* Show the gray player's icon when players are waiting for that player.
+* Show active preludes in the active card area.
+* Allow Mons Insurance solo player to not remove any plants.
+* Respect "remove background image" in spectator view.
+* Fix selecting custom preludes for Prelude 2
+* Allow players to choose how many preludes to draw thanks to @maserion 🙏 🎉
+* Fully resolve WGT effects before resolving Turmoil effects
+
 ## 2024-10-03
 * Fix incompatibility between Mars Nomads and Land Claim / Arcadian Communities
 
