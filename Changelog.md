@@ -1,3 +1,9 @@
+## 2024-10-13
+* Make Comet Aiming compatible with Whales
+* Make Mangrove compatible with Red City
+* Ignore restricted spaces for Red Tourism and Tourist
+* Warn when you can't play the prelude drawn by Board of Directors.
+
 ## 2024-10-11
 * Make CEO Gordon compatible with Ocean City
 * Show the gray player's icon when players are waiting for that player.
