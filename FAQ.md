@@ -70,3 +70,17 @@ Spending resources that would raise a global parameter are legal even after it's
 TR. You may still play cards and actions that increase the parameter - just ignore that part of the effect.
 
 As to why, it's useful in hotly contested games when a player wants to take several actions in order undisturbed. If a player has spare heat (or gasp, spare money) raising the global parameter as an action lets them keep playing without having to pass. This is generally referred to as a "stall action."
+
+## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
+
+Implemented:
+* Prelude 2
+* Promos from the campaign (mostly)
+* 3 of the new maps, but not their milestones and awards.
+
+In process:
+* New milestones and awards expansion
+
+Not implemented,and do not expect them to be implemented.
+* Automa.
+* The new map Arabia Terra map. The change in size is too much work.
