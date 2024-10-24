@@ -71,7 +71,7 @@ TR. You may still play cards and actions that increase the parameter - just igno
 
 As to why, it's useful in hotly contested games when a player wants to take several actions in order undisturbed. If a player has spare heat (or gasp, spare money) raising the global parameter as an action lets them keep playing without having to pass. This is generally referred to as a "stall action."
 
-## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
+## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign? {#prelude2}
 
 Implemented:
 * Prelude 2
