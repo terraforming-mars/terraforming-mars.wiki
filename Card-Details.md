@@ -67,3 +67,6 @@ Fan expansion note: You may not choose cards that return cards to your hand.
 
 Fan expansion note: This will apply to Venus but not The Moon.
 
+## Mars Frontier Alliance
+
+This card allows the player to use a party's passive effects. Kelvinists and Scientists have _active_ effects. That is why they are not available as options.
