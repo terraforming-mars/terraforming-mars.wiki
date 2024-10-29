@@ -1,3 +1,20 @@
+## 2024-10-28
+* Rotator Impacts can be a stall action
+* Don't invoke Suitable Infrastructure for reducing production
+* Don't ask to place oceans for Project Eden when oceans are at max.
+* Make Project Eden compatible with Double Down.
+* Make inactive colonies easier to see.
+* Fix minor visual issue with game end.
+* Fix viz when Merger is in play.
+* Make Double Down compatible with preludes that hold resources
+* Make some reasonable ordering decisions when playing Productive Outpost.
+* Show private log entry to player invoking Board of Directors
+* Add help icon to Mars Frontier Alliance
+* Resolve a play ordering bug based on fixing Board of Directors
+* Make Early Colonization compatible with inactive colonies
+* Update text and viz for CEO effects
+* Minor text update for Nirgal Enterprises
+
 ## 2024-10-13
 * Make Comet Aiming compatible with Whales
 * Make Mangrove compatible with Red City
