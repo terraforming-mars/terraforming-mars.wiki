@@ -1,6 +1,6 @@
 ## 2024-12-01
 * New promo Public Baths
-* Update Sspanish translations thanks to analizl! 🙏 🎉
+* Update Spanish translations thanks to analizl! 🙏 🎉
 
 ## 2024-11-30
 * Renaming several milestones and awards in advance of the Milestone Award expansion
