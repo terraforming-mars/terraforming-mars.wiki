@@ -1,3 +1,14 @@
+## 2024-12-01
+* New promo Public Baths
+
+## 2024-11-30
+* Renaming several milestones and awards in advance of the Milestone Award expansion
+* [Underworld] Fix outlier case for Underground Settlement
+* [Pathfinders] Restore Mars Frontier Alliance
+* [CEO] Fix Faraday message thanks to @TarunTheo13! 🙏 🎉
+* [Pathfinders] Update visualization thanks to @TarunTheo13! 🙏 🎉
+* [MA] Lost of Milestone and Awards structural work thanks to @maserion 🙏 🎉
+
 ## 2024-10-28
 * Rotator Impacts can be a stall action
 * Don't invoke Suitable Infrastructure for reducing production
