@@ -10,6 +10,7 @@
 * Colonies
 * Turmoil
 * Prelude 2
+* [Milestones and Awards](https://boardgamegeek.com/boardgame/401114/terraforming-mars-milestones-and-awards)
 
 ### Promo Cards
 Adds all official promo cards to the game. Includes:
@@ -40,6 +41,16 @@ Win by achieving a Terraform Rating of 63 by game end, instead of the default go
 Adds a draft mechanic for starting cards. Choose 1 project cards among 5 and pass the rest to the player on your left. Then 1 project cards among 4 and pass the rest to the player on your left. Same process with another 5 project cards but pass to the player on your right.
 If prelude option is activated, choose 1 prelude card among 4 and pass the rest to the player on your left. Then 1 prelude card among 3 and pass the rest to the player on your left. Repeat.
 ### Random Milestones and Awards
+
+##### Official random Milestones and Awards
+The Milestones and Awards expansion is still under development. It is being made available for you to try out, but it has known bugs.
+
+**KNOWN ISSUES**
+
+* Image visualization is misrendered, and sometimes it is not rendered at all.
+* Not all new milestones and awards are available yet.
+* All the new random milestones and awards have unlimited synergy regardless of the player selection.
+
 ##### Full Random
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
 
@@ -87,7 +98,7 @@ In this variant, everybody gets a Merge prelude, which gives everybody two corpo
 ### Venus Terraforming
 Require Venus track to be completed to trigger game end.
 ### Alternative Venus Board
-Provides a new Air Scrapping standard project and resource bounses on the higher end of the track. [See here for more information.](Alternative-Venus-Board)
+Provides a new Air Scrapping standard project and resource bonuses on the higher end of the track. [See here for more information.](Alternative-Venus-Board)
 
 ### Moon Terraforming
 Require Moon track to be completed to trigger game end.
