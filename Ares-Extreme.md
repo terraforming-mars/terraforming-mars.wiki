@@ -1,5 +1,7 @@
 # Ares Extreme
 
+Origin: https://pollen-tangelo-5db.notion.site/Variants-32b53050f10a4cfbaea117c34d4f3a03
+
 Ares Extreme is a small variant on top of the [Ares](https://github.com/terraforming-mars/terraforming-mars/wiki/Ares) fan expansion. It
 
 * Creates a more challenging  solo game with Ares, and
