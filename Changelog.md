@@ -1,3 +1,15 @@
+## 2025-02-07
+* [Misc] Fixes for Odyssey, Public Spaceline, Cyberia Systems, Mooncrate Block Factory, Darkside of the Moon Syndicate, Red Tourism Wave, Rotator Impacts, Server Sabotage
+* [M & A] Many updates for awards and milestones. Temporarily enabled Modular awards in beta, disabled it.
+* [Compatibility fixes] 1) Sabotage + Underworld, 2) Merger + Double Down + Corps with resources, Recession + Warmonger 4) Merger + Arklight 
+* [Underworld] give more information to the user about what's being taken when offering to block.
+* [Underworld] Fix Public
+* [Ares] Don't let land-claimed hazards contributing to deciding valid greenery spaces.
+* [Ares] New variant: Ares Extreme.
+* [Fan] Spend some fan-expansion units more greedily.
+* [Venus] Venus milestones and awards are always included if the expansion is included.
+* Show handicap values in the player view.
+
 ## 2024-12-01
 * New promo Public Baths
 * Update Spanish translations thanks to analizl! 🙏 🎉
