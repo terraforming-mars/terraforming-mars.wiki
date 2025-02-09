@@ -1,3 +1,7 @@
+## 2025-02-09
+* [Prelude 2] Make Terraforming Deal compatible with Turmoil
+* [CEO] Make Greta survive serialization
+
 ## 2025-02-07
 * [Misc] Fixes for Odyssey, Public Spaceline, Cyberia Systems, Mooncrate Block Factory, Darkside of the Moon Syndicate, Red Tourism Wave, Rotator Impacts, Server Sabotage
 * [M & A] Many updates for awards and milestones. Temporarily enabled Modular awards in beta, disabled it.
