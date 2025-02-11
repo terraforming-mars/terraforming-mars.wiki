@@ -1,3 +1,6 @@
+## 2025-02-11
+* [CEO] Adding Ceo Huan, a Colonies-friendly CEO from the community server
+
 ## 2025-02-09
 * [Prelude 2] Make Terraforming Deal compatible with Turmoil
 * [CEO] Make Greta survive serialization
