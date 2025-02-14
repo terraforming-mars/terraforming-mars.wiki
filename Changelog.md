@@ -1,3 +1,9 @@
+## 2025-02-14
+* Space colony cities can be played even if their expansion is not included.
+* Disallow card-draw cards if the deck doesn't have enough cards to draw.
+* Updated Hungarian transations thanks to @ranamart! 🙏 🎉
+* Updated milestone and award icons thanks to @ranamart! 🙏 🎉
+
 ## 2025-02-11
 * [CEO] Adding Ceo Huan, a Colonies-friendly CEO from the community server
 
