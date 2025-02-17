@@ -1,4 +1,4 @@
-TODO: **Please consider whether this page is an improvement over [Variants](../Variants). If it's not enough better to be worth changing the links on the game creation screen, then please delete this page.**
+TODO: **Please consider whether this page is an improvement over [Variants](https://github.com/terraforming-mars/terraforming-mars/wiki/Variants). If it's not enough better to be worth changing the links on the game creation screen, then please delete this page.**
 
 # Game Options
 
