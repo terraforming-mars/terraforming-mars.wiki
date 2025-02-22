@@ -87,3 +87,7 @@ export class MicroCredits extends Card implements IProjectCard {
 
 * **Is it impacted by Robotic Workforce?** If it is a card with production box and a building tag, then you have to take extra card to make the card compatible witih Robotic Worforce. Fortunately there are tests that, when run, will tell you if your card is properly compatible. TODO: talk about `productionBox` and `produce` and those variations.
 * **Is it impacted by Celestic?** Celestic applies to cards with a "floater icon" on it, which applies to cards that don't just have a floater tag, but also any icon on the card (Stratospheric Birds is such a case.) If so, add your card to Celestic's list of special cards.
+* Other things that might need attention are:
+  * The Warmonger award
+  * The Engineer award on Amazonis Planitia
+  * The Moon's "Science Cards that award less than 2 VP"
