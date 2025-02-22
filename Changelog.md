@@ -1,3 +1,8 @@
+## 2025-02-21
+* Updated Chinese translations thanks to @wjcxymy!  🙏 🎉
+* The fan map Vastitas Borealis (Novus) now has its own Milestones and Awards.
+* Update Oumuamua Type Object Survey preventing a frozen game.
+
 ## 2025-02-14
 * Space colony cities can be played even if their expansion is not included.
 * Disallow card-draw cards if the deck doesn't have enough cards to draw.
