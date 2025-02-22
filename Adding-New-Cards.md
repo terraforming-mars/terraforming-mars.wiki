@@ -1,21 +1,21 @@
 Adding new cards to TfM is a bit of an art. This is an incomplete set of steps which might guide you into doing this.
 
-Cards are stored in `src/cards` and each module has its own directory (Corp Era and Base are in one directory, the only exception.) So for example, the cards that come with Prelude are in `src/cards/prelude`. In most cases, each card is its own source file (eg `src/cards/base/MicroMills.ts`.)
+Cards are stored in `src/server/cards` and each module has its own directory (Corp Era and Base are in one directory, the only exception.) So for example, the cards that come with Prelude are in `src/server/cards/prelude`. In most cases, each card is its own source file (eg `src/server/cards/base/MicroMills.ts`.)
 
-**Which directory should I put my card in?** Well, the simplest thing to do is add your card to `src/cards/community` as that's the directory where all fan-made cards that aren't clustered with any other expansion. Full fan expansions can be in their own directory, like `src/cards/ares` and `src/cards/moon`. But I'm going to assume you don't want to write your own expansion. If you do, there's going to be more work that I won't go into.
+**Which directory should I put my card in?** Well, the simplest thing to do is add your card to `src/server/cards/community` as that's the directory where all fan-made cards that aren't clustered with any other expansion. Full fan expansions can be in their own directory, like `src/server/cards/ares` and `src/server/cards/moon`. But I'm going to assume you don't want to write your own expansion. If you do, there's going to be more work that I won't go into.
 
 Here is a _very_ abbreviated set of steps for adding a new card.
 
-1. Add the name of the card to `src/CardName.ts`. Take a moment to ensure that string does not already exist in that file. We don't have a way of preventing that (we really should, [but Typescript doesn't help us.](https://stackoverflow.com/questions/51170387/duplicate-string-values-in-ts-enum-does-not-cause-compilation-error/51170518))
-2. Open `src/cards/community/CommunityCardManifest.ts`. Add the entry in one of the three sections. Is it a project card? Add it to the `projectCards` array. If it's a corporation card or prelude, add the entry to those sections.
+1. Add the name of the card to `src/common/cards/CardName.ts`. Take a moment to ensure that string does not already exist in that file. We don't have a way of preventing that (we really should, [but Typescript doesn't help us.](https://stackoverflow.com/questions/51170387/duplicate-string-values-in-ts-enum-does-not-cause-compilation-error/51170518))
+2. Open `src/server/cards/community/CommunityCardManifest.ts`. Add the entry in one of the three sections. Is it a project card? Add it to the `projectCards` array. If it's a corporation card or prelude, add the entry to those sections.
 
-* Each entry is a three-element object, `cardName`, which will contain the enium in `CardName` you just added, `Factory`, which will contain a reference to the new source file that will represent your card, and optionally, `compatibility`. That last one is optional, and will be discussed later. (TODO)
+* Each entry is a three-element object, `cardName`, which will contain the enum in `CardName` you just added, `Factory`, which will contain a reference to the new source file that will represent your card, and optionally, `compatibility`. That last one is optional, and will be discussed later. (TODO)
 
 3. Go find an example card that does exactly what you want yours to do. Are you creating a card that adds adds microbes to another card? Look at `Extremeophiles`. Do you want to create a card that steals MC from another player? Look up `Hired Raiders`.
-4. Copy that other card, and put it in `src/cards/commuinity` with the new name.
+4. Copy that other card, and put it in `src/server/cards/community` with the new name.
 5. Make the card look like what you want it to. This is going to be the very hard part. But, you can see how the card looks by starting a server and opening your browser to http://localhost:8080/cards and type in your card name.
 6. Make the card behave like you want it to. If you thought the last part was hard, this is harder.
-7. If you want to be able to test your card in action, you can force a card into a player's hand. See https://github.com/bafolts/terraforming-mars/wiki/Changing-game-data-for-local-testing for guidance here.
+7. If you want to be able to test your card in action, you can force a card into a player's hand. See https://github.com/terraforming-mars/terraforming-mars/wiki/Changing-game-data-for-local-testing for guidance here.
 8. At this point you have a working card. But if you really want to make sure your card works, you'll need to write a unit test for it. This page won't address the details, but you would add your test to `tests/cards/community/`
 ### Example
 
@@ -35,7 +35,7 @@ projectCards: [
 ],
 ```
 
-3. Create `src/card/community/MicroCredits.ts`, which will read like this:
+3. Create `src/server/card/community/MicroCredits.ts`, which will read like this:
 
 ```
 export class MicroCredits extends Card implements IProjectCard {
