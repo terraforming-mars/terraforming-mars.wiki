@@ -37,7 +37,7 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   "args": [
     "${file}",
     "-r",
-    "tests/utils/setup.ts",
+    "tests/testing/setup.ts",
     "-p",
     "tests/tsconfig.json",
     "--no-timeouts",
