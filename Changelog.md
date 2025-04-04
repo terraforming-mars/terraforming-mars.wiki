@@ -1,3 +1,10 @@
+## 2025-04-04
+* Rename City Park to City Parks
+* Make L1 Trade Terminal work generally better
+* Fix Wetlands, which was not producing a TR
+* Make Martian Express activate card resource-based colony tiles
+* Make Corporate Theft compatible with solo play.
+
 ## 2025-02-21
 * Updated Chinese translations thanks to @wjcxymy!  🙏 🎉
 * The fan map Vastitas Borealis (Novus) now has its own Milestones and Awards.
