@@ -66,7 +66,10 @@ Only allows combinations of milestones and awards that follow the conditions lis
 ### Randomize board tiles
 Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
 ### Community
-Adds some [fan-made stuff](https://www.notion.so/Community-Add-ons-98a78a03dc6b4006926bf14e046309c8) to the game
+Adds some [fan-made stuff](https://www.notion.so/Community-Add-ons-98a78a03dc6b4006926bf14e046309c8) to the game.
+
+WARNING: That site is aligned with `tfm-community` and not every feature is on this implementation.
+
 ### Ares
 Includes a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/bafolts/terraforming-mars/wiki/Ares).
 ### The Moon
