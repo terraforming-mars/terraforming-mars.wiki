@@ -1,3 +1,6 @@
+## 2025-04-15
+* [Ares] Make Eris compatible with Purifier
+
 ## 2025-04-04
 * Rename City Park to City Parks
 * Make L1 Trade Terminal work generally better
