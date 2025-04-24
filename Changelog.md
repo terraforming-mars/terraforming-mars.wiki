@@ -1,3 +1,10 @@
+## 2025-04-24
+* Warmonger now includes events
+* Warn players about the infinite energy issue when creating games
+* Promo card New Holland
+* Add a live warning for Astra Mechanica and some fan cards
+* Make Project Workshop compatible with wild tags
+
 ## 2025-04-15
 * [Ares] Make Eris compatible with Purifier
 
