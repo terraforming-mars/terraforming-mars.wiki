@@ -1,3 +1,12 @@
+## 2025-05-01
+* Fix colony selection filter
+* Fix bug with Aeron Genomics
+* Fix bug with Neutrinograph
+* Fix behavior Hecate Speditions
+* Fix a variety of milestone and award images
+* Show negative VP when playing Underworld.
+* Mildly improve the card inclusion/exclusion filter
+
 ## 2025-04-24
 * Warmonger now includes events
 * Warn players about the infinite energy issue when creating games
