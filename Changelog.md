@@ -1,3 +1,7 @@
+## 2025-05-03
+* Fixed persistent colony rendering issues
+* Added symbols for players with color visualization issues
+
 ## 2025-05-01
 * Fix colony selection filter
 * Fix bug with Aeron Genomics
