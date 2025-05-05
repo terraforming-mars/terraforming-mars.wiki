@@ -1,3 +1,7 @@
+## 2025-05-05
+* More color visualization support (The Moon.)
+* Fix compatibility issues with Intragen Sanctuary Headquarters and Meat Industry
+
 ## 2025-05-03
 * Fixed persistent colony rendering issues
 * Added symbols for players with color visualization issues
