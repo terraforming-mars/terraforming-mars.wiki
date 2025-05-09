@@ -1,3 +1,8 @@
+## 2025-05-09
+* Fix regression in rendering colony tile descriptions
+* Better Turmoil Reds warnings
+* Make Habitat Marte work with cards that require science and another tag.
+
 ## 2025-05-05
 * More color visualization support (The Moon.)
 * Fix compatibility issues with Intragen Sanctuary Headquarters and Meat Industry
