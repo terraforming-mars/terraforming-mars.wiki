@@ -31,6 +31,10 @@ In the physical game, event cards, once turned over, are out of play until the e
 
 The only way they count after play is that their VP icons are counted.
 
+## Reds are in power. The app won't let me take an action. I don't have enough MC but have effects that would cover Reds policy costs.
+
+It's true that on the table, you can raise your TR before you have the MC to pay for Reds costs, as long as you pay them by the end of the action. The problem is that it would take too much work to effectively predict whether downstream effects would offset reds costs. So, this app only counts MC you have at the start of the action. It's possible this could change, but not for some time.
+
 ## Why can't I place greeneries after my last generation?
 
 In solo mode, victory is decided immediately at the end of the last generation. So for instance, if you are playing the standard solo game, you will **only** win if you have maximized all three global parameters **before** placing final greeneries. In fact, placing final greeneries in solo mode **does not raise the oxygen**. And so, you cannot use final greenery placement to turn a loss into a win.
