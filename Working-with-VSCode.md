@@ -27,7 +27,10 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   ],
   "restart":true,
   "sourceMaps": true,
-  "outFiles": ["**/*", "!build/**"]
+  "outFiles": ["**/*", "!build/**"],
+  "env": {
+    // "NODE_OPTIONS": "--max-old-space-size=256" // This simulates Heroku's environment with limited memory.
+  }
 },
 {
   "name": "Run Single Unit Test",
@@ -35,12 +38,16 @@ To run the server and unit tests in VSCode, add these entries to `.vscode/launch
   "request": "launch",
   "type": "node",
   "args": [
-    "${file}",
-    "-r",
-    "tests/testing/setup.ts",
     "-p",
     "tests/tsconfig.json",
+    "-r",
+    "tests/testing/setup.ts",
+    "-r",
+    "tests/testing/log-the-log.ts",
+    "${file}",
     "--no-timeouts",
+    "--reporter-option",
+    "maxDiffSize=100000",
   ],
   "outFiles": ["**/*", "!build/**", "!node_modules/**"],
 },
