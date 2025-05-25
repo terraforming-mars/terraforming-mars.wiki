@@ -1,3 +1,11 @@
+## 2025-05-24
+* [Underworld] bring back Underworld Standard Technology
+* [Pathfinders] Habitat Marte uses Mars tags correctly with Flat Mars Theory
+* Fix Floating Trade Hubs viz thanks to @jestemStefan! 🙏🎉
+* French translation updates thanks to @nicobubulle! 🙏🎉
+* Hungarian translation updates thanks to @hatasu! 🙏🎉
+* German translation updates thanks to @borbarad! 🙏🎉
+
 ## 2025-05-09
 * Fix regression in rendering colony tile descriptions
 * Better Turmoil Reds warnings
