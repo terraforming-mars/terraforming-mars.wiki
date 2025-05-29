@@ -90,3 +90,13 @@ In process:
 Not implemented,and do not expect them to be implemented.
 * Automa.
 * The new map Arabia Terra map. The change in size is too much work.
+
+## Is the server down?
+
+If you get this error ...
+
+![image](https://github.com/user-attachments/assets/10ad35f4-8c92-4bed-92d1-9e63f1706d2a)
+
+then yes, the server is down. For the moment. The server restarts several times a day. Give it at least 10 minutes to before reporting an issue. That may seem like a long time, but sometimes it takes a while for the server to restart.
+
+If the server seems down with some other message, please inform us.
