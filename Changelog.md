@@ -1,3 +1,11 @@
+## 2025-06-03
+* Better logging for Lakefront Resorts, Predators, and Virus.
+* [Underworld] Add (Underworld 2 version of) Class Action Lawsuit, Mercenary Squad, and Media Frenzy.
+* Warn Asteroid Mining Consortium player when they are their only target.
+* Summer 2025 Promo card Vermin
+* Better cost management for Frontier Town and Gaia City.
+
+
 ## 2025-05-24
 * [Underworld] bring back Underworld Standard Technology
 * [Pathfinders] Habitat Marte uses Mars tags correctly with Flat Mars Theory
