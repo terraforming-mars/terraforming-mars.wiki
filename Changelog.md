@@ -1,3 +1,10 @@
+## 2025-06-09
+* Fix rendering Vermin VP
+* Fix text and cost for Terra Cimmeria Novus colony space
+* Server infrastructure fixes thanks to @kselaenne! 🙏🎉
+* Hide Venera Base when it is not in play, thanks to @TarunTheo13! 🙏🎉
+* Fix corporation card visualization rendering thanks to @katieyang! 🙏🎉
+
 ## 2025-06-03
 * Better logging for Lakefront Resorts, Predators, and Virus.
 * [Underworld] Add (Underworld 2 version of) Class Action Lawsuit, Mercenary Squad, and Media Frenzy.
