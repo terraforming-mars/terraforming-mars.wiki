@@ -4,6 +4,18 @@
 
 It's very useful to install the [Vue Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) extension. Check out the instructions, it's pretty easy to use, and instead of just fighting your way through the debugger, you can see each component on the page, their properties, and data. Really helps pinpoint problems.
 
+### Hot swapping the app
+
+You can make almost all changes to code and observe the changes live, if you run the following three commands (each in their own terminal.)
+
+`npm run dev:client`
+`npm run dev:server`
+`npm run watch:css`
+
+Any changes you make to the front-end, back-end, or `.less` files will recompile. The server may restart. Pay attention and refresh the page as you need.
+
+NOTE: The only thing that won't change is **SERVER-SIDE card visualization.** When you change a server-side card such that it renders the card differently, you must stop the binaries, run `npm run build`, and then run the three commands again.
+
 ## Being a Database Superuser with the Local Filesystem Database.
 
 When developing, sometimes you need to manually test a very specific case: maybe you need 2 titanium and Security Fleet in the play area, or you need to be the Helion corporation. Maybe you're testing a solo game, and want the game to last a few more generations. Or maybe you just want 100,000 MC.
