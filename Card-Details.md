@@ -61,7 +61,7 @@ Mining Guild's effect does not trigger when tiles are placed on The Moon. This i
 
 ## Astra Mechanica
 
-Fan expansion note: You may not choose cards that return cards to your hand.
+Fan expansion note: You may not choose cards that return cards to your hand. This would create a situation where cards could be endlessly retrieved.
 
 ## Floyd Continuum
 
