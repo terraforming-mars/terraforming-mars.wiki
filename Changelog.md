@@ -1,3 +1,7 @@
+## 2025-06-11
+* Update Vermin visualization
+* Rudimentary ability to suspend UI updates
+
 ## 2025-06-09
 * Fix rendering Vermin VP
 * Fix text and cost for Terra Cimmeria Novus colony space
