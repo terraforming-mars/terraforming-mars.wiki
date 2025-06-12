@@ -1,3 +1,8 @@
+## 2025-06-12
+* Update all card viz, VP does not scroll with the body of text.
+* Update text for Promo/Ares Deimos Down.
+* Hide the crime tag from the player tag count when out of play.
+
 ## 2025-06-11
 * Update Vermin visualization
 * Rudimentary ability to suspend UI updates
