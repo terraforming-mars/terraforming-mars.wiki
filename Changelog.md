@@ -1,3 +1,13 @@
+## 2025-06-14
+* Faster card lookups with new playedCards. 
+* Tradesman accepts corruption, which is a non-standard resource. How utterly specific.
+* PF Valuable Gases must have playable cards to be played.
+* Update Public Sponsored Grants. 
+* Diversity Support accepts corruption, which is a non-standard resource.
+* Underworld cards 91-99
+* Change Valuable Gases text to clarify that it only ignores global requirements 
+* Sometimes you can't play Ecology Experts.
+
 ## 2025-06-12
 * Update all card viz, VP does not scroll with the body of text.
 * Update text for Promo/Ares Deimos Down.
