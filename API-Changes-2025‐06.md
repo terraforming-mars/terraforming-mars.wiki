@@ -42,6 +42,9 @@ custom code on top of these APIs, you **must** update your cards to match.
    onCorpCardPlayedByAnyPlayer?: never;
    onCardPlayed?: never;
    ```
+9. When corporations are played, active project cards with onPlayedEffects will
+   be triggered. They are currently not triggered.
+
 ## Summary of impact
 
 * Corporation cards will be less sloppy. For instance, this is Point Luna, before and after.
