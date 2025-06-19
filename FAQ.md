@@ -90,7 +90,7 @@ engineering time, disk space, and money.
 
 It will be a long time before such a feature goes live. Unfortunately,
 the best answer right now is "play a little faster," or don't mind
-the delay.s
+the delays.
 
 ## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
 
