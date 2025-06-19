@@ -88,6 +88,10 @@ The solution is to store more state, and store it more often.
 This is a pretty tricky problem to solve, and would not only cost
 engineering time, disk space, and money.
 
+It will be a long time before such a feature goes live. Unfortunately,
+the best answer right now is "play a little faster," or don't mind
+the delay.s
+
 ## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
 
 Implemented:
