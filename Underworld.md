@@ -18,6 +18,12 @@ This new expansion focuses on the Mars board and all of the riches hidden beneat
 
 # Details about status
 
+## Underworld 2 Status
+
+Underworld 2 is going to replace Underworld in place. Right now, some of the cards have been reimplemented, including 9 new cards. The new Crime tag is also in the game.
+
+## Overall Status
+
 The basic functionality is available, including
 * Identifying and excavating underground resources
 * Collecting corruption, using it to block damage, engage in Turmoil collusion, and end-game score bribing
