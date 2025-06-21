@@ -34,8 +34,3 @@ The basic functionality is available, including
 * **[Corp] Ares Media.** It's doable, but it's another "event cards are face up" corporation, but we don't need another one.
 * [**Prelude] Intellectual Property Theft** - Copying another player's face-up Prelude might clash with Prelude 2. _Maybe_ it can be literally duplicated in an online format, but that also leads to issues not worth chasing down for one card.
 * **[Colonies] Amalthea, Phobos, Oberon** They all seem kinda OP, don't they?
-
-### Pending
-* U82 Class Action Lawsuit
-* U83 Mercenary Assault
-* U86 Media Frenzy - though the only person so far that seems to think this card makes sense is the designer.
