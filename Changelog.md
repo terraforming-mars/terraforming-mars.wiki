@@ -1,3 +1,9 @@
+## 2025-06-24
+* Underworld 2 is underway, labeled as beta.
+* Make Warmonger compatible with Comet for Venus
+* Added, and disabled, the new Underworld 2 draft feature
+* Warning when playing microbe tags as Pharmacy Union thanks to @Chemical! 🙏🎉
+
 ## 2025-06-14
 * Faster card lookups with new playedCards. 
 * Tradesman accepts corruption, which is a non-standard resource. How utterly specific.
