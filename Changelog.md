@@ -1,3 +1,8 @@
+## 2025-06-25
+* Fix Suitable Infrastructure a little.
+* Restore Mars tags in cards.
+* Small enhancements to Pharmacy Union
+
 ## 2025-06-24
 * Underworld 2 is underway, labeled as beta.
 * Make Warmonger compatible with Comet for Venus
