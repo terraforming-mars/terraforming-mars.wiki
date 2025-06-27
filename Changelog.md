@@ -3,7 +3,7 @@
 * Polish translations thanks to @Argeento! 🙏🎉
 * New style logging when gaining and losing resources and production
 * Fix all preludes that require you to give up money, including being compatible with Sol Bank.
-* Restore the UI when showing warnings on cards.
+* Restore the UI when showing warnings on card play.
 
 ## 2025-06-25
 * Fix Suitable Infrastructure a little.
