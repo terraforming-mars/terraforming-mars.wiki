@@ -1,3 +1,12 @@
+## 2025-07-02
+* Make Clone Troopers respect protected resources.
+* Make Trade Advance compatible with Trade Embargo.
+* Update many cards from Underworld to Underworld 2.
+* Make Vastitas Borealus Novus compatible with non-colony games.
+* Make V. Spacefarer compatible with Chimera.
+* Underworld is now back in development mode.
+* Fix Frontier Town and Gaia City regressions.
+
 ## 2025-06-26
 * CEO drafting available thanks to @TarunTheo13! 🙏🎉
 * Polish translations thanks to @Argeento! 🙏🎉
