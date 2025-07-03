@@ -1,3 +1,7 @@
+## 2025-07-03
+* Updated more Underworld cards.
+* Fixed regression with Sting Operation
+
 ## 2025-07-02
 * Make Clone Troopers respect protected resources.
 * Make Trade Advance compatible with Trade Embargo.
