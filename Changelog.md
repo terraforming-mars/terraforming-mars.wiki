@@ -1,7 +1,7 @@
 ## 2025-07-03
 * Updated more Underworld cards.
 * Fixed regression with Sting Operation
-* Big behavior update for Underworld. Read the rulebook for details.
+* Big behavior update for Underworld. Consult the rulebook for details.
 
 ## 2025-07-02
 * Make Clone Troopers respect protected resources.
