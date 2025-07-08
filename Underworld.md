@@ -2,7 +2,7 @@
 
 Designer: https://boardgamegeek.com/user/Eps01
 
-Status: [ In Development | _**α**_ | β - Beta | Available ] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [Underworld 2](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
+Status: [ _**In Development**_ | α | β - Beta | Available ] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [Underworld 2](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
 
 **NOTE: Underworld is being slowly replaced with its successor, Underworld 2. As such, the expansion
 is moving back to alpha status.**
@@ -11,6 +11,12 @@ Terraforming Mars: Underworld is a fan-expansion that re-focuses the game on the
 board, by introducing a second layer of resources on it, buried deep beneath the surface. It also
 introduces a new resource: Corruption, which adds depth to corporate warfare, as well as to cards with
 negative score.
+
+## Status
+
+* Most Underworld 2 cards are done. Remaining cards are Gaia City, Patent Manipulation, Space Wargames, Space Privateers, Micro-Geodesics, Corporate Theft, Monopoly, Underground Shelters, Kingdom of Tauraro, Aeron Genomics.
+* Milestones and awards are not done
+* New Underground Resources are not done.
 
 ## Theme
 
