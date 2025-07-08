@@ -14,7 +14,7 @@ negative score.
 
 ## Status
 
-* Most Underworld 2 cards are done. Remaining cards are Gaia City, Patent Manipulation, Space Wargames, Space Privateers, Micro-Geodesics, Corporate Theft, Monopoly, Underground Shelters, Kingdom of Tauraro, Aeron Genomics.
+* Most Underworld 2 cards are done. Remaining cards are Patent Manipulation, Space Wargames, Space Privateers, Micro-Geodesics, Corporate Theft, Monopoly, Underground Shelters, Kingdom of Tauraro, Aeron Genomics.
 * Milestones and awards are not done
 * New Underground Resources are not done.
 
