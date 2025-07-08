@@ -14,8 +14,25 @@ negative score.
 
 ## Status
 
-* Most Underworld 2 cards are done. Remaining cards are Patent Manipulation, Space Wargames, Space Privateers, Micro-Geodesics, Corporate Theft, Monopoly, Underground Shelters, Kingdom of Tauraro, Aeron Genomics.
-* New Underground Resources are not updated.
+* Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
+* Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
+* Space Privateers (U50): Probably a little hard, not terribly hard.
+* Micro-Geodesics (U56): now spelled Micro-geodezics? Spending one of your claimed resource tokens requires a lot of visual work.
+* Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
+* Monopoly (U65): Steal 2 units of a resource from each player. Not so hard I think.
+* Underground Shelters (U72): Requires a new form of visualization for resource tokens.
+* Aeron Genomics: Spending 2 of your underground resources requires yet another visualization bit of work.
+* Kingdom of Tauraro: I forget why this is so hard. It'll get there.
+* New underground resources: 
+  * mcprod1pertemp: not hard
+  * sciencetag: not too hard
+  * planttag: not too hard
+  * volcanicoceanspace: medium hard
+  * place6mc: I think not too hard?
+  * oceanrequirementmod: gonna need some work.
+  * oxygenrequirementmod: gonna need some work.
+  * temprequirementmod: gonna need some work.
+};
 
 ## Theme
 
