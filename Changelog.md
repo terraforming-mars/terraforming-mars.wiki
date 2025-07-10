@@ -5,7 +5,7 @@
 * New Underworld card Deep Foundations
 * Make Rey Skywalker compatible with Red Cities
 * Make Communication Center compatible with Solar Storm thanks to @TarunTheo13! 🙏🎉
-* Underworld is in alpha.
+* Underworld is available for alpha testing.
 
 ## 2025-07-03
 * Updated more Underworld cards.
