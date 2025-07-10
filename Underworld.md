@@ -17,7 +17,6 @@ negative score.
 * Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
 * Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
-* Monopoly (U65): Steal 2 units of a resource from each player. Not so hard I think.
 
 These 3 cards require special visualization work.
 * Micro-Geodesics (U56): Spending one of your claimed resource tokens requires a lot of visual work.
