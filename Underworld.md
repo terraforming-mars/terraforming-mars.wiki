@@ -2,7 +2,7 @@
 
 Designer: https://boardgamegeek.com/user/Eps01
 
-Status: [ _**In Development**_ | α | β - Beta | Available ] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [Underworld 2](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
+Status: [ In Development | _**α**_ | β - Beta | Available ] | [Reference implementation](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0) | [Underworld 2](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
 
 **NOTE: Underworld is being slowly replaced with its successor, Underworld 2. As such, the expansion
 is moving back to alpha status.**
@@ -14,9 +14,12 @@ negative score.
 
 ## Status
 
+Most everything has been moved to Underworld 2. These 7 cards have are still their Underworld 1 versions.
+
 * Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
 * Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
+* Aeron Genomcs (UC07): Going to be a lot of work.
 
 These 3 cards require special visualization work.
 * Micro-Geodesics (U56): Spending one of your claimed resource tokens requires a lot of visual work.
