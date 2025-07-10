@@ -1,3 +1,11 @@
+## 2025-07-10
+* Updated the majority of Underworld cards, underworld rules, and underworld bonuses.
+* Make cards like Regolith Eaters compatible with Turmoil Reds.
+* Show card drawn for Tate thanks to @TarunTheo13! 🙏🎉
+* New Underworld card Deep Foundations
+* Underworld is in alpha.
+* Make Rey Skywalker compatible with Red Cities
+* Make Communication Center compatible with Solar Storm thanks to @TarunTheo13! 🙏🎉
 ## 2025-07-03
 * Updated more Underworld cards.
 * Fixed regression with Sting Operation
