@@ -22,16 +22,6 @@ negative score.
 * Monopoly (U65): Steal 2 units of a resource from each player. Not so hard I think.
 * Underground Shelters (U72): Requires a new form of visualization for resource tokens.
 * Aeron Genomics: Spending 2 of your underground resources requires yet another visualization bit of work.
-* Kingdom of Tauraro: I forget why this is so hard. It'll get there.
-* New underground resources: 
-  * mcprod1pertemp: not hard
-  * sciencetag: not too hard
-  * planttag: not too hard
-  * volcanicoceanspace: medium hard
-  * place6mc: I think not too hard?
-  * oceanrequirementmod: gonna need some work.
-  * oxygenrequirementmod: gonna need some work.
-  * temprequirementmod: gonna need some work.
 };
 
 ## Theme
