@@ -1,7 +1,9 @@
 ## 2025-07-13
-* Fix several Underworld regressions and card viz enhancements, more than it is worth mentioning.
+* Fix several Underworld regressions and card viz enhancements, more than it is worth mentioning
 * Make Communication Center EVEN MORE compatible with Solar Storm thanks to @TarunTheo13! 🙏🎉
-* Make Maxwell Base compatible with Applied Science.
+* Make Maxwell Base compatible with Applied Science
+* Make Artesian Aquifer compatible with Whales
+* Make Project Eden compatible with Whales
 
 ## 2025-07-10
 * Updated the majority of Underworld cards, underworld rules, and underworld bonuses.
