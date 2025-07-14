@@ -92,6 +92,11 @@ It will be a long time before such a feature goes live. Unfortunately,
 the best answer right now is "play a little faster," or don't mind
 the delays.
 
+## What official cards are not yet implemented?
+
+* X43 - Head start - It's been implemented, but keeps breaking things. Best to turn it off.
+* X54 - Established Methods - the ability to ensure the player plays 2 standard projects is a lot of work.
+
 ## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
 
 Implemented:
