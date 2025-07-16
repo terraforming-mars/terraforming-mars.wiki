@@ -1,3 +1,11 @@
+## 2025-07-16
+* Add Dutch Open promo PolderTECH Dutch
+* Many Underworld enhancements
+* Card list enhancements
+* Faraday updates
+* Added some corp logos
+* Defer adding science resource to Olympus Conference for Hyperspace Drive Prototype thanks to  @TarunTheo13! 🙏🎉
+
 ## 2025-07-13
 * Fix several Underworld regressions and card viz enhancements, more than it is worth mentioning
 * Make Communication Center EVEN MORE compatible with Solar Storm thanks to @TarunTheo13! 🙏🎉
