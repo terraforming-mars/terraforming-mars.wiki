@@ -1,4 +1,4 @@
-# Underworld
+# Underworld 2
 
 Designer: https://boardgamegeek.com/user/Eps01
 
@@ -12,7 +12,7 @@ board, by introducing a second layer of resources on it, buried deep beneath the
 introduces a new resource: Corruption, which adds depth to corporate warfare, as well as to cards with
 negative score.
 
-## Status
+## Underworld 2 Status
 
 Most everything has been moved to Underworld 2. These 7 cards have are still their Underworld 1 versions.
 
