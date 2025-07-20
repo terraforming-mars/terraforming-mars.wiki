@@ -20,6 +20,7 @@ Most everything has been moved to Underworld 2. These 7 cards have are still the
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
 * Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
 * Aeron Genomcs (UC07): Going to be a lot of work.
+* Using corruption with drafting - it was written but it seems to be a little broken.
 
 These 3 cards require special visualization work.
 * Micro-Geodesics (U56): Spending one of your claimed resource tokens requires a lot of visual work.
