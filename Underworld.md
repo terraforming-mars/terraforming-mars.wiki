@@ -14,7 +14,7 @@ negative score.
 
 ## Underworld 2 Status
 
-Most everything has been moved to Underworld 2. These 7 cards have are still their Underworld 1 versions.
+Most everything has been moved to Underworld 2. These cards have are still their Underworld 1 versions.
 
 * Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
