@@ -23,13 +23,12 @@ Most everything has been moved to Underworld 2. These cards have are still their
 
 ### Features
 
-* Using corruption with drafting - it was written but it seems to be a little broken.
 * Drawing from the token pile when nothing is available to identify.
 * Drawing from the token pile when nothing is available to excavate.
 
 ## Theme
 
-This new expansion focuses on the Mars board and all of the riches hidden beneath its surface. Identify spaces on the board to find valuable underground resources, then Excavate them in your bid for victory. As a side benefit, the network of tunnels you’ll create is an ideal place for various shady activities, outside of UNMI’s prying sight. Use your connections with the criminal world to stave off assaults and act with impunity. But watch out! Get too corrupt too quickly, and you’ll find yourself on the receiving end of a Class-Action Lawsuit.
+This expansion focuses on the Mars board and all of the riches hidden beneath its surface. Identify spaces on the board to find valuable underground resources, then Excavate them in your bid for victory. As a side benefit, the network of tunnels you’ll create is an ideal place for various shady activities, outside of UNMI’s prying sight. Use your connections with the criminal world to stave off assaults and act with impunity. But watch out! Get too corrupt too quickly, and you’ll find yourself on the receiving end of a Class-Action Lawsuit.
 
 # Details about status
 
