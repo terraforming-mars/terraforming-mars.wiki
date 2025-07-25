@@ -20,11 +20,6 @@ Most everything has been moved to Underworld 2. These cards have are still their
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
 * Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
 
-### Features
-
-* Drawing from the token pile when nothing is available to identify.
-* Drawing from the token pile when nothing is available to excavate.
-
 ## Theme
 
 This expansion focuses on the Mars board and all of the riches hidden beneath its surface. Identify spaces on the board to find valuable underground resources, then Excavate them in your bid for victory. As a side benefit, the network of tunnels you’ll create is an ideal place for various shady activities, outside of UNMI’s prying sight. Use your connections with the criminal world to stave off assaults and act with impunity. But watch out! Get too corrupt too quickly, and you’ll find yourself on the receiving end of a Class-Action Lawsuit.
