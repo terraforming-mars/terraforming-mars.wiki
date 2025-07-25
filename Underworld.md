@@ -7,7 +7,7 @@ Status: [ In Development | _**α - Alpha**_ | β - Beta | Available ] | [Referen
 **NOTE: Underworld is being replaced by its successor Underworld 2. As such, the expansion
 is moving back to alpha status.**
 
-Terraforming Mars: Underworld is a fan-expansion that re-focuses the game on the main Mars
+Terraforming Mars: Underworld is a fan expansion that re-focuses the game on the main Mars
 board, by introducing a second layer of resources on it, buried deep beneath the surface. It also
 introduces a new resource: Corruption, which adds depth to corporate warfare, as well as to cards with
 negative score.
