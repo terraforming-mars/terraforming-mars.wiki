@@ -33,7 +33,7 @@ The basic functionality is available, including
 * No colonies or anything not mentioned.
 
 ## Cards unlikely to be implemented:
-* Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep. The Underworld 1 version of Patent Manipulation remains in effect... for now.
+* **Patent Manipulation (U26)** - **Currently V1** Drawing a prelude back in hand and to play like a standard project card is a little messy to implement. The Underworld 1 version of Patent Manipulation remains in effect... for now.
 * **U12: Social Engineering** - Using another player's action crosses too many issues.
 * **[Corp] Ares Media.** It's doable, but it's another "event cards are face up" corporation, but we don't need another one.
 * [**Prelude] Intellectual Property Theft** - Copying another player's face-up Prelude might clash with Prelude 2. _Maybe_ it can be literally duplicated in an online format, but that also leads to issues not worth chasing down for one card.
