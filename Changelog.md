@@ -1,3 +1,14 @@
+## 2025-07-25
+* Underworld is declared feature-complete, now in Beta
+* Make Faraday compatible with Underworld
+* Visual enhancement for Palladin Shipping thanks to @TarunTheo13! 🙏🎉
+* Better markup, i18n support, and German translations, thanks to @alrusdi! 🙏🎉
+* French translation tweak thanks to @OddNaughty and @remote-cwagner! 🙏🎉
+* German translation thanks to @Borbarad! 🙏🎉
+* General logging improvementes
+* Fix Archaic Foundation Institute and Adhai Orbit Construction regressions
+* Update PolderTECH based on feedback
+
 ## 2025-07-16
 * Add Dutch Open promo PolderTECH Dutch
 * Many Underworld enhancements
