@@ -18,7 +18,6 @@ Most everything has been moved to Underworld 2. These cards have are still their
 
 * Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
 * Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
-* Corporate Theft (U61): I have the basics for this, but tests will be difficult. It's doable.
 
 ## Theme
 
