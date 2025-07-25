@@ -12,13 +12,6 @@ board, by introducing a second layer of resources on it, buried deep beneath the
 introduces a new resource: Corruption, which adds depth to corporate warfare, as well as to cards with
 negative score.
 
-## Underworld 2 Status
-
-Most everything has been moved to Underworld 2. These cards have are still their Underworld 1 versions.
-
-* Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep.
-* Space Wargames (U48): Takes control of the first player marker. That's not broken? The player to their right is going to be miserable.
-
 ## Theme
 
 This expansion focuses on the Mars board and all of the riches hidden beneath its surface. Identify spaces on the board to find valuable underground resources, then Excavate them in your bid for victory. As a side benefit, the network of tunnels you’ll create is an ideal place for various shady activities, outside of UNMI’s prying sight. Use your connections with the criminal world to stave off assaults and act with impunity. But watch out! Get too corrupt too quickly, and you’ll find yourself on the receiving end of a Class-Action Lawsuit.
@@ -43,6 +36,7 @@ The basic functionality is available, including
 * No colonies or anything not mentioned.
 
 ## Cards unlikely to be implemented:
+* Patent Manipulation (U26): Drawing a prelude back in hand and replayable, eeeep. The Underworld 1 version of Patent Manipulation remains in effect... for now.
 * **U12: Social Engineering** - Using another player's action crosses too many issues.
 * **[Corp] Ares Media.** It's doable, but it's another "event cards are face up" corporation, but we don't need another one.
 * [**Prelude] Intellectual Property Theft** - Copying another player's face-up Prelude might clash with Prelude 2. _Maybe_ it can be literally duplicated in an online format, but that also leads to issues not worth chasing down for one card.
