@@ -15,10 +15,6 @@ This expansion focuses on the Mars board and all of the riches hidden beneath it
 
 # Details about status
 
-## Underworld 2 Status
-
-Underworld 2 is going to replace Underworld in place. Right now, some of the cards have been reimplemented, including 9 new cards. The new Crime tag is also in the game.
-
 ## Overall Status
 
 The basic functionality is available, including
@@ -33,7 +29,7 @@ The basic functionality is available, including
 * No colonies or anything not mentioned.
 
 ## Cards unlikely to be implemented:
-* **Patent Manipulation (U26)** - **Currently V1** Drawing a prelude back in hand and to play like a standard project card is a little messy to implement. The Underworld 1 version of Patent Manipulation remains in effect... for now.
+* **U26: Patent Manipulation** - **Currently still using the V1 version** Drawing a prelude back in hand and to play like a standard project card is a little messy to implement. The Underworld 1 version of Patent Manipulation remains in effect... for now.
 * **U12: Social Engineering** - Using another player's action crosses too many issues.
 * **[Corp] Ares Media.** It's doable, but it's another "event cards are face up" corporation, but we don't need another one.
 * [**Prelude] Intellectual Property Theft** - Copying another player's face-up Prelude might clash with Prelude 2. _Maybe_ it can be literally duplicated in an online format, but that also leads to issues not worth chasing down for one card.
