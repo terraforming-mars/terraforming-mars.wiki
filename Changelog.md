@@ -1,3 +1,12 @@
+## 2025-08-11
+* Fix Corporate Theft and Corporate Blackmail
+* Fix regression when logging stolen production
+* Many new corp logos
+* New promo Public Plans
+* Fix logging bug in Cloud Vortex Outpost thanks to @JestemStefan! 🙏🎉
+* Updated Hungarian Translation thanks to @hatasu! 🙏🎉
+* Fix compatibility between L1 Trade Terminal and Ancient Shipyards thanks to @TarunTheo13! 🙏🎉
+
 ## 2025-07-25
 * Underworld is declared feature-complete, now in Beta
 * Make Faraday compatible with Underworld
