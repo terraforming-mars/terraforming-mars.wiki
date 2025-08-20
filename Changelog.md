@@ -1,3 +1,11 @@
+## 2025-08-20
+* Fix bug with Infrastructure Overload
+* Make Spacefarer (Terra Cimmeria) compatible with Chimera
+* Make Underworld 2 compatible with Ecologist
+* Make Deep Foundations compatible with Ares
+* Make Aerospace Mission fizzle-friendly
+* Reinforce Trade Advance solo behavior
+
 ## 2025-08-11
 * Fix Corporate Theft and Corporate Blackmail
 * Fix regression when logging stolen production
