@@ -36,6 +36,22 @@ Some notes:
 
 * https://devcenter.heroku.com/articles/managing-vacuum-on-heroku-postgres
 
+### Full Vacuum
+
+A full vaccuum is supposed to do a lot more, but you should put the server in maintenance mode first. For Heroku, this is described at https://devcenter.heroku.com/articles/maintenance-mode . Be sure to have a clear maintenance URL.  The main one is, https://docs.google.com/document/d/1GyUSXgrQ0ScerP361WfY47DRy-rHtyCEo4XHTCDzRoc/pub, but you should use another one.
+
+Steps:
+
+1. Announce that it's set into maintenance mode for a short while. It's up to you how much notice to give.
+2. `heroku maintenance:on`
+3. Go to the web app and see the maintenance page.
+4. `heroku psql`
+5. `vacuum full;`
+6. `heroku maintenance:on`
+7. Go to the web app and see the app.
+8. Announce that the server is back
+9. Check how much the vaccuum did.
+
 ## More on Row Counts
 
 * https://stackoverflow.com/questions/7943233/fast-way-to-discover-the-row-count-of-a-table-in-postgresql
