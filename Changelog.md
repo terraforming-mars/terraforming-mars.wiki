@@ -1,3 +1,13 @@
+## 2025-09-12
+* Include Sagitta's own MC benefit when computing starting MC
+* Promo card Static Harvesting
+* Update Orbital Space Laser visualization
+* Fix Underworld bug, raising errors when the board is full
+* Log actions for Olympus Conference
+* Warn user when using Aquifer Pumping action
+* Update PolderTECH, now greenery is placed ignoring placement restrictions
+* Activate SolBank when playing the starting hand
+
 ## 2025-08-20
 * Fix bug with Infrastructure Overload
 * Make Spacefarer (Terra Cimmeria) compatible with Chimera
