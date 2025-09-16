@@ -1,3 +1,10 @@
+## 2025-09-15
+* Make Ecology Experts compatible with Livestock and Guerilla Ecologists
+* Add Russian translations thanks to @Almaziko! 🙏🎉
+* Show discard pile size in the sidebar
+* Add visual cue when a player selects "Pass"
+* Show VP for Immigration Shuttles and Off-World City Living
+
 ## 2025-09-12
 * Include Sagitta's own MC benefit when computing starting MC
 * Promo card Static Harvesting
