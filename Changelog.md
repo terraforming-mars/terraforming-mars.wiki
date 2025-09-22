@@ -1,3 +1,13 @@
+## 2025-09-22
+* More Russian translations thanks to @Almaziko! 🙏🎉
+* Grant Underworld temperature scaling bonuses during the solar phase and turmoil phase
+* Fix compatibility between Mons Insurance and Space Privateers
+* Make Solar Storm compatible with Crash Site Cleanup
+* [Ares] Fix longstanding bug when gaining animals while placing final greeneries
+* Remove Suitable Infrastructure and Mars Frontier Alliance from future games. They are broken.
+* Make Public Sponsored Grants compatible with Warmonger
+* Undo is now a best effort service.
+
 ## 2025-09-15
 * Make Ecology Experts compatible with Livestock and Guerilla Ecologists
 * Add Russian translations thanks to @Almaziko! 🙏🎉
