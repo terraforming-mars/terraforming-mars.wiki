@@ -28,3 +28,6 @@
 
 ## Vastitas Borealis Novus[](vastitas%20borealis%20novus)
 ![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/cb9a877e-f368-4d21-8958-abc906809959)
+
+## Hollandia Regels[](hollandia%20regels)
+![hollandia-regels](https://github.com/user-attachments/assets/6a192a09-03f4-4b16-83a3-9f603248f7ff)
