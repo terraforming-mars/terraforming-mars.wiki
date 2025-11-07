@@ -1,3 +1,17 @@
+## 2025-11-07
+* Suitable Infrastructure and Mars Frontier Alliance from all games.
+* UI changes in new game form
+* Ability to disable the animating title bar thanks to @krzysz00!
+* Moon mine standard project var 2 is 1MC less than it should be
+* Fix Hollandia Regels
+* Add '?' keyboard shortcut
+* Add experimental keyboard shortcuts.
+* Fix bug showing VPS on cities for city count, not city tag count
+* Fix bad initial action for Henkei Genetics
+* Make Underworld compatible with the Ecologist milestone
+* Make Search for Life Underworld work when the map is full.
+* Warmonger no longer counts for Server Sabotage
+
 ## 2025-09-22
 * More Russian translations thanks to @Almaziko! 🙏🎉
 * Grant Underworld temperature scaling bonuses during the solar phase and turmoil phase
