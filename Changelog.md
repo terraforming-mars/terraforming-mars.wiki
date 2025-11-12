@@ -1,3 +1,12 @@
+## 2025-11-12
+* Finnish translations thanks to @samuelmr! 🙏🎉
+* Make Sabotage compatible with Mons Insurance for solo
+* Make Cyanobacteria work in the outside case when raising oxygen adds an ocean.
+* Make Underworld compatible with Rey Skywalker and Martian Nature Wonders
+* Updated icon text thanks to @samuelmr! 🙏🎉
+* Add more flexibility to custom colony selection.
+* Fix own victory points not showing thanks to @nyddogghr 🙏🎉
+
 ## 2025-11-07
 * Suitable Infrastructure and Mars Frontier Alliance from all games.
 * UI changes in new game form
