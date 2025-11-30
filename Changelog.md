@@ -1,3 +1,14 @@
+## 2025-11-30
+* Minor updates here and there
+* Make Faraday compatible with Pharmacy Union
+* Exclude Land Claim from Landscaper
+* Make Landscaper and The Moon compatible
+* Update the Vastitas Borealis Novus map to match the published temperature cost thanks to @ilevit! 🙏🎉
+* Experimental mobile-friendly card sorting feature thanks to @dcep93! 🙏🎉
+* Minor top bar visibility update thanks to @dcep93! 🙏🎉
+* Update custom colony selection, warning when incompatible colonies are in play.
+* Ares Extreme: don't place a hazard when the map is full.
+
 ## 2025-11-12
 * Finnish translations thanks to @samuelmr! 🙏🎉
 * Make Sabotage compatible with Mons Insurance for solo
