@@ -1,3 +1,7 @@
+## 2025-12-01
+* Winter 2025 promo Weather Balloons
+* Improve the mobile-friendly card sorting feature thanks to @dcep93! 🙏🎉
+
 ## 2025-11-30
 * Minor updates here and there
 * Make Faraday compatible with Pharmacy Union
