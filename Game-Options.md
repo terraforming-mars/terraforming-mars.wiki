@@ -66,7 +66,7 @@ Normally, each game board comes with a standard 5 Milestones and 5 Awards in pla
 #### Full Random
 You get what you get. They might align too well, letting one player run off with them all.
 #### Limited Synergy
-Chooses milestones and awards meeting the conditions listed below. Synergy scores are based on [this matrix](https://docs.google.com/spreadsheets/d/1PIUzO9XLF-MHSrTDP9QU2VW3ce7hJNciAR-G7N-RBUA/edit#gid=330638583).
+Chooses milestones and awards meeting the conditions listed below. Synergy scores are based on [this matrix](https://docs.google.com/spreadsheets/d/1edlOzMbM67MnXRIgFxo4sJ0mSNKkb7pRhK9Tgev9Ueo/edit?gid=101252339#gid=101252339).
 
 - Total synergy score is 20 or lower. (Tharsis board has a total synergy score around 20. The other two boards have much lower scores.)
 - No pair with synergy score 7 or above. (Prohibit landlord & desert settler or terraformer & benefactor.)
