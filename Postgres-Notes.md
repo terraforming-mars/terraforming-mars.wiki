@@ -47,7 +47,7 @@ Steps:
 3. Go to the web app and see the maintenance page.
 4. `heroku psql`
 5. `vacuum full;`
-6. `heroku maintenance:on`
+6. `heroku maintenance:off`
 7. Go to the web app and see the app.
 8. Announce that the server is back
 9. Check how much the vaccuum did.
