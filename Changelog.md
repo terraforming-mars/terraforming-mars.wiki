@@ -1,3 +1,13 @@
+## 2026-01-01
+* Happy New Year!
+* Underworld tokens are now cylinders
+* Make Mercenary Squad compatible with Warmonger
+* Minor fixes to Finnish thanks to @samuelmr! 🙏🎉
+* Fix regression, was not highlighting volcanic spaces
+* Preserve volcanic spaces when shuffling Terra Cimmeria Novus
+* Make Ambient compatible with Stormcraft Incorporated
+* The Milestones and Awards expansion is now available for basic use!
+
 ## 2025-12-01
 * Winter 2025 promo Weather Balloons
 * Improve the mobile-friendly card sorting feature thanks to @dcep93! 🙏🎉
