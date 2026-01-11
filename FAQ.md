@@ -5,11 +5,12 @@ A richer unofficial FAQ can be found [here](https://github.com/kberg/terraformin
 
 ## Why can't I play this card?
 
-Typically you can't play a card because:
+The most common reasons why you might be surprised about a card you can't play is because:
 
 1. You aren't meeting the card's requirements.
 2. The card requires placing a tile in a way that you may not achieve.
-3. You're playing with Turmoil, and the card grants you a TR bonus, but you don't have the money for it.
+3. You're playing with Turmoil, the card grants you a TR bonus, but you don't have the money for it.
+4. You're playing with Turmoil, the card adds more delegates than you have. _For example, you cannot take a card action that places 4 delegates, if you only have 2 free delegates._
 
 ## Why doesn't the log say that I got resources from an action?
 
