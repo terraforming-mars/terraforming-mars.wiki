@@ -3,13 +3,7 @@
 If you are using VSCode, use these recommended configurations and settings:
 
 ## Vue development
-Install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) and when you do, you must enable these settings for a good development experience:
-
-* Vetur > Experimental: Template Interpolation Service
-* Vetur > Validation: Interpolation 
-* Vetur > Validation: Template Props
-
-NOTE: Vetur is falling out of favor, Volar might be the new hotness.
+Install the official [Vue extension](https://marketplace.visualstudio.com/items?itemName=Vue.volar).
 
 ### Running and debugging inside VSCode.
 
