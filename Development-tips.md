@@ -2,7 +2,9 @@
 
 ## Browser debugging
 
-It's very useful to install the [Vue Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en) extension. Check out the instructions, it's pretty easy to use, and instead of just fighting your way through the debugger, you can see each component on the page, their properties, and data. Really helps pinpoint problems.
+It's very useful to install the [Vue.js devtools](https://chromewebstore.google.com/detail/nhdogjmejiglipccpnnnanhbledajbpd?utm_source=item-share-cb) extension. Check out the instructions, it's pretty easy to use, and instead of just fighting your way through the debugger, you can see each component on the page, their properties, and data. Really helps pinpoint problems.
+
+Note that many of the features only work when running in dev mode (which is described in Hot swapping, below.)
 
 ### Hot swapping the app
 
