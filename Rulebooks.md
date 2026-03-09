@@ -7,12 +7,14 @@
 * [Prelude](https://cdn.1j1ju.com/medias/6e/a5/22-terraforming-mars-prelude-rulebook.pdf)
 * [Prelude2](https://fryxgames.se/wp-content/uploads/2024/09/TM_PRELUDE2_RULES_ENGi.pdf)
 
-(Local copies: [Base game](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/base.pdf)
-[Hellas & Elysium](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/hellas-elysium.pdf)
-[Venus Next](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/venus-next.pdf)
-[Colonies](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/colonies.pdf)
-[Turmoil](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/turmoil.pdf)
-[Prelude](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/prelude.pdf))
+(Local copies: [Base game](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/base.pdf) •
+[Hellas & Elysium](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/hellas-elysium.pdf) •
+[Venus Next](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/venus-next.pdf) •
+[Colonies](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/colonies.pdf) •
+[Turmoil](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/turmoil.pdf) •
+[Prelude](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/prelude.pdf) •
+[Prelude2](https://fryxgames.se/wp-content/uploads/2024/09/TM_PRELUDE2_RULES_ENGi.pdf) •
+)
 
 
 # How to play the web app
