@@ -5,6 +5,7 @@
 * [Colonies](https://cdn.1j1ju.com/medias/55/6a/42-terraforming-mars-colonies-rulebook.pdf)
 * [Turmoil](https://cdn.1j1ju.com/medias/45/35/b4-terraforming-mars-turmoil-rulebook.pdf)
 * [Prelude](https://cdn.1j1ju.com/medias/6e/a5/22-terraforming-mars-prelude-rulebook.pdf)
+* [Prelude2](https://fryxgames.se/wp-content/uploads/2024/09/TM_PRELUDE2_RULES_ENGi.pdf)
 
 (Local copies: [Base game](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/base.pdf)
 [Hellas & Elysium](https://github.com/terraforming-mars/terraforming-mars/wiki/pdfs/hellas-elysium.pdf)
