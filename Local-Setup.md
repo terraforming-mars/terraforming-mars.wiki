@@ -1,6 +1,6 @@
 ## Running the web server on Windows or Linux
 
-You can run the game server locally if you have `npm` and `node` v20, and also `git`. To start the game server run these commands:
+You can run the game server locally if you have `npm` and `node` v22, and also `git`. To start the game server run these commands:
 
 ```
 npm install
