@@ -1,3 +1,123 @@
+## 2026-03-20 (v1840)
+* Custom CEO selection
+
+## 2026-03-18 (v1839)
+* Fix broken Modular Tycoon milestone
+* Fix broken log message in Voltaic Metallurgy
+
+## 2026-03-18 (v1838)
+* Fix min temperature default for the board.
+* Fix Suitable Infrastructure card (bug #7610) thanks to @scottxsu! 🙏🎉
+* fix(i18n): fix Russian locale typo in Prelude 2 cards thanks to @rusliksu! 🙏🎉
+
+## 2026-03-16 (v1836)
+* Change Public plans log so that all revealed cards are logged in one message thanks to @TarunTheo13! 🙏🎉
+* Wow, corporation had the wrong background color.
+* Select all for public plans and log cards revealed concisely thanks to @TarunTheo13! 🙏🎉
+* Remove redundant resource removal log from Olympus Conference card thanks to @JestemStefan! 🙏🎉
+* i18n for rules tab on help page thanks to @alrusdi! 🙏🎉
+
+## 2026-03-13 (v1833)
+* Fix Ukranian translation for Vitor.
+* Make Hostile Takeover compatible with Darkside of the Moon Syndicate
+* Correct fr translation for life found thanks to @Zayon! 🙏🎉
+* Rename 'Novus' to 'Nova' for Vastitas Borealis and Terra Cimmeria fan maps.
+* Fix Faraday CEO.
+
+## 2026-03-10 (v1832)
+* Fix SQLITE_CANTOPEN when using Docker thanks to @SteeveDroz! 🙏🎉
+* Preserve state on Help page. Move hotkeys to its own file.
+* Add rulebook links to help page and game setup detail.
+
+## 2026-03-09 (v1831)
+* War on Earth actually gives TR when influence > 4.
+* Add Russian translations for cards thanks to @Almaziko! 🙏🎉
+* translation of new promo card and more thanks to @Borbarad2! 🙏🎉
+* Make AlbedoPlants compatible with Underworld.
+
+## 2026-03-01 (v1830)
+* Spring 2026 Promo Albedo Plants
+* More UI fixes thanks to @alrusdi! 🙏🎉
+
+## 2026-02-28 (v1829)
+* Log every time a player places an Arcadian Communities marker.
+
+## 2026-02-26 (v1827)
+* Fix regression when loading settings.
+
+## 2026-02-25 (v1825)
+* Migrate client from Vue 2 to Vue 3
+
+## 2026-02-24 (v1824)
+* Fix Faraday issue with multiple same tags one card thanks to @TarunTheo13! 🙏🎉
+* Tuning start screen thanks to @alrusdi! 🙏🎉
+* Add Russian translation for Weather Balloons card thanks to @Almaziko! 🙏🎉
+* Italian Translation: fixes thanks to @daniloschembri! 🙏🎉
+* Make Cosmic Radiation and Solar Storm blockable with Underworld.
+* Automatically use Kuiper Asteroids when paying for projects.
+* Remove card from self-replicating robots before it is played.
+* L1 Trade Terminal can't add resources to itself when coming from SRR.
+
+## 2026-02-12 (v1823)
+* Make Luna Project Office work without The Moon
+* minor fixes to the Finnish translations thanks to @samuelmr! 🙏🎉
+* Add page titles for cards list, create game, in game, and end of game thanks to @TarunTheo13! 🙏🎉
+
+## 2026-02-08 (v1822)
+* Add statistics of global parameters change to the end screen thanks to @kchojnowski! 🙏🎉
+* Save the game in between final greenery placements.
+* Alter button text for Public Plans thanks to @TarunTheo13! 🙏🎉
+
+## 2026-02-03 (v1821)
+* Fix regression with Titan and self-replicating robots cards
+* Make Lunar Mine Urbanization compatible with Robotic Workforce.
+* Remove warning about infinite energy since Suitable Infrastructure is no longer in play.
+* Turmoil events i18n fix thanks to @alrusdi! 🙏🎉
+
+## 2026-01-30 (v1820)
+* Card list can show tall cards on toggle.
+
+## 2026-01-28 (v1819)
+* Fix broken log messages in Monopoly.
+
+## 2026-01-27 (v1818)
+* Better log when exporting a game.
+* Tweak Tosche Station language
+
+## 2026-01-24 (v1817)
+* Improve Huan log message
+* Make Spectator View compatible with CEO Huan
+* Make Crescent Research Association apply discount per tag.
+* Make Hollandia compatible with Land Claim, Mars Nomads, and Survey Mission.
+* Update text describing Whales
+* Ensure Whales works correctly with Aquifer Released by Public Council.
+
+## 2026-01-23 (v1814)
+* Fix bug with Whales and Icy Impactors
+* minor fixes to German thanks to @Borbarad2! 🙏🎉
+* Update server sources to use @ for TS imports, making moving files around much simpler than when relative paths are used thanks to @ilevit! 🙏🎉
+* Minor fixes for Floating Refinery
+* Log resource amount added by Saturn Surfing thanks to @ilevit! 🙏🎉
+
+## 2026-01-14 (v1812)
+* minor fixes to Finnish thanks to @samuelmr! 🙏🎉
+* Show which event is distant, coming, or current.
+* Cards will now show full content on hover.
+
+## 2026-01-10 (v1810)
+* Make Atmoscoop compatible with Reds.
+
+## 2026-01-07 (v1809)
+* French Translation for Promo pack & Log Messages thanks to @cv-side-projects! 🙏🎉
+* German Adapt to new modular milestones thanks to @Borbarad2! 🙏🎉
+* Excavate from Rey Skywalker and Martian Nature Wonders
+* Make Space Debris Cleaning Operation work with Self-Replicating Robots cards
+
+## 2026-01-01 (v1808)
+* Don't render the digit suffixes for milestones
+* Rejigger milestone and award model, and how they are rendered.
+* Add the milestone Briber
+
 ## 2026-01-01
 * Happy New Year!
 * Underworld tokens are now cylinders
