@@ -18,6 +18,7 @@
 * **[[Underworld]]**
 
 **Development**
+* **[[Contribution Guide][https://github.com/terraforming-mars/terraforming-mars/blob/main/CONTRIBUTING.md]]**
 * **[[Databases]]**
 * **[[Development tips]]**
 * **[[Docker Setup]]**
