@@ -1,3 +1,6 @@
+## 2026-03-24 (v1843)
+* Add modular milestone Merchant.
+
 ## 2026-03-20 (v1840)
 * Custom CEO selection
 
