@@ -1,3 +1,6 @@
+## 2026-03-25
+* Add promo prelude Established Methods
+
 ## 2026-03-24 (v1843)
 * Add modular milestone Merchant.
 
