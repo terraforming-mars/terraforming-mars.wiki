@@ -95,8 +95,10 @@ the delays.
 
 ## What official cards are not yet implemented?
 
-* X43 - Head start - It's been implemented, but keeps breaking things. Best to turn it off.
-* X54 - Established Methods - the ability to ensure the player plays 2 standard projects is a lot of work.
+* ~X43 - Head start - It's been implemented, but keeps breaking things. Best to turn it off.~
+* ~X54 - Established Methods - the ability to ensure the player plays 2 standard projects is a lot of work.~
+
+Currently all official cards are implemented.
 
 ## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
 
@@ -105,7 +107,7 @@ Implemented:
 * Promos from the campaign (mostly)
 * 3 of the new maps, but not their milestones and awards.
 
-In process:
+Simple implementation:
 * New milestones and awards expansion
 
 Not implemented,and do not expect them to be implemented.
