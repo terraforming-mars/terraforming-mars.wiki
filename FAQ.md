@@ -80,8 +80,7 @@ As to why, it's useful in hotly contested games when a player wants to take seve
 
 ## Why does the state of my game reset after a long delay?
 
-The server automatically restarts a couple of times a day. Even with a lot of work, it will
-restart at least once per day. That's Heroku's rules. When it restarts, it loses some of the
+The server automatically restarts a couple of times a day, most often because the server runs out of memory. Even with a lot of work, Heroku will still start the server at least once per day. [ref](https://devcenter.heroku.com/articles/dyno-restarts) When it restarts, it loses some of the
 game state that was only in memory. So if you have a long delay between draft rounds, the server
 might restart, but you'll lose some of your partial draft.
 
