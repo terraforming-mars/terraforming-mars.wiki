@@ -16,7 +16,7 @@ Besides what the brief description below says, most expansions also adds more co
 * [Turmoil](https://boardgamegeek.com/boardgameexpansion/273473/terraforming-mars-turmoil) (influence the new Martian government to your benefit)
 * [Promo Cards](https://ssimeonoff.github.io/cards-list#X20#209#210#211#X01#212#X02#X08#X07#X06#X05#X04#X03#CORP40#CORP39#CORP33#CORP34GE36GE35#CORP35#CORP36#CORP37#CORP38#X30#X29#X28#X27#X21#X22#X23#X24#X25#X26#X19#X18#X17#X16#X15#X09#X10#X11#X12#X13#X14) (includes all of them as a single batch, except any that require an expansion you aren't using)
 * Fan-made
-   * [Ares](https://github.com/bafolts/terraforming-mars/wiki/Ares) (a variety of special tiles that focus the game more on the planet's surface)
+   * [Ares](https://github.com/terraforming-mars/terraforming-mars/wiki/Ares) (a variety of special tiles that focus the game more on the planet's surface)
    * [Agendas](https://www.notion.so/Political-Agendas-8c6b0b018a884692be29b3ef44b340a9) (requires Turmoil; provides alternative ruling policies and bonuses)
    * [Moon (alpha)](../The-Moon) (a second board with its own global parameters and tile types)
    * [Community](https://www.notion.so/Community-Add-ons-98a78a03dc6b4006926bf14e046309c8) (a mixture of other fan-made stuff selected by the devs)

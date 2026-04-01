@@ -129,8 +129,8 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 </ul>
 </td>
 <td>
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/one-giant-step.png|alt=octocat]]
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/lunarchitect.png|alt=octocat]]
+![one-giant-step](https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/ma/one-giant-step.png)
+![lunarchitect](https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/ma/lunarchitect.png)
 </td>
 </tr>
 </table>
@@ -144,8 +144,8 @@ but in the name of fairness, the app will neither pair One Giant Step with Full 
 </ul>
 </td>
 <td>
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/lunar-magnate.png|alt=octocat]]
-[[https://github.com/bafolts/terraforming-mars/blob/main/assets/ma/full-moon.png|alt=octocat]]
+![lunar-magnate](https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/ma/lunar-magnate.png)
+![full-moon](https://github.com/terraforming-mars/terraforming-mars/blob/main/assets/ma/full-moon.png)
 </td>
 </tr>
 </table>
@@ -180,7 +180,7 @@ The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of t
 
 ## Issues and AIs
 
-See https://github.com/bafolts/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+moon+in%3Atitle
+See https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+moon+in%3Atitle
 
 ## Unimplemented Features / Cards
 

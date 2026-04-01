@@ -1,6 +1,6 @@
 # Variants
 
-[Terraforming Mars](https://terraforming-mars.herokuapp.com) is programmed by enthusiasts who have played the game thousands of times. The server allows you to create games for up to six players using any mix of official expansions. Players can also further customize a game by using a number of [unofficial variants](https://github.com/bafolts/terraforming-mars/wiki/Variants#unofficial-variants) and [custom game options](https://github.com/bafolts/terraforming-mars/wiki/Variants#custom-game-options).
+[Terraforming Mars](https://terraforming-mars.herokuapp.com) is programmed by enthusiasts who have played the game thousands of times. The server allows you to create games for up to six players using any mix of official expansions. Players can also further customize a game by using a number of [unofficial variants](https://github.com/terraforming-mars/terraforming-mars/wiki/Variants#unofficial-variants) and [custom game options](https://github.com/terraforming-mars/terraforming-mars/wiki/Variants#custom-game-options).
 
 ## Official Expansions
 * Corporate Era
@@ -71,10 +71,10 @@ Adds some [fan-made stuff](https://www.notion.so/Community-Add-ons-98a78a03dc6b4
 WARNING: That site is aligned with `tfm-community` and not every feature is on this implementation.
 
 ### Ares
-Includes a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/bafolts/terraforming-mars/wiki/Ares).
+Includes a fan-made expansion that focuses the game more on the planet's surface. More on [its dedicated page](https://github.com/terraforming-mars/terraforming-mars/wiki/Ares).
 ### The Moon
 Includes a fan-made expansion that introduces an additional board, more global parameters, and a new tag. More at
-[TheiMoon] and [TheiMooniRules]
+[The Moon](The-Moon) and [The Moon rules](The-Moon#rules)
 
 ## Custom Game Options
 ### Custom Corporation List

@@ -25,9 +25,9 @@ I’m going to do this in five steps:
 
 You only need to do this once. And in fact, I recommend this for anyone doing local development -- it makes inspecting game state so much simpler.
 
-The default database for local development is Sqlite. And while Sqlite is shockingly powerful, it falls a bit short for this kind of development workflow. The local database is a simple implementation of one file per game. It's inefficient, terrible for a production instance, but excellent for developers. [Read more about it here.](https://github.com/bafolts/terraforming-mars/wiki/Databases#localfilesystem).
+The default database for local development is Sqlite. And while Sqlite is shockingly powerful, it falls a bit short for this kind of development workflow. The local database is a simple implementation of one file per game. It's inefficient, terrible for a production instance, but excellent for developers. [Read more about it here.](https://github.com/terraforming-mars/terraforming-mars/wiki/Databases#localfilesystem).
 
-One way this app is controlled is through a set of environment variables. Environment variables are specified in a file called `.env`, and you can read about it (here)[https://github.com/bafolts/terraforming-mars/wiki/dot-env]. 
+One way this app is controlled is through a set of environment variables. Environment variables are specified in a file called `.env`, and you can read about it [here](https://github.com/terraforming-mars/terraforming-mars/wiki/dot-env). 
 
 * Edit the file `.env`, and add this entry:
 
@@ -47,7 +47,7 @@ Go as far as picking the initial hand. Pick whatever you want, because you're ab
 
 ### Step 3: Stop the server.
 
-You have to take this step because the server keeps a lot of data in memory. Once you change data in Step 4, without stopping and restartingr the app, it won't recognize that the data has changed.
+You have to take this step because the server keeps a lot of data in memory. Once you change data in Step 4, without stopping and restarting the app, it won't recognize that the data has changed.
 
 ### Step 4: Edit the game.
 

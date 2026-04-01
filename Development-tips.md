@@ -12,7 +12,7 @@ You can make almost all changes to code and observe the changes live, if you run
 
 `npm run dev:client`
 `npm run dev:server`
-`npm run watch:css`
+`npm run watch:less`
 
 Any changes you make to the front-end, back-end, or `.less` files will recompile. The server may restart. Pay attention and refresh the page as you need.
 
@@ -47,7 +47,7 @@ game-830b6f5b289d.json
 OK, so, see, using the `LOCAL_FS_DB` environment variable, instead of having a Sqlite database, *everything* is a file. Use your favorite editor to view the file. It'll be big. But it's purely readable JSON.
 
 ```
-$ vi game-830b6f5b289d.json 
+$ vi game-830b6f5b289d.json
 ```
 
 The top of the file isn't very interesting, but scroll through -- it's everything about the game. And so, if you want to change anything about the game, you can just edit this file!

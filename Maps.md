@@ -24,8 +24,8 @@
 ## Utopia Planitia[](utopia%20planitia)
 ![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/3b602736-436f-470f-bcf2-53b5dbbb362c)
 
-## Vastitas Borealis Novus[](vastitas%20borealis%20novus)
-![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/cb9a877e-f368-4d21-8958-abc906809959)
+## Vastitas Borealis Nova[](vastitas%20borealis%20nova)
+![vastitas-borealis-nova](https://github.com/terraforming-mars/terraforming-mars/assets/413481/cb9a877e-f368-4d21-8958-abc906809959)
 
 ## Hollandia[](hollandia)
 ![hollandia](https://github.com/user-attachments/assets/6a192a09-03f4-4b16-83a3-9f603248f7ff)

@@ -14,7 +14,7 @@ filesystem. In fact, it's stored in your repo's directory in the file `./db/game
 
 Pros/cons
 + So simple to set up, it works even if you don't do anything
-- Beacuse of how Heroku works, if your instanceisn't touched for a few hours, the database disappears. I mean completely deleted, never to return.
+- Because of how Heroku works, if your instance isn't touched for a few hours, the database disappears. I mean completely deleted, never to return.
 - It's not clear whether Heroku's version of SQLite supports the JSON1 extension https://www.sqlite.org/json1.html which would make it easy to change
   data in a running database. That said, once an instance starts, the entire game is kept in memory only.
 - Cannot query the database from your local computer.
@@ -42,7 +42,7 @@ $ sudo apt update
 $ sudo apt install postgresql postgresql-contrib
 ```
 
-2. Create a user with a username, and give it admin priveleges (unless you are concerned about that, I suppose.)
+2. Create a user with a username, and give it admin privileges (unless you are concerned about that, I suppose.)
 
 ```
 $ sudo -u postgres createuser --interactive

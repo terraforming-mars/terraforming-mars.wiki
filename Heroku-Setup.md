@@ -5,7 +5,7 @@
 2. [Sign up](https://signup.heroku.com) for a free Heroku account
 3. Install [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) on your Terminal
 4. `cd` to the location where you want to put the TM web app folder
-5. `git clone https://github.com/bafolts/terraforming-mars.git`
+5. `git clone https://github.com/terraforming-mars/terraforming-mars.git`
 6. `cd terraforming-mars`
 7. `heroku login`
 8. Enter your Heroku credentials
@@ -20,7 +20,7 @@
 3. `git push heroku main` (or `dev:main`)
 
 # To customize your server
-Edit the [dot env file](https://github.com/bafolts/terraforming-mars/wiki/dot-env) to customize your server such as how many days to keep unfinished games before deleting them.
+Edit the [dot env file](https://github.com/terraforming-mars/terraforming-mars/wiki/dot-env) to customize your server such as how many days to keep unfinished games before deleting them.
 
 # To set up a database for game seeds
 The free Heroku server falls asleep after 20-30 minutes of inactivity. You can set up a database to contain seeds from previously played games. Without setting this up, the seeds will be wiped after Heroku server goes to sleep. This instruction is from 13and3.
