@@ -68,11 +68,11 @@ the track to that level gains an _additional_ reward.
 
 Track symbols as follows:
 
-`^` - the player who increased the track to that step gains this reward;
+  * <img width="24" height="24" alt="pawn" src="https://github.com/user-attachments/assets/afa90727-17dd-44e3-8b6f-29c3894998a4" /> - the player who increased the track to that step gains this reward
 
-`*` - every player gets this reward, including the player who increased the track (in addition to the `^` reward);
+  * <img width="24" height="24" alt="pawns" src="https://github.com/user-attachments/assets/b7b230e6-e8e9-4e92-b365-0020ae646fe9" /> - every player gets this reward, including the player who increased the track (in addition to the reward for everyone)
 
-`!` - the player with the most of that planetary tag gains the reward (always the last space of the track for the biggest contributor).
+  * <img width="24" height="24" alt="crown_a" src="https://github.com/user-attachments/assets/c21d3e8e-9940-473a-8cdd-54947cbab5a0" /> - the player with the most of that planetary tag gains the reward (note: this is always the last space of the track)
 
 Do not expect to reach the highest level each game but every maximum level is achievable. Make your
 own story of the exploration and which planet progressed the furthest.
