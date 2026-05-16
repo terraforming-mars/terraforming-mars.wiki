@@ -21,8 +21,6 @@ Delta Project is a mini-expansion built around a single new Prelude card and a s
 
 The Delta Project is an opt-in game option. When enabled, **every player automatically starts with the Delta Project prelude in their tableau**. The card is not drafted, is not part of any deck, and cannot be discarded — its action is available to every player from generation 1 onwards.
 
-The card respects `customPreludes` and `bannedCards`, so it can be removed from the game via the standard expansion-tweaking options if a host wants the track to appear only for some players or not at all.
-
 ## The Track
 
 The Delta Project track has 12 positions. Each player starts on position 0.
