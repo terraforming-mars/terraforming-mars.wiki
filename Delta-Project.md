@@ -64,7 +64,7 @@ The tag requirement at each position is checked against the tags you have in pla
 
 **Example (Jovian bonus):** When you reach the Jovian Tag position, you gain a permanent Jovian tag.
 
-**Example (VP spots):** Two players are racing for the VP spaces. The first player to land on position 10 claims the 2 VP spot. A second player who would land on 10 must instead overshoot to 11 (paying more energy) to claim the 5 VP spot — they cannot share the 2 VP space.
+**Example (VP spots):** Two players are racing for the VP spaces. The first player to land on position 10 claims the 2 VP spot. A second player who would land on 10 must instead overshoot to 11 (paying more energy) to claim the 5 VP spot - they cannot share the 2 VP space.
 
 ## End-game scoring
 
