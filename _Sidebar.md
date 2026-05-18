@@ -16,6 +16,7 @@
 * **[[Escape Velocity]]**
 * **[[CEOs]]**
 * **[[Underworld]]**
+* **[[Delta Project]]**
 
 **Development**
 * **[Contribution Guide](https://github.com/terraforming-mars/terraforming-mars/blob/main/CONTRIBUTING.md)**
