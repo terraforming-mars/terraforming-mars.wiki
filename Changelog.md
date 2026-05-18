@@ -1,3 +1,117 @@
+## 2026-05-18
+* Log the party as the source when Turmoil bonuses and policies grant resources.
+* Log Greens policy greenery bonus thanks to @rusliksu! 🙏🎉
+
+## 2026-05-17
+* Auto-select card for Soil Enrichment when only one is eligible thanks to @ilevit! 🙏🎉
+* Restore Help widget.
+* Remove duplicate colonies view inside Pathfinders view.
+* Fix literal `$t()` leaking into the document title thanks to @ignac8! 🙏🎉
+
+## 2026-05-16
+* Update waiting-for messages to include player names instead of just colors thanks to @hd256! 🙏🎉
+* Change terraforming alert to a banner thanks to @hd256! 🙏🎉
+* Fix cutoff for details section in player setup view thanks to @hd256! 🙏🎉
+
+## 2026-05-14
+* Generate game names and show them in document titles.
+* Mars Nomads: filter destinations by placement-bonus affordability.
+* Restore missing milestone/award scores.
+* Fix Economic Help viz.
+
+## 2026-05-13
+* Slightly improved UI for payment.
+* Log ocean adjacency bonus thanks to @rusliksu! 🙏🎉
+
+## 2026-05-10
+* Show calculated costs when buying cards thanks to @rusliksu! 🙏🎉
+* Render card help text in the app.
+* Stop prelude/CEO draft from leaking other players' picks.
+* Show Kelvinists 6-heat action in place of the 8-heat one.
+* Add help annotation for Air Raid thanks to @rusliksu! 🙏🎉
+
+## 2026-05-09
+* Replace planetary track text icons with pawns.
+* Allow Arabia Terra energy production space to offset city card energy costs.
+* Show an asterisk in VP tips for special cases.
+* Use correct spelling for card names in custom list.
+
+## 2026-05-05
+* Political Uprising now searches the discard pile too.
+* Add the Turmoil party to the bug report dialog.
+
+## 2026-05-04
+* Fix Rey Skywalker space incorrectly allowing Underworld tokens.
+
+## 2026-05-03
+* Make Subterranean Sea compatible with Hellas bonus ocean space.
+
+## 2026-05-01
+* When the best option is to pass, skip standard project selection.
+
+## 2026-04-30
+* Fix regression with Standard Technology for Underworld.
+
+## 2026-04-29
+* Make Global Audit more compatible with Reds Turmoil.
+* Log Leavitt colony card reveals publicly, even when the player declines to buy.
+* Fix Trade income not rendering for colonies.
+
+## 2026-04-27
+* Fix Mars Maths research cap with short decks thanks to @rusliksu! 🙏🎉
+* Return full current generation on log request thanks to @rusliksu! 🙏🎉
+* Update viz for Ares' Commercial District.
+* Clarify the wild tag card in By Election.
+* Minor additions to German translation thanks to @Borbarad2! 🙏🎉
+
+## 2026-04-24
+* Add Russian translations for awards and milestones thanks to @Almaziko! 🙏🎉
+
+## 2026-04-22
+* Make Double Down compatible with New Partner and Board of Directors.
+
+## 2026-04-19
+* Pay for a standard project while selecting it.
+
+## 2026-04-17
+* Make cards with Mars tags and energy production work with Pathfinders.
+
+## 2026-04-16
+* Make Law Suit count toward Warmonger.
+* Fix regression with Bjorn — ensure opponents have more MC than you.
+
+## 2026-04-15
+* Restore solo compatibility for Air Raid and Bjorn.
+
+## 2026-04-13
+* Revert strict stealing for Underworld cards and update text to "steal up to".
+* Fix Mining Market Insider description for rewarding identification.
+* Make Mars Nomads compatible with Geological Expedition.
+
+## 2026-04-12
+* Restore Faraday behavior, gaining multiple tag rewards at once.
+* Make Geological Survey compatible with Great Aquifer.
+
+## 2026-04-11
+* Fix 6 cards with "steal X" that should operate as "steal up to X".
+* Provide more cost analysis for Reds + TR from hazards.
+
+## 2026-04-10
+* Fix Preservation Program granting full 5 TR when played during action phase.
+* Show number of cards selected for Sell Patents thanks to @TarunTheo13! 🙏🎉
+* Make New Venice playable when Pathfinders is omitted.
+* Remove tags from player when associated Underworld tokens are removed from player supply.
+* Geologist Team rewards when drawing oceans from the pile of tokens.
+
+## 2026-04-06
+* Filter agendas in card list.
+
+## 2026-04-05
+* Add Russian translationsthanks to @Almaziko! 🙏🎉
+
+## 2026-04-02
+* Do not shuffle the temperature space on Vastitas Borealis Novus.
+
 ## 2026-03-25
 * Add promo prelude Established Methods
 
