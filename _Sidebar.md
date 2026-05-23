@@ -13,10 +13,12 @@
 * **[[The Moon]]**
 * **[[Pathfinders]]**
 * **[[Alternative Venus Board]]**
+* **[[Political Agendas]]**
 * **[[Escape Velocity]]**
 * **[[CEOs]]**
 * **[[Underworld]]**
 * **[[Delta Project]]**
+* **[[Community]]**
 
 **Development**
 * **[Contribution Guide](https://github.com/terraforming-mars/terraforming-mars/blob/main/CONTRIBUTING.md)**
