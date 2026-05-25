@@ -35,7 +35,7 @@ The Delta Project track has 12 positions. Each player starts on position 0.
 | 5 | Science | Look at the top 4 cards of the deck, take up to 2, discard the rest |
 | 6 | Plant | Gain 1 plant for each plant tag you have in play |
 | 7 | Microbe | Take an action of a blue card you have already used this generation |
-| 8 | Jovian | Gain a permanent Jovian tag (triggers Saturn Systems, Ringcom, etc.) |
+| 8 | Jovian | Gain a permanent Jovian tag (triggering tag effects.) |
 | 9 | Animal | Add 2 animals to any one card |
 | 10 | — | **2 VP** at end of game (only one player may hold this spot) |
 | 11 | — | **5 VP** at end of game (only one player may hold this spot) |
