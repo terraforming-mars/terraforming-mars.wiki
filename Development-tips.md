@@ -8,15 +8,11 @@ Note that many of the features only work when running in dev mode (which is desc
 
 ### Hot swapping the app
 
-You can make almost all changes to code and observe the changes live, if you run the following three commands (each in their own terminal.)
-
-`npm run dev:client`
-`npm run dev:server`
-`npm run watch:less`
+You can make almost all changes to code and observe the changes live by running `npm run dev`
 
 Any changes you make to the front-end, back-end, or `.less` files will recompile. The server may restart. Pay attention and refresh the page as you need.
 
-NOTE: The only thing that won't change is **SERVER-SIDE card visualization.** When you change a server-side card such that it renders the card differently, you must stop the binaries, run `npm run build`, and then run the three commands again.
+NOTE: Some components aren't refreshed after each change; specifically any server-side-based client definition (e.g. milestone descriptions, global event layout.) If this is a problem, update the card watcher.
 
 ## Being a Database Superuser with the Local Filesystem Database.
 
