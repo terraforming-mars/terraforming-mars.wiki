@@ -34,7 +34,7 @@
 **Production-specific**
 * **[[Heroku Setup]]**
 * **[[Docker Setup]]**
-* **[[Postgres Notes]]** (When the database acts up)
+* **[[Postgres Notes]]** (When the db acts up)
 * **[[Is the server down]]**
 
 **Other**
