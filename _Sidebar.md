@@ -37,6 +37,7 @@
 * **[[Postgres Notes]]** (When the db acts up)
 * **[[Is the server down]]**
 * **[[Metrics and Stats]]**
+
 **Other**
 * **[[About game correctness]]**
 * **[[A note about sharing]]**
