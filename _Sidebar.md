@@ -35,7 +35,7 @@
 * **[[Heroku Setup]]**
 * **[[Docker Setup]]**
 * **[[Postgres Notes]]**
-* **[[Is the server down?]]**
+* **[[Is the server down]]**
 
 **Other**
 * **[[About game correctness]]**
