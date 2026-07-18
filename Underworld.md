@@ -2,7 +2,7 @@
 
 Designer: https://boardgamegeek.com/user/Eps01
 
-Status: [ In Development | α - Alpha | β - Beta | _**Available**_ ] | [Reference implementation](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld) | [Underworld 1 reference](https://www.dropbox.com/s/013g1jrant1qhzg/TM%20Underworld.zip?dl=0)
+Status: [ In Development | α - Alpha | β - Beta | _**Available**_ ] | [Reference implementation](https://www.dropbox.com/scl/fi/bg1d1bh5zzcp9j8glomz3/TM-Underworld-2.zip?rlkey=fizal1zrc5d43hso1zgidsl6z&e=1&dl=0) | [BGG page](https://boardgamegeek.com/thread/2907313/fan-expansion-tm-underworld)
 
 Terraforming Mars: Underworld is a fan expansion that re-focuses the game on the main Mars
 board, by introducing a second layer of resources on it, buried deep beneath the surface. It also
