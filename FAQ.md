@@ -99,6 +99,11 @@ the delays.
 
 Currently all official cards are implemented.
 
+<a name="custom-prelude-lists"/>
+## Why am I being warned about having not enough preludes?
+
+Some cards in your game require drawing more preludes. If the draw pile of Preludes runs out, the app will reshuffle the discard pile. And if the discard pile runs out, your game will behave in surprising ways, maybe even becoming unplayable.
+
 ## Is Prelude 2 implemented? What about the other new things that came from the Kickstarter campaign?
 
 Implemented:
