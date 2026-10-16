@@ -94,12 +94,11 @@ the delays.
 
 ## What official cards are not yet implemented?
 
-* ~X43 - Head start - It's been implemented, but keeps breaking things. Best to turn it off.~
-* ~X54 - Established Methods - the ability to ensure the player plays 2 standard projects is a lot of work.~
-
-Currently all official cards are implemented.
+* X43 - Head start - It was been implemented, but keeps breaking things. It's been removed.
+* X54 - Established Methods - getting Established methods just right is too hard. So there's a local rule: If you cannot afford a second standard project, spend 10 M€ instead, or as much as possible.
 
 <a name="custom-prelude-lists"/>
+
 ## Why am I being warned about having not enough preludes?
 
 Some cards in your game require drawing more preludes. If the draw pile of Preludes runs out, the app will reshuffle the discard pile. And if the discard pile runs out, your game will behave in surprising ways, maybe even becoming unplayable.
@@ -114,6 +113,15 @@ Implemented:
 Simple implementation:
 * New milestones and awards expansion
 
-Not implemented,and do not expect them to be implemented.
-* Automa.
-* The new map Arabia Terra map. The change in size is too much work.
+In very casual development:
+* Automa
+
+## Amazonis Planitia
+
+### How does the two delegate space work?
+
+The two delegates end up in the same political party
+
+### How does the solo mode get impacted with Amazonis Planitia?
+
+Games go 1 generation longer.
