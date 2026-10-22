@@ -1,3 +1,321 @@
+## 2026-10-22
+* Update messages for HE3 Production Quotas and Corporate Blackmail.
+
+## 2026-10-21
+* Show resource, production, card resource and TR icons in log messages.
+* Log what is spent when paying for a card.
+* Keep page scrolling smooth in the player view thanks to @ignac8! 🙏🎉
+* Ask for a refresh when a screen fails to load after a redeploy thanks to @ignac8! 🙏🎉
+* Solar Farm counts a wild plant pick thanks to @ignac8! 🙏🎉
+* Log fixes for Archaic Foundation, the empty delegate reserve, resources stolen from the neutral player, and the hazard tile colony bonus thanks to @ignac8! 🙏🎉
+* Fix milestone and award synergies so they apply in both directions thanks to @ignac8! 🙏🎉
+
+## 2026-10-20
+* Replace "Random All" with choosing the set of boards to randomly select from.
+
+## 2026-10-19
+* Make Lava Tube Settlement compatible with Kingdom of Tauraro.
+
+## 2026-10-17
+* Mining Rights, Mining Area, Boom Town, Curiosity II, Geological Expedition, Specialized Settlement, Mining Guild, Geological Survey and Ecological Survey all work with the new standard resource space bonus.
+* Count Greens and Kelvinists tile placement policies for the Survey cards.
+
+## 2026-10-16
+* Validate player inputs more strictly thanks to @wrybit! 🙏🎉
+* Global parameter track bonuses can now differ per map.
+
+## 2026-10-15
+* Delta Project requires Prelude when creating a game. Prelude 2 without Prelude gets a warning that only its project cards are included.
+* Warn when using the Alternative Venus Board with Amazonis Planitia.
+
+## 2026-10-14
+* Consolidate the three colony milestones into one (Pioneer).
+* New icons for the new milestones and awards.
+* Fix broken UI component on the Delta Project board.
+
+## 2026-10-13
+* Popup panels now close when you click outside of them.
+* Move Undo down a couple of spots.
+* Nova maps and Utopia Planitia are listed with the official maps. Official maps get a color.
+* **Amazonis Planitia** is available as an alpha map. It's a larger 11-row map with its own global parameter maximums, track bonuses, standard resource spaces and 45 underground tokens. Venus goes up to 33%, and standard solo games get one more generation. Thanks to @nicolasgramlich! 🙏🎉
+
+## 2026-10-12
+* The Terran milestone now requires 5 Earth tags.
+* Include the Kickstarter boards in random board selection.
+* Neutral player cubes don't block the other isolated-placement effects.
+* Moving Mars Nomads onto a hazard is not a tile placement.
+
+## 2026-10-09
+* Remove the Edgedancer award. It's replaced by Suburbian, which is effectively identical.
+* Spend Aeron Genomics and Think Tank resources while paying for the card.
+* Make Aquifer Turbines playable when it can gain bonuses to offset its costs.
+* Star Vegas logs the name of its destination.
+* Align start screen planet sprites thanks to @quintavallechristian! 🙏🎉
+* German translation for iconography help thanks to @Borbarad2! 🙏🎉
+
+## 2026-10-08
+* Card help text is now embedded into the card.
+* Show milestone and award costs without learner mode.
+* Learner mode takes effect without a page refresh.
+* Both Vastitas Borealis maps now use the 4 M€ temperature bonus.
+* Fix Induced Tremor to match the card.
+* Warn when Hostile Takeover must co-own Lunar Mine Urbanization.
+* Show an error when saved game settings can't be restored.
+
+## 2026-10-07
+* Center colony build bonuses and the trade track marker. The trade marker fades when choosing where to build a colony.
+* Fix player timer accounting.
+* Fix 5 severe security vulnerabilities in dependencies.
+
+## 2026-10-06
+* Turmoil waits for the global event to resolve before starting the new government.
+* Mark the hand discount when cards like Cutting Edge Technology give conditional discounts.
+* Let the list of generations in the log wrap if it grows too long.
+* Fix several places where the UI didn't update when game state changed.
+
+## 2026-10-05
+* New promo **Shipment To Earth**.
+
+## 2026-10-02
+* [Ares] Severe hazards reduce a single production by two steps, and the prompt explains the rule.
+* [Ares] Oceans placed on land ignore hazard production costs.
+* Show a tag substitution marker on Earth and Science tags for Earth Embassy and Habitat Marte.
+
+## 2026-10-01
+* Sort cards in your hand.
+* Add solo rules to the help pages.
+* Reds ruling bonuses apply only once in solo games.
+* Playwrights keeps the original owner's one-time discount when replaying their event.
+
+## 2026-09-30
+* Page titles link back home.
+* Better touch-screen support: no hover-to-enlarge on devices without hover, larger sidebar and corner icons in portrait.
+* Fix rendering of the select starting hand page.
+
+## 2026-09-29
+* Fix Robotic Workforce compatibility with Immigrant City, Noctis City and Frontier Town.
+* Show the WGT decider as active in the player overview.
+* Keep other players' draft status current while drafting.
+* Fix player timer hours wrapping after 744 hours.
+* Restore log message icons.
+* Help page listing for modular and political parties thanks to @JessyIsCute! 🙏🎉
+
+## 2026-09-28
+* Rewrite of the Create Game form validation.
+
+## 2026-09-27
+* Better warnings about running out of preludes.
+* Create game form no longer scrolls sideways, and keeps its buttons in view.
+* Replace invalid or negative Escape Velocity options with defaults.
+
+## 2026-09-25
+* Make some milestones and awards compatible with Chimera.
+* Make Curator compatible with Odyssey.
+
+## 2026-09-24
+* Corporation, prelude and CEO decks are restricted to their custom lists, and list sizes are validated.
+
+## 2026-09-23
+* The info panel has a More... button that shows the full game options and deck sizes. Escape closes it.
+
+## 2026-09-22
+* New Partner discards the prelude it doesn't play.
+
+## 2026-09-21
+* Actions which spend resources to raise global parameters are Reds-compatible.
+
+## 2026-09-19
+* Clean up Turmoil policy and bonus descriptions.
+
+## 2026-09-18
+* Hover tooltips and expandable descriptions for Turmoil agendas thanks to @JessyIsCute! 🙏🎉
+
+## 2026-09-17
+* Martian Nature Wonders and Rey Skywalker place neutral cubes instead of tiles.
+* Make Polaris compatible with Neptunian Power Consultants.
+* German translation and the new autumn 2026 promo prelude thanks to @Borbarad2! 🙏🎉
+
+## 2026-09-16
+* Make Martian Nature Wonders compatible with Research Outpost.
+
+## 2026-09-15
+* Make Underworld temperature/plant bonuses compatible with asteroid-like attacks.
+* Make Neptunian Power Consultants compatible with Flooding.
+* Fix Pioneer 4 pointing to the wrong milestone.
+* Choosing to block an attack is now very high priority.
+
+## 2026-09-03
+* Norwegian translation fixes thanks to @jtbringe! 🙏🎉
+
+## 2026-08-31
+* New promo **Boom Town**.
+
+## 2026-08-27
+* Dutch translation thanks to @josjojo! 🙏🎉
+
+## 2026-08-26
+* Biobatteries lets a player distribute resources based on wild tags.
+
+## 2026-08-24
+* Responsive start screen, create game form and game home page thanks to @quintavallechristian! 🙏🎉
+* Restore the Capital visualization.
+
+## 2026-08-17
+* Highlight selected and hovered generations differently in the log.
+
+## 2026-08-16
+* Fix Floater Urbanism regression thanks to @ssimeonoff! 🙏🎉
+* Dutch translation fixes thanks to @josjojo! 🙏🎉
+
+## 2026-08-15
+* Preserve log view across game refresh thanks to @rusliksu! 🙏🎉
+
+## 2026-08-13
+* Fix Preservation Program when played during the Action phase.
+
+## 2026-08-12
+* Skip the target prompt when only one card can take the resource thanks to @rusliksu! 🙏🎉
+
+## 2026-08-11
+* Make Solar Storm compatible with the Underworld plant-per-temperature bonus.
+
+## 2026-08-10
+* Don't double-reward SolBank.
+
+## 2026-08-07
+* Better titles for card action choices.
+
+## 2026-08-06
+* Fix hosting the server under a URL subpath thanks to @Thovi98! 🙏🎉
+
+## 2026-08-03
+* Keep timer stop time monotonic thanks to @rusliksu! 🙏🎉
+
+## 2026-07-31
+* Groundwork for the MarsBot (Automa) solo opponent thanks to @ignac8! 🙏🎉
+
+## 2026-07-30
+* Stabilize hand card drag insertion thanks to @rusliksu! 🙏🎉
+* Resize global event titles to fit, like card titles.
+
+## 2026-07-19
+* Spanish translations for promo cards thanks to @diegoequisde! 🙏🎉
+
+## 2026-07-16
+* Reduce server memory use for idle games.
+
+## 2026-07-11
+* Skip the target prompt for Floating Refinery and Floating Trade Hub when only one card qualifies thanks to @rusliksu! 🙏🎉
+
+## 2026-07-07
+* Activated Mars Maths survives undo thanks to @rusliksu! 🙏🎉
+
+## 2026-07-06
+* Remember your create game settings thanks to @rusliksu! 🙏🎉
+
+## 2026-07-04
+* New community corporation **Aerotech**.
+
+## 2026-07-02
+* Change the order of operations when gaining the place ocean bonus on Hellas.
+
+## 2026-07-01
+* German translation thanks to @Borbarad2! 🙏🎉
+* Cleaner rendering for Ares board tiles.
+
+## 2026-06-28
+* Add a "starts with" filter to the card list.
+
+## 2026-06-26
+* Restructure ~30 cards to use less vertical space.
+* Buttons give visual feedback when pressed.
+* HE3 Production Quotas requires your own mine tile.
+
+## 2026-06-25
+* Mark New Holland as covering an ocean thanks to @rusliksu! 🙏🎉
+
+## 2026-06-23
+* Show a banner when Mars is terraformed, animated once per game.
+* Card titles and milestone/award names are sized to fit.
+* Language selection dialog shows two-letter language codes.
+* Make Bioengineering Enclosure compatible with Predators.
+* Atmoscoop logs which choice the player made.
+* Don't ask to add resources to cards when the quantity is 0.
+* Russian translation for Sterling Vents thanks to @Almaziko! 🙏🎉
+
+## 2026-06-21
+* Log Splice microbe additions thanks to @rusliksu! 🙏🎉
+* Friendlier card help icon.
+
+## 2026-06-20
+* Randomize Maria colony choices thanks to @rusliksu! 🙏🎉
+* Make Tosche Station card text clearer thanks to @TarunTheo13! 🙏🎉
+
+## 2026-06-18
+* Language flag above the gear on the start screen.
+
+## 2026-06-17
+* New Delta Project logo thanks to @TarunTheo13! 🙏🎉
+* Language selector and scroll-to-top button on the cards page.
+* Improved language switcher.
+
+## 2026-06-15
+* Improve game log details thanks to @rusliksu! 🙏🎉
+
+## 2026-06-13
+* Fix optional input timer accounting thanks to @dcep93! 🙏🎉
+
+## 2026-06-11
+* Support re-picking drafted cards thanks to @hd256! 🙏🎉
+* Fix misnumbered card Gas Trust.
+
+## 2026-06-10
+* Fix Fabricated Scandal checking the wrong player's TR affordability.
+* Search for Life Underground updated to Underworld 2 tokens.
+
+## 2026-06-09
+* Fix Mining Complex allowing mine placement with no adjacent road space.
+* Allow Aurorai data for colony side effects thanks to @rusliksu! 🙏🎉
+
+## 2026-06-08
+* Ukrainian translations thanks to @yzapara! 🙏🎉
+
+## 2026-06-07
+* Translatable document titles and Turmoil agendas on the cards page thanks to @alrusdi! 🙏🎉
+
+## 2026-06-05
+* Make Expedition Vehicles compatible with WGT.
+
+## 2026-06-04
+* PolderTech no longer rewards during WGT.
+* German translation for colonies thanks to @Borbarad2! 🙏🎉
+
+## 2026-06-02
+* New promo **Sterling Vents**.
+* Fix Greta's once-per-action behavior.
+
+## 2026-05-30
+* Fix Terra colony placing an ocean.
+
+## 2026-05-29
+* Filter unaffordable placement bonuses at selection time.
+* Clarify Hydrogen Processing Plant won't decrease maxed-out oxygen thanks to @hd256! 🙏🎉
+* Ukrainian translations thanks to @yzapara! 🙏🎉
+
+## 2026-05-24
+* New community colonies **Terra** and **Kuiper**.
+
+## 2026-05-22
+* Floating Trade Hub does not require Venus.
+* Log Tharsis Republic's 3 M€ city bonus and Venus Orbital Survey's purchases.
+
+## 2026-05-20
+* Fix Urbanized Area.
+* Terraformed styling thanks to @ssimeonoff! 🙏🎉
+
+## 2026-05-18
+* Redesign the payment totals row.
+
 ## 2026-05-18
 * Log the party as the source when Turmoil bonuses and policies grant resources.
 * Log Greens policy greenery bonus thanks to @rusliksu! 🙏🎉
