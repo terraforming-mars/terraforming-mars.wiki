@@ -9,25 +9,29 @@
 ## Elysium
 ![elysium](https://user-images.githubusercontent.com/413481/178087321-5199c12f-9bba-4e80-8b0a-a95c3acbb786.png)
 
-## Utopia Planitia[](utopia%20planitia)
+## Utopia Planitia
 ![utopia-planitia](https://github.com/terraforming-mars/terraforming-mars/assets/413481/3b602736-436f-470f-bcf2-53b5dbbb362c)
 
-## Vastitas Borealis Nova[](vastitas%20borealis%20nova)
+## Vastitas Borealis Nova
 ![vastitas-borealis-nova](https://github.com/terraforming-mars/terraforming-mars/assets/413481/cb9a877e-f368-4d21-8958-abc906809959)
 
-## Arabia Terra[](#arabia%20terra)
+## Terra Cimmeria Nova
+
+## Amazonis Planitia
+
+## Arabia Terra
 ![arabia-terra](https://user-images.githubusercontent.com/413481/178087320-664245cb-c136-40b7-a608-056745558767.png)
 
-## Amazonis P.[](amazonis%20p.)
+## Amazonis P.
 ![amazonis](https://user-images.githubusercontent.com/413481/178087319-523f283f-1940-482b-ba95-e94fa241ed1b.png)
 
-## Terra Cimmeria[](t.%20cimmeria)
+## Terra Cimmeria
 ![terra-cimmeria](https://user-images.githubusercontent.com/413481/178087323-3e7ec280-f64c-4eab-a098-c25b50b0f6e0.png)
 
-## Vastitas Borealis[](vastitas%20borealis)
+## Vastitas Borealis
 ![vastitas-borealis](https://user-images.githubusercontent.com/413481/178087325-160e06f4-4cc7-41be-9177-0d6494c04e23.png)
 
-## Hollandia[](hollandia)
+## Hollandia
 ![hollandia](https://github.com/user-attachments/assets/6a192a09-03f4-4b16-83a3-9f603248f7ff)
 
 Introduces a deflection zone that protects players' plants. Rules at https://terraformingmars.nl/hollandia-rules-faq/
