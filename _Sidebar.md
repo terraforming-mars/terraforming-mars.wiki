@@ -4,7 +4,7 @@
 * **[[Rulebooks]]**
 * **[[Changelog]]**
 * **[[Variants]]**
-* **[[Game Options]]**
+* **[[Milestones and Awards]]**
 * **[[Maps]]**
 * **[[FAQ]]**
 
