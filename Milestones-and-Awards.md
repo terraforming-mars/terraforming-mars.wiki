@@ -34,7 +34,9 @@ Limited synergy is a feature that ensures your goals are broadly distributed, no
 
 Synergy scores are going through a big change right now, so this information is out of date, but:
 
-Only allows combinations of milestones and awards that follow the conditions listed below. Synergy scores are based on [this matrix](https://docs.google.com/spreadsheets/d/1edlOzMbM67MnXRIgFxo4sJ0mSNKkb7pRhK9Tgev9Ueo).
+Only allows combinations of milestones and awards that follow the conditions listed below. This is a matrix of the synergy scores: https://htmlpreview.github.io/?https://gist.githubusercontent.com/kberg/cb6dd4b42239376d1bccdad79e9f59ca/raw/synergies.html
 
 - Total synergy score is 20 or lower.
 - No pair with synergy score 7 or above. (Prohibit Landlord & Desert Settler or Terraformer & Benefactor.)
+
+(based on based on [this matrix](https://docs.google.com/spreadsheets/d/1edlOzMbM67MnXRIgFxo4sJ0mSNKkb7pRhK9Tgev9Ueo))
