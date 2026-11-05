@@ -32,11 +32,11 @@ In the physical game, event cards, once turned over, are out of play until the e
 
 The only way they count after play is that their VP icons are counted.
 
-## Reds are in power. The app won't let me take an action. I don't have enough MC but have effects that would cover Reds policy costs.
+## Reds are in power. The app won't let me take an action. I don't have enough M€ but have effects that would cover Reds policy costs.
 
-In the physical game, you can raise your TR before you have the MC to pay for Reds costs, as long as you pay them by the end of the action. The problem is that it would take too much work to effectively predict whether downstream effects would offset reds costs.
+In the physical game, you can raise your TR before you have the M€ to pay for Reds costs, as long as you pay them by the end of the action. The problem is that it would take too much work to effectively predict whether downstream effects would offset reds costs.
 
-So, this app only counts MC you have at the start of the action. It's possible this could change, but not for some time.
+So, this app only counts M€ you have at the start of the action. It's possible this could change, but not for some time.
 
 ## Why can't I place greeneries after my last generation?
 
@@ -108,13 +108,13 @@ Some cards in your game require drawing more preludes. If the draw pile of Prelu
 Implemented:
 * Prelude 2
 * Promos from the campaign (mostly)
-* 3 of the new maps, but not their milestones and awards.
+* The four new maps: Utopia Planitia, Vastitas Borealis Nova, Terra Cimmeria Nova, and Amazonis Planitia, with their milestones and awards.
 
 Simple implementation:
 * New milestones and awards expansion
 
-In very casual development:
-* Automa
+In development:
+* Automa (MarsBot)
 
 ## Amazonis Planitia
 
@@ -124,4 +124,4 @@ The two delegates end up in the same political party
 
 ### How does the solo mode get impacted with Amazonis Planitia?
 
-Games go 1 generation longer.
+Games go 1 generation longer, except when using the TR63 variant.

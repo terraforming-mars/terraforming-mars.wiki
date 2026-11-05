@@ -172,7 +172,7 @@ The cards `Luna First Incorporated`, `Luna Trade Federation`, `The Darkside of t
 
 *   **Mandatory Moon Terraforming:** The game end condition also requires completing all three Moon terraforming tracks.
 
-*   **Standard Project Variant:** The three Moon standard projects can be gained without steel or titanium, at a slightly increased cost.
+*   **Standard Project Variants:** There are two, and each changes how the three Moon standard projects are paid for. Variant 1 costs 1 M€ more and lets you pay the M€ part with titanium (or steel, for roads). Variant 2 costs 3-4 M€ more and needs no steel or titanium. See [Variants](Variants#moon-standard-project-variant).
 
 *   **Solo:** When playing solo with The Moon, and including Mandatory Moon Terraforming, the solo player gets two additional generations to complete the game. This does not apply when using the TR63 variant.
 

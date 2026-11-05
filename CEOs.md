@@ -6,12 +6,10 @@ CEOs introduces the concept of "once per game" actions, which are often situatio
 
 The expansion is themed around internal politics, with various candidates jostling to become the CEO of your chosen corporation.
 
-At the start of each game, each player is dealt 3 CEO cards and chooses 1 to play. ~~Alternatively, you can take a Public Grant to start the game with an extra 15 M€ if no CEO suits your fancy. CEOs are played after Preludes, just before your first action.~~
-
+At the start of each game, each player is dealt 3 CEO cards and chooses 1 to play.
 ## Notices
 
-Unimplemented Features:
-* CEO Drafting
+CEOs can be drafted: turn on Initial Draft, then CEO Draft. See [Variants](Variants#ceo-draft).
 
 Known Issues:
 * [CEO Issues List](https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+label%3Aceo)
@@ -52,7 +50,7 @@ A: No. TR for becoming Chairman is granted during the Solar phase.
 
 **Q: Does _Oscar_'s OPG grant TR when using _Tempest Consultancy_?**
 
-A: Yes, 1TR. Tempest Consultancy reads `When your delegate becomes the chairman, increase your TR 1 step.` Oscar makes one of your 
+A: Yes, 1TR. Tempest Consultancy reads `When your delegate becomes the chairman, increase your TR 1 step.` Oscar makes one of your
 delegates the chairman, so you gain 1 TR upon activation.
 
 **Q: Does _Oscar_'s OPG count for the _POLITICAN_ Award?**

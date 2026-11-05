@@ -4,7 +4,11 @@ Escape Velocity is a game mode that can be used to give time pressure to Terrafo
 
 ![image](https://user-images.githubusercontent.com/413481/143782757-85957da2-ea10-486a-910a-14b8dbfc3674.png)
 
-Players have to click the Escape Velocity button and set up three values: `Threshold`, `PenaltyPerMinute` and `Period` at the start of the game.
+When creating a game, check Escape Velocity and set four values:
+
+* **After** _N_ **min**: the time each player has before penalties start (default 30).
+* **Plus** _N_ **seconds per action**: extra time each player gets for every action they take (default 2).
+* **Reduce** _N_ **VP every** _N_ **min**: the penalty, and how often it applies once a player is over time (default 1 VP every 2 minutes).
 
 ## EV Penalty
 In the example above, a player has 30 minutes to complete the game. Once a player reaches 32 minutes, their final score will include a -1VP penalty.

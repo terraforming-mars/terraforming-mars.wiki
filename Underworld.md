@@ -20,10 +20,12 @@ This expansion focuses on the Mars board and all of the riches hidden beneath it
 The basic functionality is available, including
 * Identifying and excavating underground resources
 * Collecting corruption, using it to block damage, engage in Turmoil collusion, and end-game score bribing
-* 86 project cards (of 90)
+* 99 project cards (of 100)
+* Underworld versions of Standard Technology, Hackers, and Hired Raiders, which replace the base game cards
 * 11 corporations (of 12)
 * 14 preludes (of 15)
 * 5 global events
+* 2 standard projects (Excavate and Collusion)
 * 2 awards
 * 2 milestones
 * No colonies or anything not mentioned.
