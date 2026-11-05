@@ -12,9 +12,9 @@ From here on, the term _goals_ will fill in for both milestones and awards.
 
 When selecting a set of goals, either randomly or manually, you have three pools to choose from:
 
-1. The goals in the Milestones and Awards expansion.
-2. The goals on Tharsis, Hellas, and Elysium.
-3. The goals on Tharsis, Hellas, and Elysium, and the goals on all the other maps, combined.
+1. Official: The goals in the Milestones and Awards expansion.
+2. Unofficial: The goals on Tharsis, Hellas, and Elysium.
+3. Unofficial + Fan Goals: The goals on Tharsis, Hellas, and Elysium, and the goals on all the other maps, combined.
 
 ## Manual selection
 
