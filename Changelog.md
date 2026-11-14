@@ -1,3 +1,47 @@
+## 2026-11-14
+* Head Start works again thanks to @ignac8! 🙏🎉
+* Log fixes for Titan Shuttles and Soil Bacteria thanks to @rusliksu! 🙏🎉
+
+## 2026-11-12
+* You can pick milestones and awards by hand when creating a game. The milestone and award settings now live in a popup.
+
+## 2026-11-11
+* (Experimental) When you select a card to play, unplayable cards are shown too, but disabled.
+* Turmoil party leaders and the ruling party show up in the log thanks to @rusliksu! 🙏🎉
+
+## 2026-11-09
+* The card filter is now a popup, and it works with the keyboard.
+* Fix the Mining cards with the standard resource space bonus.
+* Fix first player selection after reordering players thanks to @poissoj! 🙏🎉
+
+## 2026-11-05
+* Big changes for milestones and awards:
+  * The modular (aka Official) Random milestones and awards are no longer marked as in development.
+  * Synergies were updated for every map, including Vastitas Borealis, Underworld and the modular milestones and awards.
+* French translation fixes thanks to @poissoj! 🙏🎉
+
+## 2026-11-01
+* The player timer doesn't start until the player picks a corporation.
+* Decks are only reshuffled when a draw finds them empty thanks to @ignac8! 🙏🎉
+
+## 2026-10-30
+* Saving settings between game creations is now an option.
+
+## 2026-10-28
+* New turquoise and clear player colors, and a preference for your own color, thanks to @ignac8! 🙏🎉
+* The untimed first action no longer counts on the clock thanks to @ignac8! 🙏🎉
+* Random Official board selection doesn't include Amazonis Planitia.
+
+## 2026-10-25
+* Luna Trade Federation can use titanium to pay for starting cards, and only auto-fills titanium when M€ falls short.
+* If no boards are selected, one is picked anyway.
+* The end game chart scales to the board's maximums thanks to @ignac8! 🙏🎉
+* A response to an earlier input is rejected and the page reloads thanks to @ignac8! 🙏🎉
+* The page keeps polling after a failed refresh thanks to @ignac8! 🙏🎉
+* Fix to the modular Merchant milestone thanks to @ignac8! 🙏🎉
+* Production icons in log messages are beveled thanks to @rusliksu! 🙏🎉
+* Finnish translation fixes thanks to @samuelmr! 🙏🎉
+
 ## 2026-10-22
 * Update messages for HE3 Production Quotas and Corporate Blackmail.
 
