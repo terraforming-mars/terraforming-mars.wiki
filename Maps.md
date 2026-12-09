@@ -19,6 +19,7 @@
 ![terra-cimmeria-nova](https://github.com/user-attachments/assets/c7c6c66e-9462-4bad-919c-f5e49ea37c72)
 
 ## Amazonis Planitia
+![amazonis-planitia](https://github.com/user-attachments/assets/9f124b97-d785-406d-86f4-2b38d6408239)
 
 ## Arabia Terra
 ![arabia-terra](https://user-images.githubusercontent.com/413481/178087320-664245cb-c136-40b7-a608-056745558767.png)
