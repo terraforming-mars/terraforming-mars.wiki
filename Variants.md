@@ -112,3 +112,21 @@ There are two Moon standard project variants.
 
 Variant 1 raises the cost by 1 M€ and lets you spend more steel and titanium at its normal rate. This favors players who have more steel and titanium than they can use.
 Variant 2 raises the cost by 3-4 M€ (habitat 26 M€, mine 24 M€, road 21 M€) and lets you pay for the standard project without alloys. This favors players who have a lack of steel or titanium.
+
+  ## Require login
+
+  *Require login* is an experimental game option. It makes sure only the right person can play each seat, even if a player link gets passed around.
+  
+  **Creating the game**
+  - You need to log in with Discord to create a game with this option. The create game page has a link to the login page.
+  - You don't enter player names or handicaps. Each seat starts out named for its color.
+
+  **Claiming a seat**
+  - Send each player their seat's link, as usual.
+  - The first logged-in person to open a seat's link claims that seat. The seat then takes their Discord display name.
+  - You can only claim one seat per game.
+  - Once a seat is claimed, nobody else can play it. Anyone else who opens that link, including someone who isn't logged in, sees the game as a spectator.
+  
+  **Things to know**
+  - Make sure each player opens their own link. If the wrong person opens a link first, they claim that seat.
+  - This option is experimental and may change or be disabled without notice.
