@@ -113,7 +113,7 @@ Variant 2 raises the cost by 3-4 M€ (habitat 26 M€, mine 24 M€, road 21 M�
 
 ### Require login
 
-*Require login* is an experimental game option. It makes sure only the right person can play each seat, even if a player link gets passed around. It only appears on servers that have it turned on.
+*Require login* is an experimental game option. It makes sure only the right person can play each seat, even if a player link gets passed around. It only appears on servers that have it turned on. **This is not a required behavior for new games, but optional for players to try.**
 
 **Creating the game**
 - You need to log in with Discord to create a game with this option. The create game page has a link to the login page. After logging in, click *Retry*.
