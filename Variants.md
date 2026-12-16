@@ -11,14 +11,11 @@
 * Turmoil
 * Prelude 2
 * [Milestones and Awards](https://boardgamegeek.com/boardgame/401114/terraforming-mars-milestones-and-awards)
-* [Utopia Planitia, Vastitas Borealis Nova, Terra Cimmeria Nova, and Amazonis Planitia](Maps)
+* [Utopia Planitia, Vastitas Borealis, Terra Cimmeria, and Amazonis Planitia](Maps)
 
 ### Promo Cards
 Adds all official promo cards to the game. Includes:
-* [Small Asteroid](https://boardgamegeek.com/boardgame/202825/terraforming-mars-small-asteroid-promo-card)
-* [Penguins](https://boardgamegeek.com/boardgame/230241/terraforming-mars-penguins-promo-card)
-* [Snow Algae](https://boardgamegeek.com/boardgame/226297/terraforming-mars-snow-algae-promo-card)
-* [Self-Replicating Robots](https://boardgamegeek.com/boardgame/230123/terraforming-mars-self-replicating-robots-promo-ca)
+* [Small Asteroid](https://boardgamegeek.com/boardgame/202825/terraforming-mars-small-asteroid-promo-card), [Penguins](https://boardgamegeek.com/boardgame/230241/terraforming-mars-penguins-promo-card), [Snow Algae] (https://boardgamegeek.com/boardgame/226297/terraforming-mars-snow-algae-promo-card), [Self-Replicating Robots](https://boardgamegeek.com/boardgame/230123/terraforming-mars-self-replicating-robots-promo-ca)
 * [BGG User-created Corporations](https://boardgamegeek.com/boardgame/241497/terraforming-mars-bgg-user-created-corporation-pac)
 * [Turmoil promos](https://boardgamegeek.com/boardgame/279345/terraforming-mars-turmoil-promos)
 * [Big Box promos](https://boardgamegeek.com/boardgame/312319/terraforming-mars-big-box-promo-pack)
