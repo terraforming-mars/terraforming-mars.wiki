@@ -132,5 +132,3 @@ Variant 2 raises the cost by 3-4 M€ (habitat 26 M€, mine 24 M€, road 21 M�
 **Things to know**
 - Make sure each player opens their own link. If the wrong person opens a link first, they claim that seat.
 - This option is experimental and may change or be disabled without notice.
-
-I made it ### so it can sit under "Custom Game Options" with the other options. The anchor stays #require-login either way.
